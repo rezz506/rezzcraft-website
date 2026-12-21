@@ -38,3 +38,4 @@ At spawn, about 50 blocks west of /spawn (-73 67 84), or type /bounties anywhere
 - Discord (200+ members): https://discord.gg/ZhuBYvDWTC
 - Support tickets: https://www.rezzcraft.us/support.html, /ticket in game, or support@rezzcraft.us
 - Content creators: https://www.rezzcraft.us/creators.html
+- Odds: trophy head chances for every mob, Resource World spawner rolls, crate odds, fishing rarities. Page: https://www.rezzcraft.us/odds.html
