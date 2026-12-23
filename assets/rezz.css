@@ -257,7 +257,10 @@ main > section { padding-block: clamp(3.25rem, 6.5vw, 5.5rem); }
 .page-head a:not(.btn) { color: var(--gold-2); }
 .page-head code { background: rgba(255, 255, 255, 0.12); color: #fff; }
 .page-head.short { min-height: 17rem; }
-@media (max-width: 48rem) { .page-head, .page-head.short { min-height: 0; padding-top: 10rem; } .page-head::before { inset: 0 0 auto; height: 10rem; } .page-head .wrap::before { left: 0; right: 0; width: auto; clip-path: none; } .page-head p { font-size: 1.125rem; } }
+.page-head.plain, .page-head.short.plain { min-height: 0; padding-top: 0; background: var(--plate, var(--night)); }
+.page-head.plain::before, .page-head.plain .wrap::before { content: none; }
+.page-head.plain p { max-width: 62rem; }
+@media (max-width: 48rem) { .page-head:not(.plain), .page-head.short { min-height: 0; padding-top: 10rem; } .page-head::before { inset: 0 0 auto; height: 10rem; } .page-head .wrap::before { left: 0; right: 0; width: auto; clip-path: none; } .page-head p { font-size: 1.125rem; } }
 
 /* the join block at the end of inner pages */
 .join-strip { display: grid; gap: 1.5rem; }
@@ -363,7 +366,8 @@ details[open]::details-content { block-size: auto; }
 .prose { display: grid; gap: 1rem; max-width: 44rem; align-content: start; }
 
 /* ---------- live map */
-.map-frame { position: relative; height: min(80vh, 54rem); min-height: 22rem; background: var(--night); }
+.map-frame { position: relative; height: clamp(26rem, calc(100svh - 17rem), 60rem); min-height: 22rem; background: var(--night); }
+.map-frame noscript p { padding: 2rem; color: var(--on-night); }
 .map-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 40rem) { .map-frame { height: 66vh; } }
 

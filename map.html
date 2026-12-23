@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RezzCraft Live Map | Explore the Server in 3D</title>
-<meta name="description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over spawn, the cherry plaza and player builds, and see who is online right now, on phone or PC.">
+<meta name="description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over the spawn harbor, the castle, the Market and player builds, on a phone or a computer.">
 <link rel="canonical" href="https://www.rezzcraft.us/map.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
 <meta property="og:title" content="RezzCraft Live Map | Explore the Server in 3D">
-<meta property="og:description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over spawn, the cherry plaza and player builds, and see who is online right now, on phone or PC.">
+<meta property="og:description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over the spawn harbor, the castle, the Market and player builds, on a phone or a computer.">
 <meta property="og:url" content="https://www.rezzcraft.us/map.html">
 <meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RezzCraft Live Map | Explore the Server in 3D">
-<meta name="twitter:description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over spawn, the cherry plaza and player builds, and see who is online right now, on phone or PC.">
+<meta name="twitter:description" content="Explore the RezzCraft Minecraft server on a live 3D map. Fly over the spawn harbor, the castle, the Market and player builds, on a phone or a computer.">
 <meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta name="theme-color" content="#0f3242">
 <script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
@@ -26,7 +26,7 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/rezz.css?v=1">
+<link rel="stylesheet" href="assets/rezz.css?v=2">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
@@ -43,14 +43,23 @@
   </div>
 </header>
 <main id="main">
-<header class="page-head short" data-pic="air"><div class="wrap"><h1>Explore the server from above</h1><p>Every build on RezzCraft shows up on this 3D map, and it updates as players build. It opens at the spawn harbor. Drag to look around, scroll or pinch to zoom.</p></div></header>
+<header class="page-head plain"><div class="wrap"><h1>The live map</h1><p>Every build on the server, in 3D, updated as people play. Drag to look around, and scroll or pinch to zoom.</p></div></header>
 <section class="flush" aria-label="Live map">
-  <div class="map-frame"><iframe src="https://map.rezzcraft.us/#world:1485:64:-1625:150:1.35:1:0:0:perspective" title="RezzCraft live 3D map" allow="fullscreen" referrerpolicy="no-referrer"></iframe></div>
+  <div class="map-frame" id="map"><noscript><p>The map needs JavaScript. Turn it on for this page to look around.</p></noscript></div>
+  <script>
+  // Opens at the spawn harbor. Phones see a narrower slice, so they start on the Christmas ship.
+  (function () {
+    var spot = matchMedia('(max-width: 40rem)').matches ? '1486:64:-1626:185:1.45:0.66' : '1484:64:-1572:150:1.45:0.65';
+    var f = document.createElement('iframe'); f.src = 'https://map.rezzcraft.us/#world:' + spot + ':0:0:perspective';
+    f.title = 'RezzCraft live 3D map'; f.allow = 'fullscreen'; f.referrerPolicy = 'no-referrer';
+    document.getElementById('map').appendChild(f);
+  })();
+  </script>
 </section>
 <section class="tight">
   <div class="wrap stack">
-    <div class="ctas"><a class="btn" href="https://map.rezzcraft.us/#world:1485:64:-1625:150:1.35:1:0:0:perspective" rel="noopener" target="_blank">Open the map full screen</a><a class="btn btn-line" href="play.html">Join the server</a></div>
-    <p class="muted">Map not loading? It may be restarting with the server. Try again in a minute, or type <code>/map</code> in game for the link.</p>
+    <div class="ctas"><a class="btn" href="https://map.rezzcraft.us/#world:1484:64:-1572:150:1.45:0.65:0:0:perspective" rel="noopener" target="_blank">Open the map full screen</a><a class="btn btn-line" href="play.html">Join the server</a></div>
+    <p class="muted">Map not loading? It may be restarting with the server. Try again in a minute, or type <code>/map</code> in game for the link. The map doesn't show where players are.</p>
   </div>
 </section>
 </main>
@@ -67,6 +76,6 @@
   </div>
 </footer>
 <div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
-<script src="assets/rezz.js?v=1" defer></script>
+<script src="assets/rezz.js?v=2" defer></script>
 </body>
 </html>
