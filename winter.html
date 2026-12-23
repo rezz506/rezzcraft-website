@@ -3,205 +3,160 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>How Winter Works on RezzCraft: Winter Season, Frostbound Set &amp; the Great Tree</title>
-<meta name="description" content="Play the Winter Season, earn the Frostbound set and winter hats, and light the Great Tree together. Dec 1 to Jan 3 on RezzCraft. Type /season in game.">
+<title>Winter on RezzCraft: Christmas at Spawn &amp; the Winter Season</title>
+<meta name="description" content="A Christmas ship, ten lost presents and a decorated harbor until January 4, plus the Winter Season: the Frostbound set, winter hats and the Great Tree. Java &amp; Bedrock.">
 <link rel="canonical" href="https://www.rezzcraft.us/winter.html">
-<meta name="theme-color" content="#0e1511">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
-<meta property="og:title" content="How Winter Works on RezzCraft">
-<meta property="og:description" content="Play the Winter Season, earn the Frostbound set and winter hats, and light the Great Tree together. Dec 1 to Jan 3.">
+<meta property="og:title" content="Winter on RezzCraft: Christmas at Spawn &amp; the Winter Season">
+<meta property="og:description" content="A Christmas ship, ten lost presents and a decorated harbor until January 4, plus the Winter Season: the Frostbound set, winter hats and the Great Tree. Java &amp; Bedrock.">
 <meta property="og:url" content="https://www.rezzcraft.us/winter.html">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/winter/how-winter-works-16x9.png">
-<meta property="og:image:width" content="1920">
-<meta property="og:image:height" content="1080">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="How Winter Works on RezzCraft">
-<meta name="twitter:description" content="Play the Winter Season, earn the Frostbound set and winter hats, and light the Great Tree together. Dec 1 to Jan 3.">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/winter/how-winter-works-16x9.png">
+<meta name="twitter:title" content="Winter on RezzCraft: Christmas at Spawn &amp; the Winter Season">
+<meta name="twitter:description" content="A Christmas ship, ten lost presents and a decorated harbor until January 4, plus the Winter Season: the Frostbound set, winter hats and the Great Tree. Java &amp; Bedrock.">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;600&family=Pixelify+Sans:wght@500;600&display=swap">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=1">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<a class="skip" href="winter.html#main">Skip to content</a>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="26" height="26"><span class="grad">RezzCraft</span></a>
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="winter.html" aria-current="page">Winter</a><a href="play.html">How to join</a><a href="guide.html">Guide</a><a href="bounty-board.html">Bounty Board</a><a href="map.html">Map</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a><a href="rules.html">Rules</a><a href="support.html">Support</a>
-      <a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a>
-      <a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join Discord</a>
+      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas" aria-current="page">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="whats-new.html">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
-<header class="page-head"><div class="wrap">
-  <span class="eyebrow">Winter Update · Dec 1 – Jan 3</span>
-  <h1 class="grad">How winter works</h1>
-  <p class="story">❄ <b>Play the Winter Season</b> → earn the <b>Frostbound set</b> and <b>winter hats</b> → light the <b>Great Tree</b> together. Snow Globes are a bonus way to collect.</p>
-</div></header>
-
-<section style="padding-top:0.5rem">
-  <div class="wrap">
-    <figure class="winter-fig">
-      <a href="assets/img/winter/how-winter-works-16x9.png"><img src="assets/img/winter/how-winter-works-16x9.webp" width="1920" height="1080" alt="How Winter Works. 1 Play: do challenges in /season, 5 new every Monday. 2 Earn: the Frostbound set and winter hats. 3 Show off: wear hats with /hats and the Frostbound look with /skins. Season Levels 1 to 5, the Great Tree and the Snow Globe Crate bonus."></a>
-      <figcaption>Tap the picture to see it full size.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="season">
-  <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Step 1 · Play</span><h2 id="season">The Winter Season</h2>
-      <p>Type <code>/season</code> in game. Your first time, it shows a quick 4-step intro.</p></div>
-    <div class="panel"><ul>
-      <li><strong>5 new challenges every Monday.</strong> Earlier weeks stay open, so you can catch up.</li>
-      <li><strong>Finish 20 challenges</strong> and you've finished the season.</li>
-      <li>Challenges only count while you're moving around. No AFK.</li>
-      <li>The season runs <strong>Dec 1 – Jan 3</strong>.</li>
-    </ul></div>
-  </div>
-</section>
-
-<section aria-labelledby="weeks">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">The weeks</span><h2 id="weeks">5 weeks, 5 new challenges each</h2></div>
-    <ol class="weeks">
-      <li><span class="when">Week 1 · Dec 1</span><strong>First Snow</strong></li>
-      <li><span class="when">Week 2 · Dec 7</span><strong>Into the Nether</strong></li>
-      <li><span class="when">Week 3 · Dec 14</span><strong>Deep Below</strong></li>
-      <li><span class="when">Week 4 · Dec 21</span><strong>Cold Water</strong></li>
-      <li><span class="when">Week 5 · Dec 28</span><strong>The Last Night</strong></li>
-    </ol>
-    <div class="panel">
-      <p><strong>Weekly bonus:</strong> finish 4 challenges in week 1, 2 or 3 for the Frostbound <strong>Sword</strong>, <strong>Axe</strong> or <strong>Pickaxe</strong>. Weeks 4 and 5 give <strong>2 Snow Globe Keys</strong>.</p>
-      <div class="icons"><img class="pix" src="assets/img/winter/frostbound-sword.png" width="128" height="128" alt="Frostbound Sword"><img class="pix" src="assets/img/winter/frostbound-axe.png" width="128" height="128" alt="Frostbound Axe"><img class="pix" src="assets/img/winter/frostbound-pickaxe.png" width="128" height="128" alt="Frostbound Pickaxe"></div>
-      <p class="muted">Tip: week 5's "loot End city chests" is easy in the <a href="#end-world">End World</a>.</p>
+<header class="page-head" data-pic="hearth"><div class="wrap"><h1>Winter on RezzCraft</h1><p>Christmas at spawn until January 4, and the Winter Season until January 3. Both are free, on Java and Bedrock.</p></div></header>
+<div class="over" data-from="2027-01-04" hidden><div class="wrap">This winter is over. The page stays up so you can look back. See <a href="whats-new.html" style="color:inherit">what's new</a> for what's on now.</div></div>
+<section aria-labelledby="christmas">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="christmas">Christmas at spawn</h2>
+      <p>The whole spawn city is decorated, from the harbor up to the castle, and a Christmas ship is tied up next to an iceberg. Type <code>/spawn</code> to see it.</p></div>
+    <div class="pics">
+      <figure class="half"><img src="assets/img/christmas/ship.webp" alt="The Christmas ship at night with red and white striped sails, seen from a snowy path across the ice" width="1500" height="940" loading="lazy"><figcaption>The Christmas ship</figcaption></figure>
+      <figure class="half"><img src="assets/img/christmas/hearth.webp" alt="A small cottage with a snowy roof and a stone chimney on a shelf of ice" width="1500" height="940" loading="lazy"><figcaption>The Hearth</figcaption></figure>
+    </div>
+    <div class="items three">
+      <div><h3>The Captain's hunt</h3><p>Ten big presents went overboard, and they're hidden around spawn. Talk to the Captain on deck to start. Bring back all ten and you keep a bell with your name on it.</p></div>
+      <div><h3>On the ship</h3><p>Ring the bells to play a Christmas song, one note per click. Finish a song and you get a record for your jukebox. Put your ornament on the tree, and leave a letter to yourself in the mailbox. You get it back on Christmas Eve 2027.</p></div>
+      <div><h3>On the ice</h3><p>Click the snow with an empty hand for a snowball that never runs out, until January 2. The Hearth is the little cottage: have a hot cocoa, or light a candle for someone you miss.</p></div>
+      <div><h3>Send a present</h3><p><code>/present &lt;name&gt;</code> gives another player a present with a friendly tag. It's free, up to five a day, and it waits for them if they're offline. Your own present opens on Christmas Eve with <code>/present</code>.</p></div>
+      <div><h3>Presents while you play</h3><p>Out in the survival world, a present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have five minutes. Up to two a day.</p></div>
+      <div data-until="2027-01-02"><h3>Photo event</h3><p>Take pictures of the new spawn for this website and earn rewards in game. Type <code>/photos</code> to start. It ends January 2.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" aria-labelledby="levels">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Step 2 · Earn</span><h2 id="levels">Season Levels</h2>
-      <p>Finish challenges to reach each Season Level. Every level gives something to wear.</p></div>
-    <div class="table-wrap"><table>
-      <thead><tr><th scope="col">Season Level</th><th scope="col">Challenges</th><th scope="col">Looks</th><th scope="col">Rewards</th></tr></thead>
+<section class="night" aria-labelledby="season">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="season">The Winter Season</h2>
+      <p>Play challenges, earn the Frostbound set and winter hats, and light the Great Tree together. Type <code>/season</code> to start. It runs December 1 to January 3.</p></div>
+    <div class="split">
+      <div class="panel"><h3>How it works</h3><ul>
+        <li><strong>Five new challenges every Monday.</strong> Earlier weeks stay open, so you can catch up.</li>
+        <li><strong>Finish 20 challenges</strong> and you've finished the season.</li>
+        <li>Challenges only count while you're moving around, not while you're AFK.</li></ul></div>
+      <div class="panel"><h3>Weekly bonus</h3>
+        <p>Finish four challenges in week 1, 2 or 3 for the Frostbound <strong>sword</strong>, <strong>axe</strong> or <strong>pickaxe</strong>. Weeks 4 and 5 give two Snow Globe Keys.</p>
+        <div class="icons"><img class="pix" src="assets/img/winter/frostbound-sword.png" width="128" height="128" alt="Frostbound Sword"><img class="pix" src="assets/img/winter/frostbound-axe.png" width="128" height="128" alt="Frostbound Axe"><img class="pix" src="assets/img/winter/frostbound-pickaxe.png" width="128" height="128" alt="Frostbound Pickaxe"></div></div>
+    </div>
+    <h3 id="weeks">The five weeks</h3>
+    <ol class="weeks">
+      <li><strong>First Snow</strong><span class="when">December 1</span></li>
+      <li><strong>Into the Nether</strong><span class="when">December 7</span></li>
+      <li><strong>Deep Below</strong><span class="when">December 14</span></li>
+      <li><strong>Cold Water</strong><span class="when">December 21</span></li>
+      <li><strong>The Last Night</strong><span class="when">December 28</span></li>
+    </ol>
+    <p>In the last week, "loot End city chests" is easy in the <a href="#end-world">End World</a>.</p>
+  </div>
+</section>
+
+<section aria-labelledby="levels">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="levels">Season Levels</h2>
+      <p>Every level gives you something to wear. Finish the season and you have the full eight-piece Frostbound set: five pieces from levels, three from the weekly bonus. A full set also gives a Relic Key.</p></div>
+    <div class="table-wrap"><table class="rows">
+      <thead><tr><th scope="col">Level</th><th scope="col">Challenges</th><th scope="col">Looks</th><th scope="col">Rewards</th></tr></thead>
       <tbody>
-        <tr><td><span class="tag">Level 1</span></td><td class="num">3</td><td><div class="lv-pics"><img src="assets/img/winter/hat-fox.webp" width="191" height="200" alt="Snow Fox Ears"></div></td><td><strong>Snow Fox Ears</strong>, Vote Key, Snow Globe Key</td></tr>
-        <tr><td><span class="tag">Level 2</span></td><td class="num">7</td><td><div class="lv-pics"><img class="pix" src="assets/img/winter/frostbound-helmet.png" width="128" height="128" alt="Frostbound Helmet"></div></td><td><strong>Frostbound Helmet</strong>, [Winterborn] title, $2,500, Snow Globe Key</td></tr>
-        <tr><td><span class="tag">Level 3</span></td><td class="num">12</td><td><div class="lv-pics"><img src="assets/img/winter/hat-crown.webp" width="191" height="200" alt="Frost Crown"><img class="pix" src="assets/img/winter/frostbound-chestplate.png" width="128" height="128" alt="Frostbound Chestplate"></div></td><td><strong>Frost Crown</strong>, <strong>Frostbound Chestplate</strong>, Bonus Key, $5,000, Snow Globe Key</td></tr>
-        <tr><td><span class="tag">Level 4</span></td><td class="num">16</td><td><div class="lv-pics"><img class="pix" src="assets/img/winter/frostbound-leggings.png" width="128" height="128" alt="Frostbound Leggings"><img class="pix" src="assets/img/winter/frostbound-boots.png" width="128" height="128" alt="Frostbound Boots"></div></td><td><strong>Frostbound Leggings + Boots</strong>, Jackpot Key, Snow Globe Key</td></tr>
-        <tr><td><span class="tag">Level 5</span></td><td class="num">20</td><td><div class="lv-pics"><img src="assets/img/winter/hat-antlers.webp" width="191" height="200" alt="Reindeer Antlers"><img src="assets/img/winter/frostbound-wings.webp" width="520" height="325" alt="Frostbound Wings" style="width:4.5rem"></div></td><td><strong>Reindeer Antlers</strong>, <strong>Frostbound Wings</strong>, [Frostbound] title, Season Hall, 3 Snow Globe Keys</td></tr>
+        <tr><td><span class="tag">Level 1</span></td><td class="num" data-l="challenges">3</td><td><div class="lv-pics"><img src="assets/img/winter/hat-fox.webp" width="191" height="200" alt="Snow Fox Ears"></div></td><td><strong>Snow Fox Ears</strong>, Vote Key, Snow Globe Key</td></tr>
+        <tr><td><span class="tag">Level 2</span></td><td class="num" data-l="challenges">7</td><td><div class="lv-pics"><img class="pix" src="assets/img/winter/frostbound-helmet.png" width="128" height="128" alt="Frostbound Helmet"></div></td><td><strong>Frostbound Helmet</strong>, [Winterborn] title, $2,500, Snow Globe Key</td></tr>
+        <tr><td><span class="tag">Level 3</span></td><td class="num" data-l="challenges">12</td><td><div class="lv-pics"><img src="assets/img/winter/hat-crown.webp" width="191" height="200" alt="Frost Crown"><img class="pix" src="assets/img/winter/frostbound-chestplate.png" width="128" height="128" alt="Frostbound Chestplate"></div></td><td><strong>Frost Crown</strong>, <strong>Frostbound Chestplate</strong>, Bonus Key, $5,000, Snow Globe Key</td></tr>
+        <tr><td><span class="tag">Level 4</span></td><td class="num" data-l="challenges">16</td><td><div class="lv-pics"><img class="pix" src="assets/img/winter/frostbound-leggings.png" width="128" height="128" alt="Frostbound Leggings"><img class="pix" src="assets/img/winter/frostbound-boots.png" width="128" height="128" alt="Frostbound Boots"></div></td><td><strong>Frostbound Leggings and Boots</strong>, Jackpot Key, Snow Globe Key</td></tr>
+        <tr><td><span class="tag">Level 5</span></td><td class="num" data-l="challenges">20</td><td><div class="lv-pics"><img src="assets/img/winter/hat-antlers.webp" width="191" height="200" alt="Reindeer Antlers"><img src="assets/img/winter/frostbound-wings.webp" width="520" height="325" alt="Frostbound Wings" style="width:4.5rem"></div></td><td><strong>Reindeer Antlers</strong>, <strong>Frostbound Wings</strong>, [Frostbound] title, Season Hall, three Snow Globe Keys</td></tr>
       </tbody>
     </table></div>
-    <p class="muted" style="max-width:46rem">Finish the season and you have the full 8-piece Frostbound set: 5 pieces from Season Levels, 3 from the weekly bonus. Completing the set also gives a Relic Key.</p>
   </div>
 </section>
 
-<section aria-labelledby="looks">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Step 3 · Show off</span><h2 id="looks">The Frostbound set and winter hats</h2>
-      <p>Wear the Frostbound look with <code>/skins</code>. Wear winter hats with <code>/hats</code>: they go over your helmet, and your helmet's protection stays.</p></div>
+<section class="band" aria-labelledby="looks">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="looks">The Frostbound set and winter hats</h2>
+      <p>Wear the Frostbound look with <code>/skins</code>, and winter hats with <code>/hats</code>. Hats go over your helmet, and its protection stays.</p></div>
     <div class="looks">
-      <figure><img src="assets/img/winter/frostbound-set.webp" width="754" height="480" alt="A player in the full Frostbound set with Frostbound Wings" loading="lazy" style="width:min(100%,30rem)"><figcaption><strong>Frostbound set</strong>8 pieces: helmet, chestplate, leggings, boots, sword, axe, pickaxe and wings.</figcaption></figure>
-      <figure><div class="icons"><img class="pix" src="assets/img/winter/frostbound-helmet.png" width="128" height="128" alt="Frostbound Helmet" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-chestplate.png" width="128" height="128" alt="Frostbound Chestplate" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-leggings.png" width="128" height="128" alt="Frostbound Leggings" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-boots.png" width="128" height="128" alt="Frostbound Boots" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-sword.png" width="128" height="128" alt="Frostbound Sword" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-axe.png" width="128" height="128" alt="Frostbound Axe" loading="lazy"><img class="pix" src="assets/img/winter/frostbound-pickaxe.png" width="128" height="128" alt="Frostbound Pickaxe" loading="lazy"></div>
-        <img src="assets/img/winter/frostbound-wings.webp" width="520" height="325" alt="Frostbound Wings" loading="lazy" style="max-width:16rem"><figcaption><strong>Every piece</strong>Earn them in the Winter Season. The Snow Globe Crate is a bonus way to collect.</figcaption></figure>
-    </div>
-    <ul class="hats">
-      <li><img src="assets/img/winter/hat-fox.webp" width="191" height="200" alt="" loading="lazy"><strong>Snow Fox Ears</strong><span>Season Level 1</span></li>
-      <li><img src="assets/img/winter/hat-crown.webp" width="191" height="200" alt="" loading="lazy"><strong>Frost Crown</strong><span>Season Level 3</span></li>
-      <li><img src="assets/img/winter/hat-antlers.webp" width="191" height="200" alt="" loading="lazy"><strong>Reindeer Antlers</strong><span>Season Level 5</span></li>
-      <li><img src="assets/img/winter/hat-holly.webp" width="191" height="200" alt="" loading="lazy"><strong>Holly Antlers</strong><span>Rare. Snow Globe Crate only</span></li>
-      <li><img src="assets/img/winter/hat-frost.webp" width="191" height="200" alt="" loading="lazy"><strong>Frosted Antlers</strong><span>Rare. Snow Globe Crate only</span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="great-tree">
-  <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Together</span><h2 id="great-tree">Light the Great Tree</h2>
-      <p>Every challenge anyone finishes lights up the Great Tree. Everyone online shares the rewards.</p></div>
-    <div class="panel"><ul>
-      <li><strong>25%, 50% and 75%:</strong> everyone online gets a Snow Globe Key, and more lights appear on the tree.</li>
-      <li><strong>100%:</strong> the whole tree glows with fireworks, and everyone online gets 3 Snow Globe Keys + 2 Gift Keys.</li>
-    </ul></div>
-  </div>
-</section>
-
-<section aria-labelledby="crate">
-  <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Bonus</span><h2 id="crate">The Snow Globe Crate</h2>
-      <p>In the Market (<code>/warp market</code>), the old spawn. Snow Globes are a bonus way to collect. A Frostbound piece is guaranteed within 30 opens.</p></div>
-    <div class="panel">
-      <p><strong>Inside:</strong> Frostbound pieces, winter hats, Winter Relics, Gift Keys, flight time, End World passes and cozy winter kits.</p>
-      <p><strong>Snow Globe Keys come from:</strong></p>
-      <ul>
-        <li>Season Levels and the Great Tree</li>
-        <li><a href="vote.html">Voting</a> on every site</li>
-        <li>Gift Keys, with <code>/gift</code></li>
-        <li><code>/cratekeys snowglobe</code>: $3,000 in-game, up to 10 a day</li>
+      <figure><img src="assets/img/winter/frostbound-set.webp" width="754" height="480" alt="A player in the full Frostbound set with Frostbound Wings" loading="lazy" style="width:min(100%,32rem)"></figure>
+      <ul class="hats">
+        <li><img src="assets/img/winter/hat-fox.webp" width="191" height="200" alt="" loading="lazy"><strong>Snow Fox Ears</strong><span>Season Level 1</span></li>
+        <li><img src="assets/img/winter/hat-crown.webp" width="191" height="200" alt="" loading="lazy"><strong>Frost Crown</strong><span>Season Level 3</span></li>
+        <li><img src="assets/img/winter/hat-antlers.webp" width="191" height="200" alt="" loading="lazy"><strong>Reindeer Antlers</strong><span>Season Level 5</span></li>
+        <li><img src="assets/img/winter/hat-holly.webp" width="191" height="200" alt="" loading="lazy"><strong>Holly Antlers</strong><span>Rare, only from the Snow Globe Crate</span></li>
+        <li><img src="assets/img/winter/hat-frost.webp" width="191" height="200" alt="" loading="lazy"><strong>Frosted Antlers</strong><span>Rare, only from the Snow Globe Crate</span></li>
       </ul>
     </div>
   </div>
 </section>
 
+<section aria-labelledby="great-tree">
+  <div class="wrap split">
+    <div class="prose"><h2 id="great-tree">Light the Great Tree</h2>
+      <p>Every challenge anyone finishes lights up the Great Tree in the Market (<code>/warp market</code>). Everyone online shares the rewards.</p>
+      <ul>
+        <li><strong>25%, 50% and 75%:</strong> everyone online gets a Snow Globe Key, and more lights come on.</li>
+        <li><strong>100%:</strong> the whole tree glows with fireworks, and everyone online gets three Snow Globe Keys and two Gift Keys.</li>
+      </ul></div>
+    <div class="prose"><h2 id="crate">The Snow Globe Crate</h2>
+      <p>A bonus way to collect: Frostbound pieces, winter hats, Winter Relics, Gift Keys, flight time, End World passes and winter kits. A Frostbound piece is guaranteed within 30 opens. Type <code>/warp crates</code>.</p>
+      <p>Snow Globe Keys come from Season Levels, the Great Tree, <a href="vote.html">voting</a> on every site, Gift Keys, and <code>/cratekeys snowglobe</code> ($3,000 in game, up to ten a day).</p></div>
+  </div>
+</section>
+
 <section class="band" aria-labelledby="extras">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Also this winter</span><h2 id="extras">Gift Keys, the Crate Codex and Winter Relics</h2></div>
-    <div class="mini">
-      <div class="panel"><h3>Gift Keys</h3><p>Give a Gift Key with <code>/gift &lt;name&gt;</code>. Your friend gets a Snow Globe Key, and so do you. Give 5 for a Jackpot Key, 10 for a Relic Key.</p></div>
-      <div class="panel"><h3>Crate Codex</h3><p>Type <code>/codex</code>. Collect every reward in a crate to win a prize. Your past pulls count.</p></div>
-      <div class="panel"><h3>Winter Relics</h3><p>Series II: Frostbite Spear (4 exist), Glacier Boots (4) and Snowdrift Shovel (5), each numbered. Series I retires Jan 3. <code>/relics</code> opens the Relic Museum: who owns each serial and how to get a Relic Key.</p></div>
+  <div class="wrap">
+    <div class="sec-head"><h2 id="extras">Also this winter</h2></div>
+    <div class="items three">
+      <div><h3>Gift Keys</h3><p>Give one with <code>/gift &lt;name&gt;</code>. Your friend gets a Snow Globe Key, and so do you. Give five for a Jackpot Key, ten for a Relic Key.</p></div>
+      <div><h3>Crate Codex</h3><p>Type <code>/codex</code>. Collect every reward in a crate to win a prize. Your past pulls count.</p></div>
+      <div><h3>Winter Relics</h3><p>Series II: Frostbite Spear (4 exist), Glacier Boots (4) and Snowdrift Shovel (5), each numbered. Series I retires January 3. <code>/relics</code> shows who owns each one.</p></div>
+      <div><h3 id="end-world">The End World</h3><p>A fresh End with its own dragon and End cities, reset on the 1st of every month. Type <code>/endworld</code>. You need Settler rank, one visit to the main End, and a $5,000 pass or an End World Ticket.</p></div>
+      <div><h3 id="more">Faster ranks</h3><p>Ranks take far fewer hours now, and every earned rank has a perk. <a href="ranks.html">See the ranks</a>.</p></div>
+      <div><h3>Claim flight</h3><p>Reach Vanguard and finish 10 Adventure Board challenges since December 1. Then <code>/fly</code> in your own claim for $2,500 in game per hour.</p></div>
     </div>
   </div>
 </section>
 
-<section aria-labelledby="end-world">
-  <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">New world</span><h2 id="end-world">The End World</h2>
-      <p>A fresh End with its own dragon and End cities. It resets on the 1st of every month. Type <code>/endworld</code>.</p></div>
-    <div class="panel"><p><strong>To go, you need:</strong></p><ul>
-      <li>Settler rank or higher</li>
-      <li>To have been to the main End once</li>
-      <li>A $5,000 pass, or an End World Ticket from crates</li>
-    </ul></div>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="christmas">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">At spawn until January 4</span><h2 id="christmas">Christmas at spawn</h2>
-      <p>The whole spawn city is decorated, from the harbor up to the castle, and a Christmas ship is docked next to an iceberg. Type <code>/spawn</code> to see it. Java and Bedrock.</p></div>
-    <div class="mini">
-      <div class="panel"><h3>The Captain's hunt</h3><p>Ten big presents went overboard and they're hidden around spawn. Talk to the Captain on deck to start. Bring back all ten and you keep a bell with your name on it.</p></div>
-      <div class="panel"><h3>On the ship</h3><p>Ring the bells to play a Christmas song, one note per click. Finish a song and you get a record for your jukebox. Put your ornament on the tree, and leave a letter to yourself in the mailbox. You get it back on Christmas Eve 2027.</p></div>
-      <div class="panel"><h3>On the ice</h3><p>Click the snow with an empty hand for a snowball that never runs out (until January 2). The Hearth is the little cottage: have a hot cocoa, or light a candle for someone you miss.</p></div>
-      <div class="panel"><h3>Send a present</h3><p><code>/present &lt;name&gt;</code> gives another player a present with a friendly tag. It's free, up to 5 a day, and it waits for them if they're offline. Your own present opens on Christmas Eve with <code>/present</code>.</p></div>
-      <div class="panel"><h3>Presents while you play</h3><p>When you're out in the survival world, a present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have 5 minutes, and it opens when you walk up to it. Up to 2 a day.</p></div>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="more">
-  <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">More in the Winter Update</span><h2 id="more">Faster ranks and claim flight</h2>
-      <p>Ranks take way fewer hours now, and every earned rank has a perk. <a href="ranks.html">See the ranks</a>.</p></div>
-    <div class="panel"><p><strong>Claim flight:</strong> reach Vanguard and finish 10 Adventure Board challenges since Dec 1. Then <code>/fly</code> in your own claim for $2,500 in-game per hour.</p>
-      <p>Everything new: type <code>/whatsnew</code> in game, or read <a href="whats-new.html">What's new</a>.</p></div>
-  </div>
-</section>
-
-<section class="band" aria-labelledby="commands">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Quick commands</span><h2 id="commands">Winter in 10 commands</h2></div>
+<section aria-labelledby="commands">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="commands">Winter commands</h2></div>
     <ul class="cmds">
+      <li><code>/present &lt;name&gt;</code><span>Send a Christmas present</span></li>
+      <li><code>/photos</code><span>Join the photo event</span></li>
       <li><code>/season</code><span>Challenges and your Season Level</span></li>
       <li><code>/hats</code><span>Wear winter hats</span></li>
       <li><code>/skins</code><span>Wear the Frostbound look</span></li>
@@ -210,36 +165,41 @@
       <li><code>/codex</code><span>Your Crate Codex</span></li>
       <li><code>/relics</code><span>The Relic Museum</span></li>
       <li><code>/endworld</code><span>Go to the End World</span></li>
-      <li><code>/ranks</code><span>Ranks and perks</span></li>
-      <li><code>/whatsnew</code><span>Everything new</span></li>
     </ul>
   </div>
 </section>
-
-<section class="join-block" aria-labelledby="join-now">
-  <div class="wrap">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Ready to play?</span><h2 id="join-now">Come light the tree</h2>
-      <p>Copy the address, add the server in Minecraft, and type <code>/season</code>.</p></div>
-    <div class="plaque">
-  <div class="plaque-top"><span class="plaque-label">Server address</span><span class="status" data-state="unknown"><span class="dot"></span><span class="label">Checking status</span></span></div>
-  <div class="addr"><code>mc.rezzcraft.us</code><button class="btn btn-gold copy" type="button" data-copy="mc.rezzcraft.us">Copy</button></div>
-  <small>Bedrock (phone, Windows, console): same address, port <code>19132</code>.</small>
-</div>
-    <div class="ctas"><a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join the Discord</a><a class="btn btn-ghost" href="play.html">Step-by-step join guide</a></div>
+<section class="night" aria-labelledby="join-now">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="join-now">Come and see for yourself</h2>
+      <p>Copy the address, add it in Minecraft, and you'll land at the harbor. First time? Here's <a href="play.html">how to join</a>.</p></div>
+    <!-- entry --><div class="entry">
+  <img class="entry-icon" src="assets/img/icon-64.png" alt="" width="64" height="64">
+  <div>
+    <div class="entry-name">RezzCraft <span class="status" data-state="unknown"><span class="ping" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="label">Checking status</span></span></div>
+    <p class="motd"><b>pull up a chair, friend</b><span>cozy semi-vanilla survival</span> <i>Java &amp; Bedrock</i></p>
+  </div>
+  <div class="entry-join">
+    <span class="entry-addr">mc.rezzcraft.us</span>
+    <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
+    <small>Java and Bedrock use the same address. Bedrock port: <b>19132</b></small>
+  </div>
+</div><!-- /entry -->
   </div>
 </section>
 </main>
-<footer class="site-foot">
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-links">
-      <a href="winter.html">Winter</a><a href="whats-new.html">What's new</a><a href="play.html">How to join</a><a href="guide.html">Server guide</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a>
-      <a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a><a href="odds.html">Odds</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a><a href="map.html">Live map</a>
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
-    <p>Need help? <a href="support.html">Send us a ticket</a>, type <code>/ticket</code> in game, ask in our <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>, or email <span>support@rezzcraft.us</span>.</p>
-    <p class="fine">RezzCraft is a fan-run Minecraft server. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
   </div>
 </footer>
-<div class="playbar" hidden><span class="playbar-label">Play now</span><code>mc.rezzcraft.us</code><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy IP</button><a class="playbar-discord" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></div>
-<script src="assets/site.js" defer></script>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=1" defer></script>
 </body>
 </html>

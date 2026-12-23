@@ -6,46 +6,46 @@
 <title>What&#x27;s New on RezzCraft: Every Update, Newest First</title>
 <meta name="description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
 <link rel="canonical" href="https://www.rezzcraft.us/whats-new.html">
-<meta name="theme-color" content="#0e1511">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
 <meta property="og:title" content="What&#x27;s New on RezzCraft: Every Update, Newest First">
 <meta property="og:description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
 <meta property="og:url" content="https://www.rezzcraft.us/whats-new.html">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="What&#x27;s New on RezzCraft: Every Update, Newest First">
 <meta name="twitter:description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;600&family=Pixelify+Sans:wght@500;600&display=swap">
-<script>/* Halloween look until the spawn decor comes down (Nov 9, 9:10 AM CT), then the cozy MOTD look. */
-if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentElement.dataset.season = 'hallowed';</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=1">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<a class="skip" href="ranks.html#main">Skip to content</a>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="26" height="26"><span class="grad">RezzCraft</span></a>
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="winter.html">Winter</a><a href="play.html">How to join</a><a href="guide.html">Guide</a><a href="bounty-board.html">Bounty Board</a><a href="map.html">Map</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a><a href="rules.html">Rules</a><a href="support.html">Support</a>
-      <a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a>
-      <a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join Discord</a>
+      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="whats-new.html" aria-current="page">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
-<header class="page-head"><div class="wrap"><span class="eyebrow">Updates</span><h1 class="grad">What's new</h1><p>Everything we've added to the server, newest first. In game, type <code>/whatsnew</code>. New this winter? Start with <a href="winter.html">How winter works</a>.</p></div></header>
-<section style="padding-top:1rem"><div class="wrap changes">
-<section aria-labelledby="r-supporter-perks-dec-2026"><span class="eyebrow">Dec 21, 2026 – Dec 22, 2026</span><h2 id="r-supporter-perks-dec-2026">Supporter perks (Dec 2026)</h2><ul>
+<header class="page-head" data-pic="harbor"><div class="wrap"><h1>What's new</h1><p>Everything we've added to the server, newest first. In game, type <code>/whatsnew</code>. <span data-until="2027-01-03">For this winter, start with <a href="winter.html">Christmas and the Winter Season</a>.</span></p></div></header>
+<section><div class="wrap stack" style="gap:2.5rem"><div class="find"><label for="new-find">Search the updates</label><input id="new-find" type="search" data-find=".changes" placeholder="fishing, claims, /home" autocomplete="off"></div><p class="find-none" role="status" hidden>No update matches that. Try a shorter word.</p><div class="changes">
+<section aria-labelledby="r-supporter-perks-dec-2026"><h2 id="r-supporter-perks-dec-2026">Supporter perks (Dec 2026)</h2><p class="when">Dec 21, 2026 – Dec 22, 2026</p><ul>
 <li><h3>Try /ec and /craft Free</h3><p>Played 10 hours? /tryperks gives you 3 free days of /ec and /craft, anywhere.</p><div class="cmd-row"><code>/tryperks</code></div></li>
 <li><h3>Thank-You Fireworks</h3><p>Store buyers get a thank-you in chat and fireworks above them, and can say no first.</p></li>
 <li><h3>Quick Stack</h3><p>/qs puts items from your inventory into nearby chests that already hold them. Diamond, Netherite and VIP.</p><div class="cmd-row"><code>/quickstack</code><code>/qs</code></div></li>
@@ -55,7 +55,23 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>/ec and /craft for Supporter</h3><p>Supporter and VIP can now open their ender chest with /ec and a crafting table with /craft, anywhere.</p><div class="cmd-row"><code>/ec</code><code>/craft</code></div></li>
 <li><h3>/ec Pauses After a PvP Hit</h3><p>After a hit from or on another player, /ec won&#x27;t open for 15 seconds. Placed ender chests always open.</p><div class="cmd-row"><code>/ec</code></div></li>
 </ul></section>
-<section aria-labelledby="r-help-rebuild-dec-2026"><span class="eyebrow">Dec 21, 2026</span><h2 id="r-help-rebuild-dec-2026">Help Rebuild (Dec 2026)</h2><ul>
+<section aria-labelledby="r-fixes-dec-2026"><h2 id="r-fixes-dec-2026">Fixes (Dec 2026)</h2><p class="when">Dec 3, 2026 – Dec 22, 2026</p><ul>
+<li><h3>Boss Sounds Stay Nearby</h3><p>Wither spawns, Ender Dragon deaths and End portal openings no longer play for the whole server. Only players nearby hear them.</p></li>
+<li><h3>Website Links Open Again</h3><p>The website, rules, support and vote links in the Escape menu open now. The address is www.rezzcraft.us.</p></li>
+<li><h3>Linked Players Can Post Pictures</h3><p>If your Minecraft account is linked to Discord, you can now post pictures, share link previews and add reactions in our Discord.</p></li>
+<li><h3>Tags No Longer Flicker</h3><p>Tags in chat, the player list and over your head no longer disappear for a few seconds every 5 minutes.</p></li>
+<li><h3>Phantom Bounty Removed</h3><p>The &quot;Kill 6 phantoms&quot; bounty is gone from the Adventure Board; phantoms never spawn here, so it couldn&#x27;t be finished. Any board slot that had it got a fresh bounty with the same time left.</p></li>
+<li><h3>Trophy pickup hint</h3><p>Hitting your placed trophy now tells you to right-click it to pick it up; hitting someone else&#x27;s shows whose it is.</p></li>
+</ul></section>
+<section aria-labelledby="r-christmas-2026"><h2 id="r-christmas-2026">Christmas 2026</h2><p class="when">Dec 1, 2026 – Dec 22, 2026</p><ul>
+<li><h3>Spawn Photo Event</h3><p>Take pictures of the new spawn for our website and earn rewards in game. Type /photos to start. Ends January 2.</p><div class="cmd-row"><code>/photos</code></div></li>
+<li><h3>The Christmas Ship and ten lost presents</h3><p>A Christmas ship is docked beside an iceberg at spawn until January 4. Talk to the Captain, find ten lost presents hidden around the spawn, and keep a bell with your name on it. You can also ring the ship&#x27;s bells to play songs, put your ornament on the tree, throw snowballs, have cocoa at the Hearth, and leave a letter to yourself for Christmas Eve 2027.</p><div class="cmd-row"><code>/spawn</code><code>/shipmusic</code></div></li>
+<li><h3>Presents That Drop While You Play</h3><p>While you&#x27;re out in the survival world, a Christmas present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have 5 minutes, and it opens when you walk up to it. Up to two a day until January 4.</p></li>
+<li><h3>Give a Christmas present</h3><p>Use /present &lt;name&gt; to give another player a gift box with a friendly tag, up to five a day. If they are offline, it waits for them. Your own present opens on Christmas Eve.</p><div class="cmd-row"><code>/present</code></div></li>
+<li><h3>Christmas comes to the spawn city</h3><p>The whole spawn city is decorated for Christmas: lit trees, presents, garland, snowmen, light strings and falling snow, from the harbor up to the castle.</p></li>
+<li><h3>Christmas Night Show (Dec 19)</h3><p>Christmas music and a big fireworks show at the tree in the Market (the old spawn) on Sat Dec 19 at 9 PM CT.</p></li>
+</ul></section>
+<section aria-labelledby="r-help-rebuild-dec-2026"><h2 id="r-help-rebuild-dec-2026">Help Rebuild (Dec 2026)</h2><p class="when">Dec 21, 2026</p><ul>
 <li><h3>Website Guide Rebuilt</h3><p>The guide on rezzcraft.us now matches /guide in game: 13 sections, including everything from the Suggestions Update.</p></li>
 <li><h3>Rezz Knows the New Commands</h3><p>Rezz can now point you to /relicpowers, /wrench, /fishmarket, /almanac, /sellorders, /undosell, /arenabuild, /event and /info. Before, it stayed quiet when the answer needed one of them.</p><div class="cmd-row"><code>/rezz</code></div></li>
 <li><h3>Rezz Answers Chat Questions</h3><p>When you ask a how-to question in chat and nobody answers within a few seconds, Rezz whispers you the answer. Only you see it. Type /rezzhints off to stop them.</p><div class="cmd-row"><code>/rezzhints</code></div></li>
@@ -72,14 +88,14 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>/info Works for Everyone</h3><p>/info and /info &lt;chapter&gt; now open the server info chapters for every player (before, most players got &quot;Unknown command&quot;). The chapters were rewritten too.</p><div class="cmd-row"><code>/info</code><code>/inform</code></div></li>
 <li><h3>/head Gives Your Own Head</h3><p>The /head perk gives your own head, as intended. Staff keep the full command.</p><div class="cmd-row"><code>/head</code></div></li>
 </ul></section>
-<section aria-labelledby="r-ticket-fixes-dec-2026"><span class="eyebrow">Dec 20, 2026 – Dec 21, 2026</span><h2 id="r-ticket-fixes-dec-2026">Ticket fixes (Dec 2026)</h2><ul>
+<section aria-labelledby="r-ticket-fixes-dec-2026"><h2 id="r-ticket-fixes-dec-2026">Ticket fixes (Dec 2026)</h2><p class="when">Dec 20, 2026 – Dec 21, 2026</p><ul>
 <li><h3>Storm Call Works in Rain on Bedrock</h3><p>On Bedrock, the Stormrider Trident&#x27;s Storm Call launch now also works in rain and water.</p></li>
 <li><h3>Heartwood Axe Clears Big Trees</h3><p>The Heartwood Axe now brings down full-size giant spruce and jungle trees in one go. Before, it stopped partway and left the tops standing.</p></li>
 <li><h3>Resource World Doorway at Spawn</h3><p>There&#x27;s a Resource World doorway at the harbor by /spawn. Walk through it and you&#x27;re there.</p></li>
 <li><h3>Relics and Skinned Items Can&#x27;t Be Salvaged</h3><p>The salvage block no longer turns Relics or items with a skin into scrap. To salvage a skinned item, take the skin off first with /skins.</p><div class="cmd-row"><code>/skins</code></div></li>
 <li><h3>Nether Portals Near Spawn</h3><p>If your Nether portal would come out inside spawn, you now arrive at the spawn Nether portal, and no new portal gets built in the city.</p></li>
 </ul></section>
-<section aria-labelledby="r-suggestions-update-dec-2026"><span class="eyebrow">Dec 8, 2026 – Dec 21, 2026</span><h2 id="r-suggestions-update-dec-2026">Suggestions Update (Dec 2026)</h2><ul>
+<section aria-labelledby="r-suggestions-update-dec-2026"><h2 id="r-suggestions-update-dec-2026">Suggestions Update (Dec 2026)</h2><p class="when">Dec 8, 2026 – Dec 21, 2026</p><ul>
 <li><h3>Staff and Helper Icons</h3><p>Staff and Helpers have icons in chat, tab and over their heads, on Bedrock too (Java: accept the server pack).</p></li>
 <li><h3>More Skill XP from the Ender Dragon</h3><p>The Ender Dragon gives a lot more combat skill XP.</p></li>
 <li><h3>Builder&#x27;s Wrench</h3><p>Buy it once for $250,000 with /wrench and turn stairs, logs, fences, walls and more in place, in your own claims or ones you are trusted in.</p><div class="cmd-row"><code>/wrench</code></div></li>
@@ -115,39 +131,25 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Relic Crate Says &quot;All Claimed&quot;</h3><p>Every current Relic has been claimed, so a Relic roll in the Relic Crate pays 2 Jackpot Keys + $50,000 instead. Save Relic Keys for the next series.</p></li>
 <li><h3>Vote Links on Discord</h3><p>#vote has direct links to all 10 vote sites.</p></li>
 </ul></section>
-<section aria-labelledby="r-fixes-dec-2026"><span class="eyebrow">Dec 3, 2026 – Dec 21, 2026</span><h2 id="r-fixes-dec-2026">Fixes (Dec 2026)</h2><ul>
-<li><h3>Website Links Open Again</h3><p>The website, rules, support and vote links in the Escape menu open now. The address is www.rezzcraft.us.</p></li>
-<li><h3>Linked Players Can Post Pictures</h3><p>If your Minecraft account is linked to Discord, you can now post pictures, share link previews and add reactions in our Discord.</p></li>
-<li><h3>Tags No Longer Flicker</h3><p>Tags in chat, the player list and over your head no longer disappear for a few seconds every 5 minutes.</p></li>
-<li><h3>Phantom Bounty Removed</h3><p>The &quot;Kill 6 phantoms&quot; bounty is gone from the Adventure Board; phantoms never spawn here, so it couldn&#x27;t be finished. Any board slot that had it got a fresh bounty with the same time left.</p></li>
-<li><h3>Trophy pickup hint</h3><p>Hitting your placed trophy now tells you to right-click it to pick it up; hitting someone else&#x27;s shows whose it is.</p></li>
-</ul></section>
-<section aria-labelledby="r-christmas-2026"><span class="eyebrow">Dec 1, 2026 – Dec 21, 2026</span><h2 id="r-christmas-2026">Christmas 2026</h2><ul>
-<li><h3>The Christmas Ship and ten lost presents</h3><p>A Christmas ship is docked beside an iceberg at spawn until January 4. Talk to the Captain, find ten lost presents hidden around the spawn, and keep a bell with your name on it. You can also ring the ship&#x27;s bells to play songs, put your ornament on the tree, throw snowballs, have cocoa at the Hearth, and leave a letter to yourself for Christmas Eve 2027.</p><div class="cmd-row"><code>/spawn</code><code>/shipmusic</code></div></li>
-<li><h3>Presents That Drop While You Play</h3><p>While you&#x27;re out in the survival world, a Christmas present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have 5 minutes, and it opens when you walk up to it. Up to two a day until January 4.</p></li>
-<li><h3>Give a Christmas present</h3><p>Use /present &lt;name&gt; to give another player a gift box with a friendly tag, up to five a day. If they are offline, it waits for them. Your own present opens on Christmas Eve.</p><div class="cmd-row"><code>/present</code></div></li>
-<li><h3>Christmas comes to the spawn city</h3><p>The whole spawn city is decorated for Christmas: lit trees, presents, garland, snowmen, light strings and falling snow, from the harbor up to the castle.</p></li>
-<li><h3>Christmas Night Show (Dec 19)</h3><p>Christmas music and a big fireworks show at the tree in the Market (the old spawn) on Sat Dec 19 at 9 PM CT.</p></li>
-</ul></section>
-<section aria-labelledby="r-full-bright"><span class="eyebrow">Dec 14, 2026</span><h2 id="r-full-bright">Full Bright</h2><ul>
+<section aria-labelledby="r-full-bright"><h2 id="r-full-bright">Full Bright</h2><p class="when">Dec 14, 2026</p><ul>
 <li><h3>Full Bright</h3><p>Type /fullbright (or /nv) to see in the dark. Free for everyone, on Java and Bedrock, and it shows up on stream.</p><div class="cmd-row"><code>/fullbright</code><code>/nv</code><code>/nightvision</code></div></li>
 </ul></section>
-<section aria-labelledby="r-tickets-dec-2026"><span class="eyebrow">Dec 8, 2026</span><h2 id="r-tickets-dec-2026">Tickets (Dec 2026)</h2><ul>
+<section aria-labelledby="r-tickets-dec-2026"><h2 id="r-tickets-dec-2026">Tickets (Dec 2026)</h2><p class="when">Dec 8, 2026</p><ul>
 <li><h3>Vote Party Pays Offline Voters</h3><p>Everyone who votes toward a Vote Party now gets the bonus; if you are offline when it hits, it waits for your next login.</p></li>
 <li><h3>Angler Step 3 = Fish Up 75 Catches</h3><p>The Angler questline step 3 is now &quot;Fish up 75 more catches&quot; (was 2 rare treasures, nearly impossible here). Week 4 season challenge is now &quot;Fish up 60 catches&quot;.</p></li>
 </ul></section>
-<section aria-labelledby="r-suggestions-dec-2026"><span class="eyebrow">Dec 6, 2026</span><h2 id="r-suggestions-dec-2026">Suggestions (Dec 2026)</h2><ul>
+<section aria-labelledby="r-suggestions-dec-2026"><h2 id="r-suggestions-dec-2026">Suggestions (Dec 2026)</h2><p class="when">Dec 6, 2026</p><ul>
 <li><h3>Spawn in /warp</h3><p>/warp now has a Spawn button at the top, and /warp spawn takes you to spawn (same 5 second countdown as /spawn).</p><div class="cmd-row"><code>/warp</code><code>/warp spawn</code></div></li>
 <li><h3>Rare Bounty Boss Bar</h3><p>When a rare bounty starts, everyone sees a purple boss bar with the target, the prize and the time left, until someone wins it or time runs out.</p></li>
 <li><h3>/home From Creative</h3><p>You can now use /home from the Creative world to go straight back to your home. (Setting homes in Creative is still off.)</p><div class="cmd-row"><code>/home</code></div></li>
 <li><h3>#music Channel on Discord</h3><p>There&#x27;s a #music channel on Discord again for sharing songs and playlists.</p></li>
 </ul></section>
-<section aria-labelledby="r-new-spawn-12-5"><span class="eyebrow">Dec 5, 2026</span><h2 id="r-new-spawn-12-5">New Spawn (12/5)</h2><ul>
+<section aria-labelledby="r-new-spawn-12-5"><h2 id="r-new-spawn-12-5">New Spawn (12/5)</h2><p class="when">Dec 5, 2026</p><ul>
 <li><h3>Old Spawn Voyager (first 25 arrivals)</h3><p>The first 25 players to reach the boat dock at the old 2023 city get the exclusive Old Spawn Voyager status (never sold) and the Pirate Ship mount. Open until Dec 8, 7:53 PM CT.</p></li>
 <li><h3>New Spawn: the Old 2023 City + the Market</h3><p>Spawn moved to the old 2023 city by the harbor. The old spawn is now the Market (shops, farms, hotels, PvP), reached with /warp market.</p><div class="cmd-row"><code>/spawn</code><code>/warp market</code><code>/warp oldspawn</code></div></li>
 <li><h3>Build the New Spawn (player vote)</h3><p>Players pick where the new spawn&#x27;s things go: nominate a spot, then everyone votes. Winners get a plaque, the City Planner title, +1 home, cash and a Relic Key; most wins = Master Planner.</p><div class="cmd-row"><code>/spawnvote</code></div></li>
 </ul></section>
-<section aria-labelledby="r-winter-crates-cosmetics-dec-2026"><span class="eyebrow">Dec 1, 2026 – Dec 5, 2026</span><h2 id="r-winter-crates-cosmetics-dec-2026">Winter Crates &amp; Cosmetics (Dec 2026)</h2><ul>
+<section aria-labelledby="r-winter-crates-cosmetics-dec-2026"><h2 id="r-winter-crates-cosmetics-dec-2026">Winter Crates &amp; Cosmetics (Dec 2026)</h2><p class="when">Dec 1, 2026 – Dec 5, 2026</p><ul>
 <li><h3>Snow Day launch gift</h3><p>Launch day snow and fireworks; your first login within 72 hours of the launch gives a free Snow Globe Key (once per account).</p></li>
 <li><h3>Winter scoreboard + tips</h3><p>The sidebar and player list show your season progress and the Great Tree; winter tips rotate in chat while the season runs.</p></li>
 <li><h3>Winter Season: cosmetics at every level</h3><p>Season Levels now also give winter cosmetics and a Snow Globe Key, so finishing the season earns the whole Frostbound set and three hats without a crate.</p><div class="cmd-row"><code>/season</code></div></li>
@@ -163,7 +165,7 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>End World Tickets</h3><p>A free End World pass from crates (instead of $5,000). Rank and main-End rules still apply.</p><div class="cmd-row"><code>/endworld</code></div></li>
 <li><h3>Crate Codex</h3><p>Every crate reward you pull is added to your Codex. Collect a whole crate for a prize: Vote = 2 Bonus Keys, Bonus = 2 Jackpot Keys, Jackpot or Snow Globe = a Relic Key.</p><div class="cmd-row"><code>/codex</code></div></li>
 </ul></section>
-<section aria-labelledby="r-winter-update-12-1"><span class="eyebrow">Dec 1, 2026 – Dec 4, 2026</span><h2 id="r-winter-update-12-1">Winter Update (12/1)</h2><ul>
+<section aria-labelledby="r-winter-update-12-1"><h2 id="r-winter-update-12-1">Winter Update (12/1)</h2><p class="when">Dec 1, 2026 – Dec 4, 2026</p><ul>
 <li><h3>Rank icons in your tag</h3><p>Coal, Iron, Diamond and Netherite ranks now show their item icon inside the tag brackets, tinted in the rank&#x27;s color. Idea from FirebirdAD03.</p><div class="cmd-row"><code>/tags</code></div></li>
 <li><h3>Your title shows in chat</h3><p>The title you wear (like [Witherbane] or [Winterborn]) now shows after your name in chat too, not just in the player list and above your head.</p><div class="cmd-row"><code>/tags</code></div></li>
 <li><h3>VIP Sell Wand</h3><p>VIP Supporters get a Sell Wand that sells a chest&#x27;s or barrel&#x27;s contents at /sellall prices, in their own claims.</p><div class="cmd-row"><code>/sellwand</code></div></li>
@@ -185,10 +187,10 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Claim Flight (/fly in Your Own Claim)</h3><p>Fly inside your own land - earned through play (never sold), paid for with in-game money on a timer.</p><div class="cmd-row"><code>/fly</code><code>/fly buy</code><code>/fly info</code><code>/claimfly</code></div></li>
 <li><h3>Christmas Tree in the Market</h3><p>A Christmas tree and decorations are up in the Market (the old spawn) until Jan 4. It is also the Great Tree the Winter Season lights up.</p></li>
 </ul></section>
-<section aria-labelledby="r-new-players-12-3"><span class="eyebrow">Dec 3, 2026</span><h2 id="r-new-players-12-3">New Players (12/3)</h2><ul>
+<section aria-labelledby="r-new-players-12-3"><h2 id="r-new-players-12-3">New Players (12/3)</h2><p class="when">Dec 3, 2026</p><ul>
 <li><h3>Newcomer Pairing</h3><p>When a new player joins, regulars who are online get a private heads-up so someone can say hi and team up; new players get a private offer to be paired with a regular.</p></li>
 </ul></section>
-<section aria-labelledby="r-fixes"><span class="eyebrow">Aug 3, 2026 – Nov 29, 2026</span><h2 id="r-fixes">Fixes</h2><ul>
+<section aria-labelledby="r-fixes"><h2 id="r-fixes">Fixes</h2><p class="when">Aug 3, 2026 – Nov 29, 2026</p><ul>
 <li><h3>Shop Bank Holds XP Levels and Vote Points Again</h3><p>Your player shop bank offers XP levels and vote points again.</p></li>
 <li><h3>More Items Can Be Sold</h3><p>You can now sell amethyst, slime and resin blocks, resin clumps, cooked cod and salmon, and pale oak logs.</p></li>
 <li><h3>Crate Area Signs Readable</h3><p>The Hall of Fame and Top Voters signs at the crates no longer sit on top of each other.</p></li>
@@ -231,14 +233,14 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Fix: Can&#x27;t Break Blocks After /rtp</h3><p>Fixed a bug where some players couldn&#x27;t break blocks (red screen edge, or nether fog on Bedrock) after random-teleporting far out.</p><div class="cmd-row"><code>/rtp</code></div></li>
 <li><h3>Summer Fixes: Homes, Pocket Bench, Rank Items, Wither Skulls</h3><p>Ranked players get their full home count, the Pocket Bench opens a crafting grid, rank items no longer say &#x27;no permission&#x27;, and a wither skull pickup exploit was closed.</p><div class="cmd-row"><code>/sethome</code><code>/home</code></div></li>
 </ul></section>
-<section aria-labelledby="r-unscheduled"><span class="eyebrow">Nov 26, 2026</span><h2 id="r-unscheduled">Other updates</h2><ul>
+<section aria-labelledby="r-unscheduled"><h2 id="r-unscheduled">Other updates</h2><p class="when">Nov 26, 2026</p><ul>
 <li><h3>Bedrock Players Can Buy From the Store</h3><p>Bedrock players can now buy ranks and cosmetics: type /buy in game, or use the website store with your name including the dot.</p><div class="cmd-row"><code>/buy</code></div></li>
 </ul></section>
-<section aria-labelledby="r-crate-overhaul-11-16"><span class="eyebrow">Nov 16, 2026</span><h2 id="r-crate-overhaul-11-16">Crate Overhaul (11/16)</h2><ul>
+<section aria-labelledby="r-crate-overhaul-11-16"><h2 id="r-crate-overhaul-11-16">Crate Overhaul (11/16)</h2><p class="when">Nov 16, 2026</p><ul>
 <li><h3>Relic Crate &amp; Numbered Relics</h3><p>A new top-tier Relic Crate gives rare, numbered Relic tools and armor with over-max enchants.</p><div class="cmd-row"><code>/relics</code></div></li>
 <li><h3>Crate Overhaul: New Prizes &amp; Hall of Fame</h3><p>Vote, Bonus and Jackpot crates got new prize tables and big-win announcements.</p><div class="cmd-row"><code>/cratekeys</code></div></li>
 </ul></section>
-<section aria-labelledby="r-thanksgiving-2026"><span class="eyebrow">Nov 15, 2026 – Nov 16, 2026</span><h2 id="r-thanksgiving-2026">Thanksgiving 2026</h2><ul>
+<section aria-labelledby="r-thanksgiving-2026"><h2 id="r-thanksgiving-2026">Thanksgiving 2026</h2><p class="when">Nov 15, 2026 – Nov 16, 2026</p><ul>
 <li><h3>Turkey Hunt</h3><p>Nov 16-30, escaped turkeys pop up near players exploring away from spawn - hit one to catch it for cash.</p><div class="cmd-row"><code>/harvest</code></div></li>
 <li><h3>Thanksgiving Tab List, Sidebar &amp; Tips</h3><p>The tab list and sidebar get a Thanksgiving look with live Feast progress, plus an hourly event tip in chat.</p><div class="cmd-row"><code>/announcements</code></div></li>
 <li><h3>Harvest Week on the Adventure Board</h3><p>Five Thanksgiving challenges on the Adventure Board pay cash and keys through Nov 30.</p><div class="cmd-row"><code>/harvest</code><code>/thanksgiving</code><code>/adv</code></div></li>
@@ -246,7 +248,7 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Harvest Set (Thanksgiving store set)</h3><p>A $4.99 Thanksgiving cosmetic set: autumn armor, matching tools and turkey-tail wings, on sale through Nov 30.</p><div class="cmd-row"><code>/skins</code><code>/wings</code><code>/buy</code></div></li>
 <li><h3>Giant Turkey at Spawn</h3><p>A giant block-built turkey and Thanksgiving decorations landed at spawn.</p></li>
 </ul></section>
-<section aria-labelledby="r-catch-up-since-v5-2"><span class="eyebrow">Oct 27, 2026 – Nov 16, 2026</span><h2 id="r-catch-up-since-v5-2">Updates since the Fall Update</h2><ul>
+<section aria-labelledby="r-catch-up-since-v5-2"><h2 id="r-catch-up-since-v5-2">Updates since the Fall Update</h2><p class="when">Oct 27, 2026 – Nov 16, 2026</p><ul>
 <li><h3>Reddit Posts Channel on Discord</h3><p>A Discord channel automatically posts every new RezzCraft Reddit post.</p></li>
 <li><h3>/trial Shows Price, Countdown &amp; Keep-It Link</h3><p>Trials now show the item&#x27;s price, a countdown and when it leaves the shelf, with a one-click link to keep it.</p><div class="cmd-row"><code>/trial</code></div></li>
 <li><h3>&quot;RC »&quot; Message Style</h3><p>Server messages switch to one short &#x27;RC »&#x27; prefix with far fewer bold, all-caps lines.</p></li>
@@ -308,7 +310,7 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Support Tickets from the Website</h3><p>Open a support ticket from the website&#x27;s Support page; staff replies show up in game.</p><div class="cmd-row"><code>/ticket</code><code>/treply &lt;n&gt;</code></div></li>
 <li><h3>RezzCraft Website</h3><p>RezzCraft has a website at www.rezzcraft.us with how to join, a server guide, ranks, vote links, rules and support.</p></li>
 </ul></section>
-<section aria-labelledby="r-v5-2-fall-update-oct-25-26"><span class="eyebrow">Oct 18, 2026 – Oct 26, 2026</span><h2 id="r-v5-2-fall-update-oct-25-26">v5.2 Fall Update (Oct 25-26)</h2><ul>
+<section aria-labelledby="r-v5-2-fall-update-oct-25-26"><h2 id="r-v5-2-fall-update-oct-25-26">v5.2 Fall Update (Oct 25-26)</h2><p class="when">Oct 18, 2026 – Oct 26, 2026</p><ul>
 <li><h3>Vote Rewards</h3><p>Every vote pays cash, claim blocks and a Vote Key, with big bonuses for voting on every site.</p><div class="cmd-row"><code>/vote</code></div></li>
 <li><h3>Stronger Starter Kit</h3><p>New players start with full iron armor, a shield and a bed instead of leather armor.</p><div class="cmd-row"><code>/kit starter</code></div></li>
 <li><h3>Store &amp; Earned Rank Tags</h3><p>Your store rank and earned rank show side by side in the tab list and above your head.</p></li>
@@ -339,11 +341,11 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Store Ranks: Looks &amp; Convenience Only</h3><p>Store ranks no longer sell gameplay power - rank items are cosmetic, and /ranks only lists perks that really work.</p><div class="cmd-row"><code>/ranks</code><code>/claimrankitems</code><code>/monthlyitems</code><code>/homelimit</code></div></li>
 <li><h3>Live Player Count on Discord</h3><p>Discord status channels show the live player count and server status again.</p></li>
 </ul></section>
-<section aria-labelledby="r-halloween-2026"><span class="eyebrow">Oct 24, 2026 – Oct 25, 2026</span><h2 id="r-halloween-2026">Halloween 2026</h2><ul>
+<section aria-labelledby="r-halloween-2026"><h2 id="r-halloween-2026">Halloween 2026</h2><p class="when">Oct 24, 2026 – Oct 25, 2026</p><ul>
 <li><h3>Crate Hall Redesign</h3><p>The crate hall in the Market (the old spawn) was rearranged so every crate is easy to find, and /allcrates explains where they are.</p><div class="cmd-row"><code>/allcrates</code><code>/crates</code><code>/cratekeys</code></div></li>
 <li><h3>Coin-Only Cosmetics</h3><p>New cosmetics you can only get with cosmetic coins: balloons, pets, hats and live name tags.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
 </ul></section>
-<section aria-labelledby="r-established-pre-oct"><span class="eyebrow">Jun 14, 2026 – Aug 17, 2026</span><h2 id="r-established-pre-oct">Before October 2026</h2><ul>
+<section aria-labelledby="r-established-pre-oct"><h2 id="r-established-pre-oct">Before October 2026</h2><p class="when">Jun 14, 2026 – Aug 17, 2026</p><ul>
 <li><h3>Teleport Menus with Confirm</h3><p>/tpa, /spawn and /warp open simple menus with a confirm step, and /warp lists destinations.</p><div class="cmd-row"><code>/tpa</code><code>/spawn</code><code>/warp</code></div></li>
 <li><h3>Accurate Ping in Tab</h3><p>The tab list shows a correct ping for every player, including Bedrock.</p></li>
 <li><h3>Spawner Gamble (Resource World)</h3><p>Breaking a natural spawner in the Resource World rolls the dice - you might get a different, even legendary, spawner.</p></li>
@@ -368,19 +370,19 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Claim Kit, Claim Info &amp; Claim Border</h3><p>Get a free golden shovel kit, read how claiming works, and see your claim&#x27;s border.</p><div class="cmd-row"><code>/claimkit</code><code>/claiminfo</code><code>/claimborder</code><code>/cb</code></div></li>
 <li><h3>/stuck</h3><p>Stuck somewhere? /stuck reports it and helps you get out.</p><div class="cmd-row"><code>/stuck</code></div></li>
 </ul></section>
-<section aria-labelledby="r-4-0-pvp-aug-2026"><span class="eyebrow">Aug 6, 2026 – Aug 8, 2026</span><h2 id="r-4-0-pvp-aug-2026">4.0 PvP (Aug 2026)</h2><ul>
+<section aria-labelledby="r-4-0-pvp-aug-2026"><h2 id="r-4-0-pvp-aug-2026">4.0 PvP (Aug 2026)</h2><p class="when">Aug 6, 2026 – Aug 8, 2026</p><ul>
 <li><h3>/infectvillager</h3><p>Turn one of your villagers into a zombie villager so you can cure it for cheaper trades.</p><div class="cmd-row"><code>/infectvillager</code><code>/curevillager</code></div></li>
 <li><h3>Mob Stacking</h3><p>Some hostile mobs stack into one mob with a count to cut lag, with the same drops and XP.</p></li>
 <li><h3>FFA Arena</h3><p>Jump into a free-for-all arena with a kit and instant respawns while your real gear stays safe.</p><div class="cmd-row"><code>/ffa</code><code>/ffa leave</code></div></li>
 <li><h3>Duels &amp; Ranked PvP</h3><p>Fight other players 1v1 in separate arenas with loaned kits - your real gear is always safe.</p><div class="cmd-row"><code>/duel &lt;name&gt;</code><code>/queue</code><code>/spectate &lt;name&gt;</code><code>/duelreset</code></div></li>
 </ul></section>
-<section aria-labelledby="r-3-4-0-aug-2026"><span class="eyebrow">Aug 3, 2026</span><h2 id="r-3-4-0-aug-2026">3.4.0 (Aug 2026)</h2><ul>
+<section aria-labelledby="r-3-4-0-aug-2026"><h2 id="r-3-4-0-aug-2026">3.4.0 (Aug 2026)</h2><p class="when">Aug 3, 2026</p><ul>
 <li><h3>Smoother Elytra Flight</h3><p>Terrain loads fast enough to keep up while you glide.</p></li>
 <li><h3>Random Teleport Cooldown by Rank</h3><p>Your /rtp cooldown gets shorter as you rank up, and Explorer and above skip it entirely.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
 <li><h3>Faster Teleports by Rank</h3><p>Higher ranks teleport faster with /tpa, /home, /spawn and /warp.</p><div class="cmd-row"><code>/tpa</code><code>/home</code><code>/spawn</code><code>/warp</code></div></li>
 <li><h3>Extra Shop &amp; Auction Slots (/slots)</h3><p>Spend in-game money to permanently add more chest shop or auction slots on top of your rank.</p><div class="cmd-row"><code>/slots</code><code>/buyslot shop</code><code>/buyslot ah</code></div></li>
 </ul></section>
-<section aria-labelledby="r-3-2-3-3-jul-aug-2026"><span class="eyebrow">Jul 25, 2026 – Aug 1, 2026</span><h2 id="r-3-2-3-3-jul-aug-2026">3.2/3.3 (Jul-Aug 2026)</h2><ul>
+<section aria-labelledby="r-3-2-3-3-jul-aug-2026"><h2 id="r-3-2-3-3-jul-aug-2026">3.2/3.3 (Jul-Aug 2026)</h2><p class="when">Jul 25, 2026 – Aug 1, 2026</p><ul>
 <li><h3>Supply-and-Demand Sell Prices</h3><p>Sell prices dip when the server floods an item and recover over time.</p><div class="cmd-row"><code>/sell</code></div></li>
 <li><h3>Anti-Lag Mob AI</h3><p>Mobs were tuned to cut lag: spawner mobs stand still, wild monsters despawn a bit closer and villagers take a moment to claim jobs.</p></li>
 <li><h3>Try Cosmetics Before Buying (/preview)</h3><p>Test any cosmetic for 20 seconds before spending coins.</p><div class="cmd-row"><code>/preview</code></div></li>
@@ -403,7 +405,7 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Auction House (/ah)</h3><p>Sell items to other players through the Auction House.</p><div class="cmd-row"><code>/ah</code></div></li>
 <li><h3>/guide Server Guide</h3><p>/guide opens a clickable guide to claiming, homes, money, shops, crates, voting, ranks, cosmetics and more.</p><div class="cmd-row"><code>/guide</code><code>/runbook</code></div></li>
 </ul></section>
-<section aria-labelledby="r-3-1-0-jul-2026"><span class="eyebrow">Jul 20, 2026</span><h2 id="r-3-1-0-jul-2026">3.1.0 (Jul 2026)</h2><ul>
+<section aria-labelledby="r-3-1-0-jul-2026"><h2 id="r-3-1-0-jul-2026">3.1.0 (Jul 2026)</h2><p class="when">Jul 20, 2026</p><ul>
 <li><h3>World Player Counts</h3><p>See how many players are in each world and dimension (counts only, no names or locations).</p><div class="cmd-row"><code>/dimcount</code><code>/worlds</code><code>/pop</code></div></li>
 <li><h3>Voting on Bedrock</h3><p>/vote tells Bedrock players to vote using their dotted name (for example .PlayerName).</p><div class="cmd-row"><code>/vote</code></div></li>
 <li><h3>Sit on Stairs &amp; Slabs</h3><p>Right-click a stair or slab to sit on it.</p><div class="cmd-row"><code>/sit</code></div></li>
@@ -415,19 +417,21 @@ if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentEleme
 <li><h3>Better Fish Payouts</h3><p>Fish rarities pay a bit more when you catch and sell them.</p></li>
 <li><h3>/baltop &amp; Checking Balances</h3><p>See the richest players with /baltop and check anyone&#x27;s balance with /bal &lt;player&gt;.</p><div class="cmd-row"><code>/baltop</code><code>/balancetop</code><code>/bal &lt;player&gt;</code></div></li>
 </ul></section>
-</div></section>
+</div></div></section>
 </main>
-<footer class="site-foot">
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-links">
-      <a href="winter.html">Winter</a><a href="whats-new.html">What's new</a><a href="play.html">How to join</a><a href="guide.html">Server guide</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a>
-      <a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a><a href="odds.html">Odds</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a><a href="map.html">Live map</a>
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
-    <p>Need help? <a href="support.html">Send us a ticket</a>, type <code>/ticket</code> in game, ask in our <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>, or email <span>support@rezzcraft.us</span>.</p>
-    <p class="fine">RezzCraft is a fan-run Minecraft server. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
   </div>
 </footer>
-<div class="playbar" hidden><span class="playbar-label">Play now</span><code>mc.rezzcraft.us</code><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy IP</button><a class="playbar-discord" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></div>
-<script src="assets/site.js" defer></script>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=1" defer></script>
 </body>
 </html>

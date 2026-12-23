@@ -16,8 +16,10 @@
 - Nine ranks plus prestige, all earned with in-game money and time played: https://www.rezzcraft.us/ranks.html
 - Crates and daily rewards for voting, daily logins and the starter checklist: https://www.rezzcraft.us/vote.html
 - Player-built portal gates, skills, custom fishing and fishing contests.
-- Five worlds: main world (with nether and End), a resource world, a creative world and a hardcore world.
-- PvP is off in the main world, nether and End; it is on in the arena, duels, the resource world and the hardcore world.
+- Worlds: the main world (with its nether and End), a resource world and an End World that reset every month, a creative world and a hardcore world.
+- Spawn is a harbor city with a castle (/spawn). Shops, hotels, farms and the Great Tree are in the Market (/warp market). Crates: /warp crates.
+- A Fishing Derby every Saturday at 7 PM Central.
+- PvP is off in the main world, the nether and the main End; it is on in the arena, duels, the resource world, the hardcore world and the End World (away from the dragon island).
 - Rezz, an AI helper bot, answers questions in game chat; staff and regulars help too.
 - A 3D live map of the server: https://www.rezzcraft.us/map.html
 
@@ -29,9 +31,13 @@ Be respectful; no politics or controversial topics; no hacking; no griefing, bas
 
 Optional. It sells cosmetics and convenience perks only, never gear, game money or claim blocks: https://rezzcraft.buycraft.net/
 
-## Bounty Board
+## Adventure Board
 
-At spawn, about 50 blocks west of /spawn (-73 67 84), or type /bounties anywhere: daily quests, rotating bounties, Rare Bounties, questlines and Head Hunts. Rewards include 8 trophies, 9 titles and the Golden Balloon, all earned and never sold. Page: https://www.rezzcraft.us/bounty-board.html
+Just south of /spawn, or type /adv anywhere (hand-ins only work at the board): three daily quests, bounties, rare bounties, eight questlines and head hunts. Rewards include 8 trophies, 9 titles and the Golden Balloon, all earned and never sold. Page: https://www.rezzcraft.us/bounty-board.html
+
+## Winter 2026
+
+Christmas at spawn until January 4, 2027 (a Christmas ship, ten lost presents, the Hearth) and the Winter Season from December 1 to January 3 (/season). Page: https://www.rezzcraft.us/winter.html
 
 ## Help and community
 

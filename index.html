@@ -6,121 +6,185 @@
 <title>RezzCraft | Cozy Never-Wiped Minecraft Survival for Java &amp; Bedrock</title>
 <meta name="description" content="A cozy survival world that&#x27;s never been wiped. Same map since 2021, so what you build here lasts. Java &amp; Bedrock: mc.rezzcraft.us">
 <link rel="canonical" href="https://www.rezzcraft.us/">
-<meta name="theme-color" content="#0e1511">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
 <meta property="og:title" content="RezzCraft | Cozy Never-Wiped Minecraft Survival for Java &amp; Bedrock">
 <meta property="og:description" content="A cozy survival world that&#x27;s never been wiped. Same map since 2021, so what you build here lasts. Java &amp; Bedrock: mc.rezzcraft.us">
 <meta property="og:url" content="https://www.rezzcraft.us/">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RezzCraft | Cozy Never-Wiped Minecraft Survival for Java &amp; Bedrock">
 <meta name="twitter:description" content="A cozy survival world that&#x27;s never been wiped. Same map since 2021, so what you build here lasts. Java &amp; Bedrock: mc.rezzcraft.us">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;600&family=Pixelify+Sans:wght@500;600&display=swap">
-<script>/* Halloween look until the spawn decor comes down (Nov 9, 9:10 AM CT), then the cozy MOTD look. */
-if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentElement.dataset.season = 'hallowed';</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=1">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "RezzCraft", "url": "https://www.rezzcraft.us/"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "RezzCraft", "url": "https://www.rezzcraft.us/", "logo": "https://www.rezzcraft.us/assets/img/icon-180.png", "email": "support@rezzcraft.us", "sameAs": ["https://discord.gg/ZhuBYvDWTC"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "RezzCraft", "url": "https://www.rezzcraft.us/", "description": "A cozy, semi-vanilla Minecraft survival server for Java and Bedrock.", "image": "https://www.rezzcraft.us/assets/img/og-harbor.jpg", "gamePlatform": ["Minecraft Java Edition", "Minecraft Bedrock Edition"], "playMode": "MultiPlayer", "isAccessibleForFree": true, "gameServer": {"@type": "GameServer", "name": "RezzCraft", "url": "https://www.rezzcraft.us/play.html", "serverStatus": "https://schema.org/Online"}}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="26" height="26"><span class="grad">RezzCraft</span></a>
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="winter.html">Winter</a><a href="play.html">How to join</a><a href="guide.html">Guide</a><a href="bounty-board.html">Bounty Board</a><a href="map.html">Map</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a><a href="rules.html">Rules</a><a href="support.html">Support</a>
-      <a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a>
-      <a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join Discord</a>
+      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="whats-new.html">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-pic" role="img" data-season-only="christmas" aria-label="The harbor at RezzCraft spawn on a December night: a ship with red and white striped sails, lit Christmas trees, a snowman, a castle and a clock tower"></div>
+  <div class="hero-pic" role="img" data-season-only="everyday" aria-label="The harbor at RezzCraft spawn on a clear morning: a tall sailing ship, a castle, a clock tower and a watchtower on a small island"></div>
+  <div class="flakes" aria-hidden="true"></div>
+  <div class="wrap hero-text">
+    <h1 id="hero-title">A cozy Minecraft world where your builds stay</h1>
+    <p>The map has never been wiped: it's the same one since 2021. Claim some land, build a home, and find it right where you left it. Free on Java and Bedrock.</p>
+  </div>
+  <div class="wrap"><!-- entry --><div class="entry">
+  <img class="entry-icon" src="assets/img/icon-64.png" alt="" width="64" height="64">
+  <div>
+    <div class="entry-name">RezzCraft <span class="status" data-state="unknown"><span class="ping" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="label">Checking status</span></span></div>
+    <p class="motd"><b>pull up a chair, friend</b><span>cozy semi-vanilla survival</span> <i>Java &amp; Bedrock</i></p>
+  </div>
+  <div class="entry-join">
+    <span class="entry-addr">mc.rezzcraft.us</span>
+    <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
+    <small>Java and Bedrock use the same address. Bedrock port: <b>19132</b></small>
+  </div>
+</div><!-- /entry --></div>
+</section>
+<div class="knit" aria-hidden="true"></div>
 
-<div class="season season-winter" data-until="2027-01-03"><div class="wrap"><strong>❄ The Winter Season is live</strong><span>Play the Winter Season → earn the Frostbound set and winter hats → light the Great Tree together. A Christmas ship is docked at spawn until January 4.</span><a href="winter.html#christmas">See Christmas at spawn →</a></div></div>
-<div class="season" data-until="2026-11-08"><div class="wrap"><strong class="grad">Halloween is live</strong><span>Pumpkin hunt, candy shop and a Halloween crate, until November 8.</span></div></div>
-<section class="hero" aria-labelledby="hero-title" style="padding:0">
-  <div class="hero-bg" role="img" aria-label="The RezzCraft spawn castle and market"></div>
-  <div class="wrap">
-    <span class="eyebrow">Minecraft survival · Java &amp; Bedrock</span>
-    <h1 id="hero-title" class="grad">Pull up a chair, friend.</h1>
-    <p class="lede">A cozy survival world that's never been wiped. Same map since 2021, so what you build here lasts. Claim a spot, build a home, trade with neighbors and climb ranks you earn by playing. Free to join, never pay-to-win.</p>
-    <div class="plaque">
-  <div class="plaque-top"><span class="plaque-label">Server address</span><span class="status" data-state="unknown"><span class="dot"></span><span class="label">Checking status</span></span></div>
-  <div class="addr"><code>mc.rezzcraft.us</code><button class="btn btn-gold copy" type="button" data-copy="mc.rezzcraft.us">Copy</button></div>
-  <small>Bedrock (phone, Windows, console): same address, port <code>19132</code>.</small>
-</div>
-    <div class="ctas"><a class="btn btn-gold" href="play.html">How to join</a><a class="btn btn-ghost" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join 200+ players on Discord</a></div>
+<section data-season-only="christmas" aria-labelledby="christmas">
+  <div class="wrap stack">
+    <div class="sec-head">
+      <h2 id="christmas">Christmas at spawn</h2>
+      <p>The harbor is decorated from the docks up to the castle, and a Christmas ship is tied up next to an iceberg. It all comes down on January 4.</p>
+    </div>
+    <div class="pics">
+      <figure class="wide"><img src="assets/img/christmas/ship.webp" alt="The Christmas ship at night with red and white striped sails, seen from a snowy path across the ice" width="1500" height="940" loading="lazy"><figcaption>The Christmas ship, from the ice</figcaption></figure>
+      <figure><img src="assets/img/christmas/hearth.webp" alt="A small cottage with a snowy roof and a stone chimney on a shelf of ice" width="1500" height="940" loading="lazy"><figcaption>The Hearth, a cottage on the ice</figcaption></figure>
+      <figure><img src="assets/img/christmas/quay.webp" alt="A tall decorated tree on the snowy quay beside a moored ship" width="1500" height="940" loading="lazy"><figcaption>The big tree on the quay</figcaption></figure>
+    </div>
+    <div class="items">
+      <div><h3>Find ten lost presents</h3><p>They went overboard. Talk to the Captain on the ship, bring back all ten, and keep a bell with your name on it.</p></div>
+      <div><h3>Play a song on the bells</h3><p>Ring the ship's bells one note at a time. Finish a song and you get the record for your jukebox.</p></div>
+      <div><h3>Warm up at the Hearth</h3><p>Have a hot cocoa, or light a candle for someone you miss.</p></div>
+      <div><h3>Send someone a present</h3><p><code>/present &lt;name&gt;</code> gives another player a present with a friendly tag. It's free, up to five a day.</p></div>
+    </div>
+    <div class="ctas"><a class="btn" href="winter.html">Everything to do this winter</a></div>
+    <p data-until="2027-01-02"><strong>Got a good eye?</strong> We're looking for pictures of the new spawn for this website. Type <code>/photos</code> in game to join the photo event. It ends January 2.</p>
   </div>
 </section>
 
-<section aria-labelledby="why">
+<section class="band" aria-labelledby="here">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">What's here</span><h2 id="why">Survival the way you remember it, with a few good extras</h2>
-    <p>Vanilla at heart. Everything we add is there to protect your work, reward your time or give you someone to play with.</p></div>
-    <div class="signs">
-      <div class="sign"><span class="ico" aria-hidden="true">LAND</span><h3>Your builds stay yours</h3><p>Claim your land and nobody can break, open or take anything inside. Trust friends to build with you.</p></div><div class="sign"><span class="ico" aria-hidden="true">$</span><h3>A real player economy</h3><p>Sell to the server, run your own chest shops, list items on the auction house, post buy orders, or hire players with contracts.</p></div><div class="sign"><span class="ico" aria-hidden="true">RANK</span><h3>Ranks you earn by playing</h3><p>Nine ranks plus prestige, all earned with in-game money and time played. New homes, perks and titles as you climb.</p></div><div class="sign"><span class="ico" aria-hidden="true">KEY</span><h3>Crates and daily rewards</h3><p>Vote, log in daily and finish the starter checklist for crate keys, cash and claim blocks. Vote parties pay everyone online.</p></div><div class="sign"><span class="ico" aria-hidden="true">GATE</span><h3>Build your own stargates</h3><p>Players build portal gates and dial each other across the map. Public gates link the Market, the stronghold and the End.</p></div><div class="sign"><span class="ico" aria-hidden="true">XP</span><h3>Skills, fishing and contests</h3><p>Level up skills like mining and woodcutting as you play. Catch custom fish of every rarity and win fishing contests.</p></div><div class="sign"><span class="ico" aria-hidden="true">PVP</span><h3>PvP when you want it</h3><p>PvP is off in the main world. Fight in the free-for-all arena, ranked duels, the resource world or the hardcore world.</p></div><div class="sign"><span class="ico" aria-hidden="true">5W</span><h3>Five worlds to play</h3><p>The main world, nether and End, a resource world for mining, a creative world, and a hardcore world for the brave.</p></div><div class="sign"><span class="ico" aria-hidden="true">!</span><h3>The Adventure Board</h3><p>Daily quests, rotating bounties and Rare Bounties. Find it in the Market or type /adv anywhere. Earn trophies for your base, titles and the Golden Balloon. Never sold.</p></div><div class="sign"><span class="ico" aria-hidden="true">?</span><h3>Help whenever you need it</h3><p>Rezz, our AI helper bot, answers questions in chat any time. Real staff and friendly regulars are around too.</p></div>
+    <div class="sec-head">
+      <h2 id="here">What you'll do here</h2>
+      <p>It's survival the way you remember it. What we've added protects your work, pays you for your time, or gives you someone to play with.</p>
+    </div>
+    <div class="patches">
+      <div class="patch"><div class="patch-pic" data-patch="house" aria-hidden="true"></div><h3>Build something that lasts</h3><p>Claim your land and nobody can break, open or take what's inside. Trust your friends so they can build with you.</p></div>
+      <div class="patch"><div class="patch-pic" data-patch="chest" aria-hidden="true"></div><h3>Trade with your neighbors</h3><p>Open a chest shop, use the auction house, post buy orders, or hire players with a contract.</p></div>
+      <div class="patch"><div class="patch-pic" data-patch="banner" aria-hidden="true"></div><h3>Climb ranks by playing</h3><p>Nine <a href="ranks.html">ranks</a>, earned with in-game money and time played. Each one brings new homes and perks.</p></div>
+      <div class="patch"><div class="patch-pic" data-patch="fish" aria-hidden="true"></div><h3>Fish for the big one</h3><p>Every fish has a rarity and a size. The Fishing Derby is every Saturday at 7 PM Central, and first place pays $25,000 in game.</p></div>
+      <div class="patch"><div class="patch-pic" data-patch="scroll" aria-hidden="true"></div><h3>Take a quest</h3><p>The <a href="bounty-board.html">Adventure Board</a> has three new quests every day, long questlines, and trophies that are only ever earned.</p></div>
+      <div class="patch"><div class="patch-pic" data-patch="swords" aria-hidden="true"></div><h3>Fight only when you want to</h3><p>PvP is off in the main world. The arena, duels, the resource world and the hardcore world are there when you're in the mood.</p></div>
     </div>
   </div>
 </section>
 
-<section class="band" aria-labelledby="look">
+<section aria-labelledby="look">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Take a look</span><h2 id="look">This is where you'll live</h2>
-    <p>Screenshots from players, plus views from our 3D live map, where every build on the server shows up. <a href="map.html">Explore the live map</a>.</p></div>
-    <div class="view">
-      <figure class="big"><img src="assets/img/valley.webp" alt="The RezzCraft spawn town seen across a forested valley and lake" width="1600" height="900" loading="lazy"><figcaption>Spawn across the valley</figcaption></figure>
-      <figure><img src="assets/img/spawn-night.webp" alt="The spawn town lit by lanterns at night" width="1280" height="720" loading="lazy"><figcaption>Spawn after dark</figcaption></figure>
-      <figure><img src="assets/img/spawn-overview.webp" alt="Spawn from above: castle, long bridge, cherry trees and market halls by the water" width="1280" height="630" loading="lazy"><figcaption>The bridge and market</figcaption></figure>
-      <figure><img src="assets/img/map-castle.webp" alt="The spawn castle from above with round timber towers and banners" width="1280" height="720" loading="lazy"><figcaption>The spawn castle<span>Live map</span></figcaption></figure>
-      <figure><img src="assets/img/map-plaza.webp" alt="The cherry blossom plaza and market next to the castle walls" width="1280" height="720" loading="lazy"><figcaption>The cherry plaza<span>Live map</span></figcaption></figure>
-      <figure><img src="assets/img/map-aerial.webp" alt="Wide view of spawn surrounded by forest and player builds" width="1280" height="720" loading="lazy"><figcaption>Room to spread out<span>Live map</span></figcaption></figure>
+    <div class="sec-head">
+      <h2 id="look">A walk around spawn</h2>
+      <p>You arrive at the harbor. Behind it are a castle, a clock tower and trees bigger than most bases. These pictures are made from the real map, block for block. To look around yourself, open the <a href="map.html">live map</a>.</p>
     </div>
+    <div class="pics" data-season-only="christmas">
+      <figure><img src="assets/img/christmas/castle.webp" alt="The spawn castle at night with lit Christmas trees along its walls" width="1500" height="940" loading="lazy"><figcaption>The castle</figcaption></figure>
+      <figure><img src="assets/img/christmas/giants.webp" alt="Giant autumn trees hung with ornaments above snowy rooftops" width="1500" height="940" loading="lazy"><figcaption>The giant trees</figcaption></figure>
+      <figure><img src="assets/img/christmas/docks.webp" alt="A row of small sailing boats moored under the castle wall at night" width="1500" height="940" loading="lazy"><figcaption>The boats under the castle wall</figcaption></figure>
+    </div>
+    <div class="pics" data-season-only="everyday">
+      <figure class="wide"><img src="assets/img/everyday/ship.webp" alt="The tall ship in the harbor with the castle on the left and the clock tower on the right" width="1500" height="940" loading="lazy"><figcaption>The ship in the harbor</figcaption></figure>
+      <figure><img src="assets/img/everyday/castle.webp" alt="The spawn castle and its long wall above a green hillside" width="1500" height="940" loading="lazy"><figcaption>The castle</figcaption></figure>
+      <figure><img src="assets/img/everyday/giants.webp" alt="Giant autumn trees above the rooftops of the spawn city" width="1500" height="940" loading="lazy"><figcaption>The giant trees</figcaption></figure>
+      <figure class="half"><img src="assets/img/everyday/roofs.webp" alt="Timber rooftops and a small tower with a red and blue banner" width="1500" height="940" loading="lazy"><figcaption>Over the rooftops</figcaption></figure>
+      <figure class="half"><img src="assets/img/everyday/docks.webp" alt="Small sailing boats moored under the castle wall" width="1500" height="940" loading="lazy"><figcaption>The boats under the castle wall</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="night" aria-labelledby="join">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="join">Join in about a minute</h2>
+      <p>You need Minecraft and an internet connection. No mods, no sign-up. Use the latest version of the game.</p>
+    </div>
+    <div class="split">
+      <div class="panel"><h3>Java Edition</h3>
+        <ol><li>Open Minecraft and click <strong>Multiplayer</strong>, then <strong>Add Server</strong>.</li><li>Type the address <code>mc.rezzcraft.us</code> and click <strong>Done</strong>.</li><li>Pick RezzCraft and click <strong>Join Server</strong>.</li></ol></div>
+      <div class="panel"><h3>Bedrock Edition</h3>
+        <ol><li>Tap <strong>Play</strong>, then the <strong>Servers</strong> tab, then <strong>Add Server</strong> at the bottom.</li><li>Type the address <code>mc.rezzcraft.us</code> and the port <code>19132</code>.</li><li>Save, then tap RezzCraft to join.</li></ol>
+        <p class="fine">On Xbox, PlayStation or Switch it takes a few more steps. <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Ask in Discord</a> and we'll walk you through it.</p></div>
+    </div>
+    <p style="margin-top:1.75rem"><a href="play.html">The full guide to joining</a> answers the usual questions.</p>
   </div>
 </section>
 
 <section aria-labelledby="start">
   <div class="wrap">
-    <div class="sec-head"><span class="eyebrow">Your first hour</span><h2 id="start">New here? You start with a head start</h2>
-    <p>New players get a starter kit and some cash, and the starter checklist pays you for learning the ropes.</p></div>
-    <div class="steps">
-      <div class="step"><h3>Find your spot</h3><p>Type <code>/rtp</code> to land somewhere open, then <code>/sethome</code> so you can always get back.</p></div>
-      <div class="step"><h3>Claim it</h3><p><code>/claimkit</code> gives you the claim tools and <code>/claiminfo</code> shows how. Claimed land is protected.</p></div>
-      <div class="step"><h3>Get paid to learn</h3><p><code>/checklist</code> pays you for each step, and finishing it pays a Vote Key.</p></div>
-      <div class="step"><h3>Bring a friend</h3><p>Invited by a friend? Type <code>/refer</code> and their name in your first 48 hours and you both get rewards.</p></div>
+    <div class="sec-head">
+      <h2 id="start">Your first ten minutes</h2>
+      <p>New players start with a kit and some cash. These four commands get you a safe home.</p>
     </div>
+    <ul class="dos plain">
+      <li><code>/rtp</code><p>Find open land. Stand still for five seconds and you're there.</p></li>
+      <li><code>/claimhere</code><p>Claim the spot, so nobody can touch what you build on it.</p></li>
+      <li><code>/sethome</code><p>Save it. <code>/home</code> brings you back any time.</p></li>
+      <li><code>/checklist</code><p>Get paid for each step while you learn the ropes.</p></li>
+    </ul>
   </div>
 </section>
 
-<section class="band cta-band" aria-labelledby="since">
-  <div class="wrap">
-    <span class="eyebrow">Since 2021</span>
-    <h2 id="since">A small server that has been around a while</h2>
-    <p class="muted" style="max-width:42rem">The current RezzCraft world has been running since 2021, and the first RezzCraft opened in 2017. It's a place where people know your name, staff answer tickets, and your base is still there when you come back.</p>
-    <div class="ctas" style="display:flex;flex-wrap:wrap;gap:.75rem"><a class="btn btn-gold" href="play.html">Join the server</a><a class="btn btn-ghost" href="guide.html">Read the server guide</a></div>
+<section class="band" aria-labelledby="since">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0">
+      <h2 id="since">A small server that's been around a while</h2>
+      <p>The first RezzCraft opened in 2017, and this world has been running since 2021. It's a place where people know your name, staff answer tickets, and your base is still there when you come back.</p>
+    </div>
+    <div class="ctas"><a class="btn" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join 200+ players on Discord</a><a class="btn btn-line" href="guide.html">Read the server guide</a></div>
+    <p class="fine">The <a href="https://rezzcraft.buycraft.net/" rel="noopener">store</a> is optional. It sells looks and convenience, never gear, game money or claim blocks.</p>
   </div>
 </section>
 </main>
-<footer class="site-foot">
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-links">
-      <a href="winter.html">Winter</a><a href="whats-new.html">What's new</a><a href="play.html">How to join</a><a href="guide.html">Server guide</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a>
-      <a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a><a href="odds.html">Odds</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a><a href="map.html">Live map</a>
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
-    <p>Need help? <a href="support.html">Send us a ticket</a>, type <code>/ticket</code> in game, ask in our <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>, or email <span>support@rezzcraft.us</span>.</p>
-    <p class="fine">RezzCraft is a fan-run Minecraft server. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
   </div>
 </footer>
-<div class="playbar" hidden><span class="playbar-label">Play now</span><code>mc.rezzcraft.us</code><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy IP</button><a class="playbar-discord" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></div>
-<script src="assets/site.js" defer></script>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=1" defer></script>
 </body>
 </html>

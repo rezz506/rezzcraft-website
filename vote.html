@@ -6,74 +6,87 @@
 <title>Vote for RezzCraft | Daily Vote Rewards</title>
 <meta name="description" content="Vote for the RezzCraft Minecraft server on 10 server lists every day. Each vote pays cash, claim blocks and a crate key, and vote goals start a vote party.">
 <link rel="canonical" href="https://www.rezzcraft.us/vote.html">
-<meta name="theme-color" content="#0e1511">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
 <meta property="og:title" content="Vote for RezzCraft | Daily Vote Rewards">
 <meta property="og:description" content="Vote for the RezzCraft Minecraft server on 10 server lists every day. Each vote pays cash, claim blocks and a crate key, and vote goals start a vote party.">
 <meta property="og:url" content="https://www.rezzcraft.us/vote.html">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vote for RezzCraft | Daily Vote Rewards">
 <meta name="twitter:description" content="Vote for the RezzCraft Minecraft server on 10 server lists every day. Each vote pays cash, claim blocks and a crate key, and vote goals start a vote party.">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;600&family=Pixelify+Sans:wght@500;600&display=swap">
-<script>/* Halloween look until the spawn decor comes down (Nov 9, 9:10 AM CT), then the cozy MOTD look. */
-if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentElement.dataset.season = 'hallowed';</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=1">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<a class="skip" href="vote.html#main">Skip to content</a>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="26" height="26"><span class="grad">RezzCraft</span></a>
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="winter.html">Winter</a><a href="play.html">How to join</a><a href="guide.html">Guide</a><a href="bounty-board.html">Bounty Board</a><a href="map.html">Map</a><a href="ranks.html">Ranks</a><a href="vote.html" aria-current="page">Vote</a><a href="rules.html">Rules</a><a href="support.html">Support</a>
-      <a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a>
-      <a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join Discord</a>
+      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html" aria-current="page">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="whats-new.html">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
-<header class="page-head"><div class="wrap"><span class="eyebrow">Vote</span><h1 class="grad">Vote daily, get paid daily</h1><p>Each vote pays in-game cash, claim blocks and a Vote Key. When the server hits its vote goal, everyone online gets a vote party bonus. Voting is also the best way to help new players find us.</p></div></header>
-<section style="padding-top:1rem">
-  <div class="wrap" style="display:grid;gap:1.25rem">
-    <p class="muted">Use your exact Minecraft name when you vote. Bedrock players: include the dot at the start of your name.</p>
-    <ul class="votes"><li><a href="https://minecraftservers.org/vote/467121" rel="noopener">MinecraftServers.org<span>Vote</span></a></li><li><a href="https://topg.org/minecraft-servers/server-677976" rel="noopener">TopG<span>Vote</span></a></li><li><a href="https://minecraft.buzz/vote/21710" rel="noopener">Minecraft.Buzz<span>Vote</span></a></li><li><a href="https://minecraft-mp.com/server/359418/vote/" rel="noopener">Minecraft-MP<span>Vote</span></a></li><li><a href="https://www.planetminecraft.com/server/rezzcraft-1760743/vote/" rel="noopener">Planet Minecraft<span>Vote</span></a></li><li><a href="https://minecraft-server-list.com/server/475275/vote/" rel="noopener">Minecraft-Server-List<span>Vote</span></a></li><li><a href="https://minebrowse.com/server/5739" rel="noopener">MineBrowse<span>Vote</span></a></li><li><a href="https://minecraft-serverlist.com/server/6957/vote" rel="noopener">Minecraft-ServerList.com<span>Vote</span></a></li><li><a href="https://minecraftpocket-servers.com/server/134614/vote/" rel="noopener">MinecraftPocket-Servers<span>Vote</span></a></li><li><a href="https://best-minecraft-servers.co/server-rezzcraft.33544" rel="noopener">Best-Minecraft-Servers<span>Vote</span></a></li></ul>
+<header class="page-head short" data-pic="docks"><div class="wrap"><h1>Vote for RezzCraft</h1><p>Ten sites, every day. Each vote pays in-game cash, claim blocks and a Vote Key.</p></div></header>
+<section class="tight">
+  <div class="wrap stack">
+    <div class="vote-top">
+      <p>Use your exact Minecraft name. On Bedrock, include the dot at the start of it. <strong id="vote-count" role="status"></strong></p>
+      <a class="btn btn-gold" id="vote-next" href="https://minecraftservers.org/vote/467121" target="_blank" rel="noopener">Open the first one</a>
+    </div>
+    <ul class="votes">
+      <li><a href="https://minecraftservers.org/vote/467121" target="_blank" rel="noopener">MinecraftServers.org<span>Vote</span></a></li>
+      <li><a href="https://topg.org/minecraft-servers/server-677976" target="_blank" rel="noopener">TopG<span>Vote</span></a></li>
+      <li><a href="https://minecraft.buzz/vote/21710" target="_blank" rel="noopener">Minecraft.Buzz<span>Vote</span></a></li>
+      <li><a href="https://minecraft-mp.com/server/359418/vote/" target="_blank" rel="noopener">Minecraft-MP<span>Vote</span></a></li>
+      <li><a href="https://www.planetminecraft.com/server/rezzcraft-1760743/vote/" target="_blank" rel="noopener">Planet Minecraft<span>Vote</span></a></li>
+      <li><a href="https://minecraft-server-list.com/server/475275/vote/" target="_blank" rel="noopener">Minecraft-Server-List<span>Vote</span></a></li>
+      <li><a href="https://minebrowse.com/server/5739" target="_blank" rel="noopener">MineBrowse<span>Vote</span></a></li>
+      <li><a href="https://minecraft-serverlist.com/server/6957/vote" target="_blank" rel="noopener">Minecraft-ServerList.com<span>Vote</span></a></li>
+      <li><a href="https://minecraftpocket-servers.com/server/134614/vote/" target="_blank" rel="noopener">MinecraftPocket-Servers<span>Vote</span></a></li>
+      <li><a href="https://best-minecraft-servers.co/server-rezzcraft.33544" target="_blank" rel="noopener">Best-Minecraft-Servers<span>Vote</span></a></li>
+    </ul>
+    <p class="fine">Sites you've opened today get a check mark. Only this device remembers that; nothing is sent to us.</p>
   </div>
 </section>
-<section class="band join-block" aria-labelledby="join-now">
-  <div class="wrap">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Ready to play?</span><h2 id="join-now">Pull up a chair</h2>
-      <p>Copy the address, add the server in Minecraft, and say hi in Discord.</p></div>
-    <div class="plaque">
-  <div class="plaque-top"><span class="plaque-label">Server address</span><span class="status" data-state="unknown"><span class="dot"></span><span class="label">Checking status</span></span></div>
-  <div class="addr"><code>mc.rezzcraft.us</code><button class="btn btn-gold copy" type="button" data-copy="mc.rezzcraft.us">Copy</button></div>
-  <small>Bedrock (phone, Windows, console): same address, port <code>19132</code>.</small>
-</div>
-    <div class="ctas"><a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join the Discord</a><a class="btn btn-ghost" href="play.html">Step-by-step join guide</a></div>
+<section class="band" aria-labelledby="why-vote">
+  <div class="wrap split">
+    <div class="prose"><h2 id="why-vote">What a vote does</h2>
+      <p>You get paid right away: cash, claim blocks and a Vote Key for the crates. When the whole server reaches its vote goal, everyone online gets a vote party bonus.</p>
+      <p>It also moves us up on the lists where new players look for a server. Thank you for doing it.</p></div>
+    <div class="panel"><h3>In game</h3><p><code>/vote</code> shows the same list and your progress.</p><p><code>/warp crates</code> takes you to the crates to use your keys. Every chance is on <a href="odds.html">the odds page</a>.</p></div>
   </div>
 </section>
 </main>
-<footer class="site-foot">
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-links">
-      <a href="winter.html">Winter</a><a href="whats-new.html">What's new</a><a href="play.html">How to join</a><a href="guide.html">Server guide</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a>
-      <a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a><a href="odds.html">Odds</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a><a href="map.html">Live map</a>
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
-    <p>Need help? <a href="support.html">Send us a ticket</a>, type <code>/ticket</code> in game, ask in our <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>, or email <span>support@rezzcraft.us</span>.</p>
-    <p class="fine">RezzCraft is a fan-run Minecraft server. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
   </div>
 </footer>
-<div class="playbar" hidden><span class="playbar-label">Play now</span><code>mc.rezzcraft.us</code><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy IP</button><a class="playbar-discord" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></div>
-<script src="assets/site.js" defer></script>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=1" defer></script>
 </body>
 </html>

@@ -6,85 +6,107 @@
 <title>RezzCraft Ranks: Earn Your Way Up by Playing</title>
 <meta name="description" content="RezzCraft ranks are earned with in-game money and time played: nine ranks from Wanderer to Sovereign, then prestige. See what each costs and unlocks.">
 <link rel="canonical" href="https://www.rezzcraft.us/ranks.html">
-<meta name="theme-color" content="#0e1511">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
 <meta property="og:title" content="RezzCraft Ranks: Earn Your Way Up by Playing">
 <meta property="og:description" content="RezzCraft ranks are earned with in-game money and time played: nine ranks from Wanderer to Sovereign, then prestige. See what each costs and unlocks.">
 <meta property="og:url" content="https://www.rezzcraft.us/ranks.html">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="RezzCraft Ranks: Earn Your Way Up by Playing">
 <meta name="twitter:description" content="RezzCraft ranks are earned with in-game money and time played: nine ranks from Wanderer to Sovereign, then prestige. See what each costs and unlocks.">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og.jpg">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;600&family=Pixelify+Sans:wght@500;600&display=swap">
-<script>/* Halloween look until the spawn decor comes down (Nov 9, 9:10 AM CT), then the cozy MOTD look. */
-if (Date.now() < Date.parse('2026-11-09T09:10:00-06:00')) document.documentElement.dataset.season = 'hallowed';</script>
-<link rel="stylesheet" href="assets/style.css">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=1">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-head">
+<a class="skip" href="ranks.html#main">Skip to content</a>
+<header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="26" height="26"><span class="grad">RezzCraft</span></a>
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="winter.html">Winter</a><a href="play.html">How to join</a><a href="guide.html">Guide</a><a href="bounty-board.html">Bounty Board</a><a href="map.html">Map</a><a href="ranks.html" aria-current="page">Ranks</a><a href="vote.html">Vote</a><a href="rules.html">Rules</a><a href="support.html">Support</a>
-      <a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a>
-      <a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join Discord</a>
+      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html" aria-current="page">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="whats-new.html">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
-<header class="page-head"><div class="wrap"><span class="eyebrow">Ranks</span><h1 class="grad">Ranks you earn, not buy</h1><p>Climb nine ranks with in-game money and time played, then keep going with prestige. Every rank-up also pays crate keys.</p></div></header>
-<section style="padding-top:1rem">
-  <div class="wrap" style="display:grid;gap:1.5rem">
-    <div class="table-wrap"><table>
-      <thead><tr><th scope="col">Rank</th><th scope="col">In-game money</th><th scope="col">Time played</th><th scope="col">Unlocks</th></tr></thead>
-      <tbody><tr><td><span class="tag">Wanderer</span></td><td class="num">$15,000</td><td class="num">5 h</td><td>2 homes</td></tr><tr><td><span class="tag">Settler</span></td><td class="num">$35,000</td><td class="num">15 h</td><td>/hat, bonus claim blocks</td></tr><tr><td><span class="tag">Trader</span></td><td class="num">$75,000</td><td class="num">35 h</td><td>Sell-all and sell-hand commands, fish sell-all</td></tr><tr><td><span class="tag">Artisan</span></td><td class="num">$175,000</td><td class="num">70 h</td><td>3 homes, instant teleports, /head</td></tr><tr><td><span class="tag">Explorer</span></td><td class="num">$400,000</td><td class="num">120 h</td><td>4 homes, /craft, no /rtp wait, bonus claim blocks<br><strong>New perk:</strong> mark a Landmark for everyone to discover (<code>/landmark</code>)</td></tr><tr><td><span class="tag">Pioneer</span></td><td class="num">$800,000</td><td class="num">180 h</td><td>5 homes, no teleport cooldown<br><strong>New perk:</strong> name your claim, so visitors see it when they walk in (<code>/claimname</code>)</td></tr><tr><td><span class="tag">Vanguard</span></td><td class="num">$2.5M</td><td class="num">250 h</td><td>6 homes, /back (even after death), bonus claim blocks<br><strong>New perk:</strong> host a Fishing Derby for everyone online (<code>/hostderby</code>)</td></tr><tr><td><span class="tag">Warden</span></td><td class="num">$5M</td><td class="num">350 h</td><td>8 homes, a personal base warp anyone can /visit<br><strong>New perk:</strong> a welcome message and visitor counter for your base warp (<code>/basewarp welcome</code>)</td></tr><tr><td><span class="tag">Sovereign</span></td><td class="num">$10M</td><td class="num">500 h</td><td>10 homes, a spot on /legends, unlocks prestige<br><strong>New perk:</strong> your statue at spawn and a weekly Double XP hour (<code>/sovereign</code>)</td></tr></tbody>
+<header class="page-head" data-pic="castle"><div class="wrap"><h1>Ranks you earn, not buy</h1><p>Climb nine ranks with in-game money and time played, then keep going with prestige. Every rank-up also pays crate keys.</p></div></header>
+<section>
+  <div class="wrap stack">
+    <h2 class="sr">The nine ranks</h2>
+    <div class="table-wrap"><table class="rows">
+      <thead><tr><th scope="col">Rank</th><th scope="col">In-game money</th><th scope="col">Time played</th><th scope="col">What it unlocks</th></tr></thead>
+      <tbody>
+        <tr><td><span class="tag">Wanderer</span></td><td class="num">$15,000</td><td class="num">5 h</td><td>2 homes</td></tr>
+        <tr><td><span class="tag">Settler</span></td><td class="num">$35,000</td><td class="num">15 h</td><td><code>/hat</code>, bonus claim blocks</td></tr>
+        <tr><td><span class="tag">Trader</span></td><td class="num">$75,000</td><td class="num">35 h</td><td>Sell-all and sell-hand commands, fish sell-all</td></tr>
+        <tr><td><span class="tag">Artisan</span></td><td class="num">$175,000</td><td class="num">70 h</td><td>3 homes, instant teleports, <code>/head</code></td></tr>
+        <tr><td><span class="tag">Explorer</span></td><td class="num">$400,000</td><td class="num">120 h</td><td>4 homes, <code>/craft</code>, no <code>/rtp</code> wait, bonus claim blocks. Mark a Landmark for everyone to discover (<code>/landmark</code>)</td></tr>
+        <tr><td><span class="tag">Pioneer</span></td><td class="num">$800,000</td><td class="num">180 h</td><td>5 homes, no teleport cooldown. Name your claim, so visitors see it when they walk in (<code>/claimname</code>)</td></tr>
+        <tr><td><span class="tag">Vanguard</span></td><td class="num">$2.5M</td><td class="num">250 h</td><td>6 homes, <code>/back</code> (even after death), bonus claim blocks. Host a Fishing Derby for everyone online (<code>/hostderby</code>)</td></tr>
+        <tr><td><span class="tag">Warden</span></td><td class="num">$5M</td><td class="num">350 h</td><td>8 homes, a base warp anyone can <code>/visit</code>, with your own welcome message and a visitor counter (<code>/basewarp welcome</code>)</td></tr>
+        <tr><td><span class="tag">Sovereign</span></td><td class="num">$10M</td><td class="num">500 h</td><td>10 homes, a spot on <code>/legends</code>, your statue at spawn, a weekly Double XP hour (<code>/sovereign</code>), and prestige</td></tr>
+      </tbody>
     </table></div>
-    <p class="muted" style="max-width:44rem">Type <code>/rankup</code> in game to see your progress, or <code>/ranks</code> for every rank and perk. Since the Winter Update, ranks take way fewer hours, and only active play counts: AFK time doesn't. The new perks are for earned ranks. After Sovereign, <code>/prestige</code> adds a star to your name each time.</p>
-    <p class="muted" style="max-width:44rem"><strong>Claim flight:</strong> reach Vanguard and finish 10 Adventure Board challenges since Dec 1, then <code>/fly</code> in your own claim for $2,500 in-game per hour. More in <a href="winter.html">How winter works</a>.</p>
+    <div class="items three">
+      <div><h3>See your progress</h3><p><code>/rankup</code> shows how close you are, and <code>/ranks</code> lists every rank and perk. Only active play counts, not AFK time.</p></div>
+      <div><h3>After Sovereign</h3><p><code>/prestige</code> adds a star to your name each time.</p></div>
+      <div><h3>Claim flight</h3><p>Reach Vanguard and finish 10 Adventure Board challenges since December 1. Then <code>/fly</code> in your own claim for $2,500 in game per hour.</p></div>
+    </div>
   </div>
 </section>
 <section class="band" aria-labelledby="store">
   <div class="wrap split">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Supporting the server</span><h2 id="store">Store ranks are cosmetic and convenience only</h2>
+    <div class="prose"><h2 id="store">Store ranks are looks and convenience only</h2>
       <p>Supporter ranks and cosmetics help pay for the server. They add things like name tags, particles and handy commands. They never sell gear, game money or claim blocks.</p></div>
-    <div class="panel"><p>Everything in the store is optional, and the game is fully playable without it. Already own a store rank? Moving up costs only the difference. Not sure yet? Once you have played 10 hours, <code>/tryperks</code> gives you 3 free days of <code>/ec</code> and <code>/craft</code>.</p><a class="btn btn-gold" href="https://rezzcraft.buycraft.net/" rel="noopener" style="justify-self:start">Visit the store</a></div>
+    <div class="panel"><p>Everything in the store is optional, and the game is fully playable without it. Already own a store rank? Moving up costs only the difference.</p><p>Not sure yet? Once you have played 10 hours, <code>/tryperks</code> gives you three free days of <code>/ec</code> and <code>/craft</code>.</p><p><a class="btn" href="https://rezzcraft.buycraft.net/" rel="noopener">Visit the store</a></p></div>
   </div>
 </section>
-<section class="band join-block" aria-labelledby="join-now">
-  <div class="wrap">
-    <div class="sec-head" style="margin:0"><span class="eyebrow">Ready to play?</span><h2 id="join-now">Pull up a chair</h2>
-      <p>Copy the address, add the server in Minecraft, and say hi in Discord.</p></div>
-    <div class="plaque">
-  <div class="plaque-top"><span class="plaque-label">Server address</span><span class="status" data-state="unknown"><span class="dot"></span><span class="label">Checking status</span></span></div>
-  <div class="addr"><code>mc.rezzcraft.us</code><button class="btn btn-gold copy" type="button" data-copy="mc.rezzcraft.us">Copy</button></div>
-  <small>Bedrock (phone, Windows, console): same address, port <code>19132</code>.</small>
-</div>
-    <div class="ctas"><a class="btn btn-gold" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Join the Discord</a><a class="btn btn-ghost" href="play.html">Step-by-step join guide</a></div>
+<section class="night" aria-labelledby="join-now">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="join-now">Come and see for yourself</h2>
+      <p>Copy the address, add it in Minecraft, and you'll land at the harbor. First time? Here's <a href="play.html">how to join</a>.</p></div>
+    <!-- entry --><div class="entry">
+  <img class="entry-icon" src="assets/img/icon-64.png" alt="" width="64" height="64">
+  <div>
+    <div class="entry-name">RezzCraft <span class="status" data-state="unknown"><span class="ping" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="label">Checking status</span></span></div>
+    <p class="motd"><b>pull up a chair, friend</b><span>cozy semi-vanilla survival</span> <i>Java &amp; Bedrock</i></p>
+  </div>
+  <div class="entry-join">
+    <span class="entry-addr">mc.rezzcraft.us</span>
+    <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
+    <small>Java and Bedrock use the same address. Bedrock port: <b>19132</b></small>
+  </div>
+</div><!-- /entry -->
   </div>
 </section>
 </main>
-<footer class="site-foot">
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
   <div class="wrap">
-    <div class="foot-links">
-      <a href="winter.html">Winter</a><a href="whats-new.html">What's new</a><a href="play.html">How to join</a><a href="guide.html">Server guide</a><a href="ranks.html">Ranks</a><a href="vote.html">Vote</a>
-      <a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a><a href="odds.html">Odds</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a><a href="map.html">Live map</a>
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
-    <p>Need help? <a href="support.html">Send us a ticket</a>, type <code>/ticket</code> in game, ask in our <a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>, or email <span>support@rezzcraft.us</span>.</p>
-    <p class="fine">RezzCraft is a fan-run Minecraft server. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
   </div>
 </footer>
-<div class="playbar" hidden><span class="playbar-label">Play now</span><code>mc.rezzcraft.us</code><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy IP</button><a class="playbar-discord" href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></div>
-<script src="assets/site.js" defer></script>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=1" defer></script>
 </body>
 </html>
