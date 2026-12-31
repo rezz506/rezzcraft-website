@@ -2,7 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.rezzcraft.us/</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.rezzcraft.us/worlds.html</loc><lastmod>2026-12-31</lastmod></url>
-<!-- part farmcore/sitemap --><!-- /part -->
+<!-- part farmcore/sitemap -->
+  <url><loc>https://www.rezzcraft.us/farmcore.html</loc><lastmod>2026-12-31</lastmod></url><!-- /part -->
   <url><loc>https://www.rezzcraft.us/winter.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.rezzcraft.us/whats-new.html</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://www.rezzcraft.us/play.html</loc><lastmod>2026-12-31</lastmod></url>

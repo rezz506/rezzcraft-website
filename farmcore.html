@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FarmCore on RezzCraft: How to Build Your Mob Farm</title>
+<meta name="description" content="How FarmCore works on RezzCraft: find four Blueprint fragments, forge your core, hook up a real mob farm and watch it run without the lag. Step by step.">
+<link rel="canonical" href="https://www.rezzcraft.us/farmcore.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RezzCraft">
+<meta property="og:title" content="FarmCore on RezzCraft: How to Build Your Mob Farm">
+<meta property="og:description" content="How FarmCore works on RezzCraft: find four Blueprint fragments, forge your core, hook up a real mob farm and watch it run without the lag. Step by step.">
+<meta property="og:url" content="https://www.rezzcraft.us/farmcore.html">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-hub.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The RezzCraft hub from the sea: six doors to Survival, Islands, Hardcore, Creative, PvP and Mini Games">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="FarmCore on RezzCraft: How to Build Your Mob Farm">
+<meta name="twitter:description" content="How FarmCore works on RezzCraft: find four Blueprint fragments, forge your core, hook up a real mob farm and watch it run without the lag. Step by step.">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-hub.jpg">
+<meta name="theme-color" content="#0f3242">
+<script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
+(function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/rezz.css?v=3">
+<script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
+</head>
+<body>
+<a class="skip" href="farmcore.html#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="play.html">How to join</a><a href="worlds.html">Worlds</a><a href="whats-new.html">What's new</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="farmcore.html" aria-current="page">FarmCore</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<header class="page-head plain"><div class="wrap"><h1>FarmCore</h1><p>Build a real mob farm, put its mobs into a core, and it keeps producing without the lag. FarmCore is a beta in Survival. Type <code>/farmcore</code> there and it always shows your next step.</p></div></header>
+<section>
+  <div class="wrap feature">
+    <figure class="feature-pic"><img src="assets/img/six/farmcore.webp" alt="A two-story iron farm built around a FarmCore, with a beam of light rising through the middle" width="1110" height="694"></figure>
+    <div class="prose">
+      <h2>You still see it run</h2>
+      <p>The core takes in the mobs of your farm and makes what they would have made.</p>
+      <p>On the farm you still see the mobs walk and fall, and their loot flies into your core. A bigger farm makes more: there's no cap on what a core makes.</p>
+    </div>
+  </div>
+</section>
+<section class="band" aria-labelledby="get">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="get">Get your first core</h2></div>
+    <div class="split">
+      <div class="panel"><h3>Find four Blueprint fragments</h3>
+        <ol>
+          <li>Open a vault in a <strong>Trial Chamber</strong> in the resource world.</li>
+          <li>Open a chest in an <strong>Ancient City</strong> in the resource world.</li>
+          <li>Defeat a guardian at an <strong>Ocean Monument</strong> in the resource world.</li>
+          <li>Open a chest in an <strong>End City</strong> in the End resource world.</li>
+        </ol>
+        <p class="fine">You get your fragment even if somebody looted the place first. For the End resource world, type <code>/endworld</code>: you need Settler rank, one visit to the main End, and a pass ($5,000 in game or an End World Ticket).</p></div>
+      <div class="panel"><h3>Forge it</h3>
+        <ol>
+          <li>Make the parts and build the forge. The recipes are in <code>/farmcore</code>, and on Bedrock you can click a part there to craft it.</li>
+          <li>Earn the <strong>Farm Seal</strong> for the kind of farm you want.</li>
+          <li>Forge your core. The first one costs $10,000 in game, the second $50,000, and it goes up from there.</li>
+          <li>Place the core in your own claim.</li>
+        </ol></div>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="hook">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="hook">Hook up your farm</h2><p>Everything here is a button in <code>/farmcore</code>. Pick the one that fits what you built.</p></div>
+    <div class="items three">
+      <div><h3>An iron farm with pods</h3><p>Stand by a finished pod and click "Clock in the pods near me". A pod is three or more villagers with a bed each, and a zombie next to them. One zombie is enough for eight villagers.</p></div>
+      <div><h3>A big iron farm</h3><p>You don't have to walk back to the core for every pod. Stand by the next one and click "The farm you're in".</p></div>
+      <div><h3>Any other iron farm</h3><p>Click "Built it another way?" and mark two corners around all of it. Stay within 16 blocks of the villagers for about 16 minutes while the core counts the golems.</p></div>
+      <div><h3>Every other kind</h3><p>Click "Add a section", mark two corners, and stay while the core watches it work. A busy farm takes about 9 minutes, a slow one up to 20.</p></div>
+      <div><h3>More room</h3><p>A new farm covers 32 blocks each way around the core. You can make it bigger under "Farm area".</p></div>
+      <div><h3>Your loot</h3><p>It goes into the core's storage. Put a hopper under the core and it empties itself.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band" aria-labelledby="kinds">
+  <div class="wrap split">
+    <div class="prose"><h2 id="kinds">Farms that work</h2>
+      <p>Iron farms of any design, gold, wither skeleton, guardian, dark room, creeper, slime, witch, enderman, drowned, magma cube, blaze, hoglin, ghast, pillager and squid.</p>
+      <p>Animals, raids, bosses, shulkers and piglin trading don't work yet. One core runs one kind of farm.</p></div>
+    <div class="prose"><h2>Good to know</h2>
+      <ul>
+        <li>Your farm runs while you're on it or within 128 blocks of the core.</li>
+        <li>It stops when the core's storage is full.</li>
+        <li>Villagers with a name tag, or ones you've traded with, never go in.</li>
+        <li>You can let your villagers and zombies out again any time. They come back right where they stood.</li>
+        <li>During the beta, only the owner can run a farm.</li>
+      </ul></div>
+  </div>
+</section>
+<section class="night" aria-labelledby="wrong">
+  <div class="wrap stack">
+    <div class="sec-head" style="margin:0"><h2 id="wrong">Does something look wrong?</h2><p>It's a beta, so please tell us. Type <code>/ticket</code> and what happened, and leave the core where it is.</p></div>
+    <!-- entry --><div class="entry">
+  <img class="entry-icon" src="assets/img/icon-64.png" alt="" width="64" height="64">
+  <div>
+    <div class="entry-name">RezzCraft <span class="status" data-state="unknown"><span class="ping" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="label">Checking status</span></span></div>
+    <p class="motd"><b>pull up a chair, friend</b><span>cozy semi-vanilla survival</span> <i>Java &amp; Bedrock</i></p>
+  </div>
+  <div class="entry-join">
+    <span class="entry-addr">mc.rezzcraft.us</span>
+    <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
+    <small>Java and Bedrock use the same address. Bedrock port: <b>19132</b></small>
+  </div>
+</div><!-- /entry -->
+  </div>
+</section>
+</main>
+<div class="knit-slim" aria-hidden="true"></div>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-cols">
+      <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="worlds.html">The six worlds</a></li><li><a href="ranks.html">Ranks</a></li><li><a href="farmcore.html">FarmCore</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
+      <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
+    </div>
+    <p class="fine">RezzCraft is a fan-run Minecraft server. It is not an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft.</p>
+  </div>
+</footer>
+<div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
+<script src="assets/rezz.js?v=3" defer></script>
+</body>
+</html>

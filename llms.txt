@@ -34,7 +34,8 @@ Everyone starts in the hub. Walk through a door, or type /play. /hub goes back. 
 - PvP is off in the main world, the nether and the main End; it is on in the resource world, the older hardcore world and the End World (away from the dragon island). For fights there is the PvP world (/pvp).
 - Rezz, an AI helper bot, answers questions in game chat; staff and regulars help too.
 - A 3D live map of the server: https://www.rezzcraft.us/map.html
-<!-- part farmcore/llms --><!-- /part -->
+<!-- part farmcore/llms -->
+- FarmCore (beta): build a real mob farm around a core, and it keeps producing without lag. Page: https://www.rezzcraft.us/farmcore.html<!-- /part -->
 
 ## Rules (short version)
 
