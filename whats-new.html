@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>What&#x27;s New on RezzCraft: Every Update, Newest First</title>
-<meta name="description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
+<title>What&#x27;s New on RezzCraft: 6.0 and Every Update</title>
+<meta name="description" content="RezzCraft 6.0 is a hub and six worlds: Survival, Islands, Hardcore, Creative, PvP and Mini Games. See what&#x27;s new, and search every update we&#x27;ve made.">
 <link rel="canonical" href="https://www.rezzcraft.us/whats-new.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RezzCraft">
-<meta property="og:title" content="What&#x27;s New on RezzCraft: Every Update, Newest First">
-<meta property="og:description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
+<meta property="og:title" content="What&#x27;s New on RezzCraft: 6.0 and Every Update">
+<meta property="og:description" content="RezzCraft 6.0 is a hub and six worlds: Survival, Islands, Hardcore, Creative, PvP and Mini Games. See what&#x27;s new, and search every update we&#x27;ve made.">
 <meta property="og:url" content="https://www.rezzcraft.us/whats-new.html">
-<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta property="og:image" content="https://www.rezzcraft.us/assets/img/og-hub.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The harbor at RezzCraft spawn: a sailing ship, a castle and a clock tower">
+<meta property="og:image:alt" content="The RezzCraft hub from the sea: six doors to Survival, Islands, Hardcore, Creative, PvP and Mini Games">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="What&#x27;s New on RezzCraft: Every Update, Newest First">
-<meta name="twitter:description" content="Everything new on RezzCraft, newest first: the Winter Update, events, crates, ranks and fixes. In game, type /whatsnew.">
-<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-harbor.jpg">
+<meta name="twitter:title" content="What&#x27;s New on RezzCraft: 6.0 and Every Update">
+<meta name="twitter:description" content="RezzCraft 6.0 is a hub and six worlds: Survival, Islands, Hardcore, Creative, PvP and Mini Games. See what&#x27;s new, and search every update we&#x27;ve made.">
+<meta name="twitter:image" content="https://www.rezzcraft.us/assets/img/og-hub.jpg">
 <meta name="theme-color" content="#0f3242">
 <script>/* Christmas look until the decorations come down (Jan 4, 9:10 AM Central), then the everyday look. */
 (function (d) { var x = Date.now() < Date.parse('2027-01-04T09:10:00-06:00'); d.dataset.season = x ? 'christmas' : 'everyday'; if (x) document.querySelector('meta[name="theme-color"]').content = '#0f1636'; })(document.documentElement);</script>
@@ -26,82 +26,421 @@
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="preload" href="assets/fonts/jersey15.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/rezz.css?v=2">
+<link rel="stylesheet" href="assets/rezz.css?v=3">
 <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "1dbd931b82be495f810c839876598d52"}'></script>
 </head>
 <body>
-<a class="skip" href="ranks.html#main">Skip to content</a>
+<a class="skip" href="whats-new.html#main">Skip to content</a>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="RezzCraft home"><img src="assets/img/icon-64.png" alt="" width="32" height="32"><span>RezzCraft</span></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="play.html">How to join</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
-      <span class="nav-more"><a href="whats-new.html" aria-current="page">What's new</a><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
+      <a href="play.html">How to join</a><a href="worlds.html">Worlds</a><a href="whats-new.html" aria-current="page">What's new</a><a href="winter.html" data-season-only="christmas">Christmas</a><a href="guide.html">Guide</a><a href="ranks.html">Ranks</a><a href="map.html">Map</a><a href="vote.html">Vote</a><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a>
+      <span class="nav-more"><a href="bounty-board.html">Adventure Board</a><a href="odds.html">Odds</a><a href="rules.html">Rules</a><a href="support.html">Support</a><a href="creators.html">Creators</a></span>
       <button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button>
     </nav>
   </div>
 </header>
 <main id="main">
-<header class="page-head" data-pic="harbor"><div class="wrap"><h1>What's new</h1><p>Everything we've added to the server, newest first. In game, type <code>/whatsnew</code>. <span data-until="2027-01-03">For this winter, start with <a href="winter.html">Christmas and the Winter Season</a>.</span></p></div></header>
-<section><div class="wrap stack" style="gap:2.5rem"><div class="find"><label for="new-find">Search the updates</label><input id="new-find" type="search" data-find=".changes" placeholder="fishing, claims, /home" autocomplete="off"></div><p class="find-none" role="status" hidden>No update matches that. Try a shorter word.</p><div class="changes">
-<section aria-labelledby="r-rezzcraft-6-0"><h2 id="r-rezzcraft-6-0">RezzCraft 6.0</h2><p class="when">Dec 31, 2026</p><ul>
+<header class="page-head cover" data-pic="hub"><div class="wrap"><h1>RezzCraft 6.0</h1><p>It opened on December 31, 2026: a hub, six doors and six worlds behind them.</p></div></header>
+<section aria-labelledby="big">
+  <div class="wrap">
+    <h2 class="sr" id="big">What 6.0 is</h2>
+    <p class="lede">This is the biggest update we've ever done. RezzCraft used to be one world with a few extras around it. Now you start in a hub, and Survival, Islands, Hardcore, Creative, PvP and Mini Games each have their own door and their own server.</p>
+    <p class="lede" style="margin-top:1rem"><strong>Your Survival world is safe.</strong> It's been running since 2021 and it has never been wiped. Your base, bag, money, claims and homes are right where you left them. Walk straight ahead and you're back.</p>
+    <nav class="jump" aria-label="On this page"><a href="#worlds">Five new doors</a><a href="#survival">New in Survival</a><a href="#team">Join in</a><a href="#december">December catch-up</a><a href="#all">Every update</a></nav>
+  </div>
+</section>
+<section class="flush" aria-label="The hub"><img class="wide-pic" src="assets/img/six/hub-1600.webp" srcset="assets/img/six/hub-1600.webp 1600w, assets/img/six/hub-2600.webp 2600w" sizes="100vw" alt="The hub in game: six big doors side by side for Hardcore, Islands, Survival, Creative, PvP and Mini Games" width="2600" height="1048"></section>
+<section class="night" aria-labelledby="hub">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="hub">You start in the hub</h2><p>Follow the path in the color of your world, ask Rezz, or type <code>/play</code>. <code>/hub</code> brings you back from anywhere.</p></div>
+    <div class="items">
+      <div><h3>A bag for every world</h3><p>Your inventory and ender chest stay with the world they belong to.</p></div>
+      <div><h3>One chat</h3><p>You read and talk with everybody, whichever world you're in. <code>/chat</code> hides what you don't want to see.</p></div>
+      <div><h3>Find your friends</h3><p><code>/list</code> shows who's on, world by world. <code>/tpa</code>, <code>/gift</code> and <code>/duel</code> tell you where they are, and one click takes you there.</p></div>
+      <div><h3>Right back in</h3><p>Lost your connection? Come back within five minutes and you're right where you stood.</p></div>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="worlds">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="worlds">Five new doors</h2><p>Paid ranks give you no advantage behind them. How to get in and what to type is on <a href="worlds.html">the worlds page</a>.</p></div>
+    <div class="tales">
+      <article class="tale" data-world="islands"><img src="assets/img/six/islands.webp" alt="A small floating island with a cherry tree and a wooden dock, high up in the sky" width="1400" height="875" loading="lazy"><h3>Islands</h3><p>Your own island in the sky, with its own money. Start small, build it up, and bring friends onto your team. The Nether opens at island level 10. If you fall off, you're put back with your things.</p></article>
+      <article class="tale" data-world="hardcore"><img src="assets/img/six/hardcore.webp" alt="A player next to a campfire on a cliff at sunset, with a zombie and a skeleton coming closer" width="1200" height="750" loading="lazy"><h3>Hardcore</h3><p>Real hardcore hearts, one life, and a new world every month. When you die you can watch until the next one opens. The longest lives go up on the Hall of Fame in the hub. The older Hardcore is still in Survival: <code>/warp hardcore</code>.</p></article>
+      <article class="tale broad" data-world="pvp"><img src="assets/img/six/pvp-reef.webp" alt="A duel field between mossy cliffs, waterfalls and glowing coral trees" width="1400" height="875" loading="lazy"><div class="prose"><h3>PvP</h3><p>15 kits, casual and ranked duels, sumo, an open arena, and parties of up to 12. Everybody fights with the same kit, so your own things are never at risk.</p><p>Is nobody around? Practice bots in three levels fight you. And <code>/fight</code> tells everybody you're looking for one.</p></div></article>
+      <article class="tale" data-world="minigames"><img src="assets/img/six/game-block-party.webp" alt="Players on a dance floor made of big colored patches in Block Party, with stage lights around it" width="1280" height="800" loading="lazy"><h3>Mini Games</h3><p>TNT Run, Spleef and Block Party, one after the other, so there's always a next round. If you're alone, you play against your own best time.</p></article>
+      <article class="tale" data-world="creative"><img src="assets/img/six/creative.webp" alt="The Creative door: a rainbow arch with a glass portal" width="1120" height="700" loading="lazy"><h3>Creative</h3><p>The same world as before, with everything you built in it. It has its own server now, so it stays up when Survival restarts.</p></article>
+    </div>
+  </div>
+</section>
+
+
+<section aria-labelledby="survival">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="survival">New in Survival</h2><p>The world you know got its share of 6.0 too.</p></div>
+    <div class="feature first">
+      <figure class="feature-pic"><img src="assets/img/six/gate-sunset.webp" alt="A round portal of obsidian and glowstone on a meadow at sunset, with a lever in front of it" width="1280" height="800" loading="lazy"></figure>
+      <div class="prose"><h3>Stargates, rebuilt</h3><p>Flip the lever and pick where to go from a list. All your gates came along, with their names and places.</p><p><code>/gates</code> renames them, adds friends, or makes one friends only. Everybody gets ten, and <code>/stargatebook</code> has the building plan.</p></div>
+    </div>
+    <div class="items three">
+      <div><h3>Ignore somebody for real</h3><p>Pick them in <code>/ignore</code>, and their chat, messages, mail, requests and payments stay away from you. They aren't told.</p></div>
+      <div><h3>Safer random teleports</h3><p><code>/rtp</code> never drops you in the spawn city or on somebody's claim any more.</p></div>
+      <div><h3>Quieter chat</h3><p>You get at most three tips a day, and only ones that fit what you're doing. <code>/servertips off</code> turns them off.</p></div>
+      <div><h3>Big moments on Discord</h3><p>Crate pulls, new ranks and finished seasons show up in the in-game chat on Discord.</p></div>
+      <div><h3>Chat off means off</h3><p>With <code>/chat off</code>, messages from Discord stay out of your game too.</p></div>
+    </div>
+  </div>
+</section>
+<section class="night" aria-labelledby="team">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="team">Want to be part of it?</h2></div>
+    <div class="split">
+      <div class="panel"><h3>Join the Team</h3><p>Do you like helping new players? Type <code>/apply</code> in Survival. It's three short questions, it takes about two minutes, and you always get an answer.</p><p class="fine">You need ten hours played.</p></div>
+      <div class="panel"><h3>Make videos or stream</h3><p>Type <code>/creators</code> in Survival. You get the creator rank, your own join code, and a camera tag that says LIVE while you stream.</p><p class="fine"><a href="creators.html">More about the creator program</a></p></div>
+    </div>
+  </div>
+</section>
+<section class="band" aria-labelledby="december">
+  <div class="wrap">
+    <div class="sec-head"><h2 id="december">Did you catch all of this in December?</h2><p>189 changes went live in December, and a lot of them never got a post. These are the ones you'll use the most.</p></div>
+    <div class="sorted">
+      <div class="prose"><h3>Finding things</h3><ul>
+        <li><code>/menu</code> has nine big buttons for everything on the server.</li>
+        <li><code>/today</code> shows what you can still get today and this week.</li>
+        <li><code>/warp</code> has every place on one list.</li>
+        <li><code>/crates</code> shows how to get every key, buy one, trade up or gift one.</li>
+        <li>The portals at spawn stand together on their own small island, across a bridge from the harbor.</li></ul></div>
+      <div class="prose"><h3>Crates, shops and money</h3><ul>
+        <li>Open your keys in bulk: sneak and right-click a crate with two or more keys.</li>
+        <li>Crates give you a Double Skill XP token now. Use it when you're ready.</li>
+        <li>With a rank, one player shop holds 4 to 26 different items.</li>
+        <li>Keys you earn outside Survival wait for you and arrive when you're back.</li>
+        <li>The Mail Run pays you for delivering parcels around spawn.</li></ul></div>
+      <div class="prose"><h3>Ranks and looks</h3><ul>
+        <li>Bought a rank in the store before? You only pay the difference: from Coal to Diamond it's $20, not $30.</li>
+        <li><code>/tryperks</code> gives you three free days of <code>/ec</code> and <code>/craft</code>, once you've played ten hours.</li>
+        <li><code>/armor</code> puts a set on a double of you, piece by piece, before you buy it.</li>
+        <li>Everybody has all six ender chest rows.</li>
+        <li><code>/qs</code> puts your items into nearby chests that already hold them (Diamond, Netherite and VIP).</li></ul></div>
+      <div class="prose"><h3>Fixed</h3><ul>
+        <li>On Bedrock, tapping stairs or a slab no longer leaves you stuck sitting.</li>
+        <li>Players on Java 26.4 and 26.4.1 can join.</li>
+        <li>Striders don't throw you off any more.</li>
+        <li><code>/back</code> doesn't land you on the Nether roof any more.</li>
+        <li>Trophy heads keep their name and text when you pick them up.</li></ul></div>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="all"><div class="wrap stack"><div class="sec-head"><h2 id="all">Every update</h2><p>All 397 changes we've written down, newest first. In game, type <code>/whatsnew</code>.</p></div><div class="find"><label for="new-find">Search the updates</label><input id="new-find" type="search" data-find=".changes" placeholder="fishing, claims, /home" autocomplete="off"></div><p class="find-none" role="status" hidden>No update matches that. Try a shorter word.</p><div class="changes">
+<section aria-labelledby="r-rezzcraft-6-0"><details open><summary><h2 id="r-rezzcraft-6-0">RezzCraft 6.0</h2><span class="when">19 changes, opened Dec 31, 2026</span></summary>
+<div class="cat"><h3 class="cat-name">Worlds and travel</h3><ul>
 <li><h3>The Hub and Six Worlds</h3><p>RezzCraft now has a hub with doors to Survival, Creative, Islands, Hardcore, PvP and Mini Games. Walk straight ahead for Survival: everything you have there is where you left it.</p><div class="cmd-row"><code>/hub</code><code>/play</code><code>/survival</code></div></li>
 <li><h3>Stargates, Rebuilt</h3><p>Flip the lever and pick where to go from a list. Every gate you have keeps its name and place.</p><div class="cmd-row"><code>/gates</code><code>/dial</code><code>/stargatebook</code></div></li>
-<li><h3>See Who&#x27;s On</h3><p>Names stand under the doors in the hub, and /list shows everybody, world by world. /tpa, /gift and /duel tell you which world a friend is in, and one click takes you there.</p><div class="cmd-row"><code>/list</code></div></li>
 <li><h3>Right Back Where You Were</h3><p>Lost your connection? Come back within five minutes and you&#x27;re in the same world, right where you stood.</p></li>
 <li><h3>Restarts Don&#x27;t Throw You Off</h3><p>When Survival restarts, you wait in the hub or play in another world until it&#x27;s back.</p></li>
-<li><h3>Quieter Chat Tips</h3><p>Way fewer automatic messages in chat. Tips now fit what you&#x27;re doing, at most three a day, and you don&#x27;t see the same ones over and over.</p><div class="cmd-row"><code>/servertips off</code><code>/servertips on</code></div></li>
 <li><h3>PvP World</h3><p>Duels, ranked fights, sumo and an open arena, with 15 kits. Nobody on? Practice bots in three levels fight you.</p><div class="cmd-row"><code>/pvp</code></div></li>
-<li><h3>One Chat for All Worlds</h3><p>You read and talk with everybody, whichever world you&#x27;re in, with the world in front of the name. /chat hides a world, private messages, duel news or all of it.</p><div class="cmd-row"><code>/chat</code></div></li>
 <li><h3>Mini Games</h3><p>TNT Run, Spleef and Block Party, one after the other. Alone you play against your own best time.</p><div class="cmd-row"><code>/minigames</code><code>/join</code><code>/top</code></div></li>
-<li><h3>Join the Team</h3><p>Like helping new players? The way onto our helper team is now one button in /menu, and staff get picked from it.</p><div class="cmd-row"><code>/apply</code><code>/helper</code><code>/helpers</code></div></li>
 <li><h3>Islands</h3><p>Your own island in the sky. Start small, build it up, and invite friends to your team.</p><div class="cmd-row"><code>/islands</code><code>/is</code></div></li>
+<li><h3>Hardcore: One Life</h3><p>Real hardcore hearts and one life, in a world that&#x27;s new every month. The old Hardcore stays in Survival with your things: /warp hardcore.</p><div class="cmd-row"><code>/hardcore</code><code>/warp hardcore</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Chat and friends</h3><ul>
+<li><h3>See Who&#x27;s On</h3><p>Names stand under the doors in the hub, and /list shows everybody, world by world. /tpa, /gift and /duel tell you which world a friend is in, and one click takes you there.</p><div class="cmd-row"><code>/list</code></div></li>
+<li><h3>Quieter Chat Tips</h3><p>Way fewer automatic messages in chat. Tips now fit what you&#x27;re doing, at most three a day, and you don&#x27;t see the same ones over and over.</p><div class="cmd-row"><code>/servertips off</code><code>/servertips on</code></div></li>
+<li><h3>One Chat for All Worlds</h3><p>You read and talk with everybody, whichever world you&#x27;re in, with the world in front of the name. /chat hides a world, private messages, duel news or all of it.</p><div class="cmd-row"><code>/chat</code></div></li>
 <li><h3>Ignore Somebody Completely (/ignore)</h3><p>/ignore now opens a page where you pick who you don&#x27;t want to see. Their chat, messages, mail, requests and payments stay away from you, and they aren&#x27;t told.</p><div class="cmd-row"><code>/ignore</code><code>/unignore</code><code>/ignorelist</code></div></li>
 <li><h3>Help Works in Every World</h3><p>/rezz, /ticket, /welcome and /msg work in every world, and your rank and nickname show in chat everywhere.</p><div class="cmd-row"><code>/rezz</code><code>/ticket</code><code>/welcome</code></div></li>
-<li><h3>Hardcore: One Life</h3><p>Real hardcore hearts and one life, in a world that&#x27;s new every month. The old Hardcore stays in Survival with your things: /warp hardcore.</p><div class="cmd-row"><code>/hardcore</code><code>/warp hardcore</code></div></li>
+<li><h3>Chat Off Counts on Discord Too</h3><p>With /chat off, messages from Discord stay out of your game too. If your account is linked, the in-game chat on Discord is hidden for you until your chat is on again.</p><div class="cmd-row"><code>/chat off</code><code>/chat on</code><code>/chat off game</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Help and new players</h3><ul>
+<li><h3>Join the Team</h3><p>Like helping new players? The way onto our helper team is now one button in /menu, and staff get picked from it.</p><div class="cmd-row"><code>/apply</code><code>/helper</code><code>/helpers</code></div></li>
 <li><h3>Creator rank and LIVE tag</h3><p>Creators now have their own look: a pink camera tag in chat, in the player list and over their head. While they stream, it turns red and says LIVE.</p><div class="cmd-row"><code>/live</code><code>/live off</code><code>/creators</code></div></li>
 <li><h3>Content Creators</h3><p>You stream or make videos? There&#x27;s one page for it now: send us your channels and get the creator rank and your own join code.</p><div class="cmd-row"><code>/creators</code></div></li>
-<li><h3>Chat Off Counts on Discord Too</h3><p>With /chat off, messages from Discord stay out of your game too. If your account is linked, the in-game chat on Discord is hidden for you until your chat is on again.</p><div class="cmd-row"><code>/chat off</code><code>/chat on</code><code>/chat off game</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Website, Discord and map</h3><ul>
 <li><h3>Big Moments Show Up on Discord</h3><p>Crate pulls, finished seasons, new ranks and other big moments from the game now show in the in-game chat on Discord.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Fixes</h3><ul>
 <li><h3>/rtp Keeps You Out of the City and Off Claims</h3><p>A random teleport no longer drops you in the spawn city or on someone&#x27;s claim. You always land on open land.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
-</ul></section>
-<section aria-labelledby="r-fixes-dec-2026"><h2 id="r-fixes-dec-2026">Fixes (Dec 2026)</h2><p class="when">Dec 3, 2026 – Dec 30, 2026</p><ul>
+</ul></div>
+</details></section>
+<section aria-labelledby="r-december-2026"><details><summary><h2 id="r-december-2026">December 2026</h2><span class="when">170 changes</span></summary>
+<div class="cat"><h3 class="cat-name">Worlds and travel</h3><ul>
 <li><h3>Phantoms Now Really Spawn in the Resource World</h3><p>Monday&#x27;s change didn&#x27;t bring phantoms back, and now they&#x27;re really there. They come at night in the resource world if you haven&#x27;t slept for about 3 in-game days, and sleeping resets that. Every other world stays phantom-free.</p></li>
-<li><h3>Bedrock Support Updated</h3><p>Updated the software that lets Bedrock players join.</p></li>
+<li><h3>Phantoms are back, in the resource world only</h3><p>Phantoms can spawn in the resource world at night if you haven&#x27;t slept for about 3 in-game days. Every other world stays phantom-free.</p></li>
+<li><h3>Achievements can no longer be earned in the creative world</h3><p>Achievements only count when you earn them outside the creative world. Ones clearly earned in creative were removed, and you can earn them again the normal way.</p></li>
+<li><h3>Every Place on One List</h3><p>/warp opens one list with all 13 places: Spawn, the Market, Crates, the Adventure Board, the Fight Arena, the other worlds and more.</p><div class="cmd-row"><code>/warp</code></div></li>
+<li><h3>Portal Island at Spawn</h3><p>The Creative, Resource World, Hardcore and Nether portals at spawn now stand together on their own small island, just across a bridge from the harbor.</p><div class="cmd-row"><code>/spawn</code></div></li>
+<li><h3>Calmer Signs at Spawn</h3><p>The floating signs around spawn are shorter, better spaced and easier to read, so you can see where you&#x27;re going when you land.</p><div class="cmd-row"><code>/guide</code><code>/help</code><code>/spawnvote</code></div></li>
+<li><h3>Christmas comes to the spawn city</h3><p>The whole spawn city is decorated for Christmas: lit trees, presents, garland, snowmen, light strings and falling snow, from the harbor up to the castle.</p></li>
+<li><h3>Attribute and Spear Swapping</h3><p>Attribute swapping and spear swapping work in PvP, the same as vanilla.</p></li>
+<li><h3>Resource World Doorway at Spawn</h3><p>There&#x27;s a Resource World doorway at the harbor by /spawn. Walk through it and you&#x27;re there.</p></li>
+<li><h3>PvP in the End World</h3><p>PvP is on in the End World, except on the main dragon island. You get a warning on the way in.</p></li>
+<li><h3>New Warps Menu</h3><p>/warps lists Spawn, Market, Crates, Vote, End World, Resource, Creative, Hardcore and Donate. Bedrock players get big buttons with icons.</p><div class="cmd-row"><code>/warps</code></div></li>
+<li><h3>Nether Portals Near Spawn</h3><p>If your Nether portal would come out inside spawn, you now arrive at the spawn Nether portal, and no new portal gets built in the city.</p></li>
+<li><h3>Beacons Buff Your Dogs</h3><p>Beacons buff your own tamed dogs too while you are both in range.</p></li>
+<li><h3>/warp crates</h3><p>/warp crates takes you straight to the crate room.</p><div class="cmd-row"><code>/warp crates</code></div></li>
+<li><h3>Full Bright</h3><p>Type /fullbright (or /nv) to see in the dark. Free for everyone, on Java and Bedrock, and it shows up on stream.</p><div class="cmd-row"><code>/fullbright</code><code>/nv</code><code>/nightvision</code></div></li>
+<li><h3>Stasis Chambers and Other Tricks Work</h3><p>Stasis chambers, TNT/carpet/rail duping, bedrock breaking and headless pistons all work here. Tripwire hook and sand duping stay off.</p></li>
+<li><h3>Spawn in /warp</h3><p>/warp now has a Spawn button at the top, and /warp spawn takes you to spawn (same 5 second countdown as /spawn).</p><div class="cmd-row"><code>/warp</code><code>/warp spawn</code></div></li>
+<li><h3>/home From Creative</h3><p>You can now use /home from the Creative world to go straight back to your home. (Setting homes in Creative is still off.)</p><div class="cmd-row"><code>/home</code></div></li>
+<li><h3>New Spawn: the Old 2023 City + the Market</h3><p>Spawn moved to the old 2023 city by the harbor. The old spawn is now the Market (shops, farms, hotels, PvP), reached with /warp market.</p><div class="cmd-row"><code>/spawn</code><code>/warp market</code><code>/warp oldspawn</code></div></li>
+<li><h3>Christmas Tree in the Market</h3><p>A Christmas tree and decorations are up in the Market (the old spawn) until Jan 4. It is also the Great Tree the Winter Season lights up.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Claims and building</h3><ul>
+<li><h3>Builder&#x27;s Wrench</h3><p>Buy it once for $250,000 with /wrench and turn stairs, logs, fences, walls and more in place, in your own claims or ones you are trusted in.</p><div class="cmd-row"><code>/wrench</code></div></li>
+<li><h3>Armor Stands Come With Arms</h3><p>New armor stands are placed with arms, so they can hold weapons and tools.</p></li>
+<li><h3>Armor Stand Arms Toggle</h3><p>Sneak and right-click any armor stand with a stick to add or remove its arms (where you can build).</p></li>
+<li><h3>Claim Flight (/fly in Your Own Claim)</h3><p>Fly inside your own land - earned through play (never sold), paid for with in-game money on a timer.</p><div class="cmd-row"><code>/fly</code><code>/fly buy</code><code>/fly info</code><code>/claimfly</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Money and shops</h3><ul>
 <li><h3>Chunk Loaders Are Back in the Shop</h3><p>Chunk loaders are back on sale, and the shop page now says exactly what they run and for how long.</p></li>
+<li><h3>Shulker Shells Sell in the Shop</h3><p>The shop buys shulker shells for $4 each now, the same price as the spawner menu.</p><div class="cmd-row"><code>/shop</code><code>/sellall</code></div></li>
+<li><h3>Player Shops Hold More</h3><p>With a rank, one player shop now really holds 4 to 26 different items. Before, the page only had room for 3.</p><div class="cmd-row"><code>/chestshop browse</code><code>/perks</code></div></li>
+<li><h3>Better Fish Prices</h3><p>Custom fish sell for much more at the Fish Shop: on average about $15 for a Common, $85 for a Rare, $275 for an Epic and $890 for a Legendary, and bigger fish pay more. The old catch bonus is part of that price now, the shop shows what you get before you sell, and the normal shop no longer takes custom fish by mistake. Fish you already had count too.</p></li>
+<li><h3>Auction House Tabs</h3><p>The auction house has new tabs: Shulkers &amp; Bulk, Spawners, and Books &amp; Enchants.</p></li>
+<li><h3>Undo a Sale</h3><p>/undosell (or click [Undo a sale]) undoes one of your last 10 sell-all or sell-hand sales within 30 minutes.</p><div class="cmd-row"><code>/undosell</code></div></li>
+<li><h3>Spawner Menu Price Update</h3><p>Ghast tears and shulker shells sell for a lot more in the spawner menu, elder guardian wet sponges sell now, and beef sells too.</p></li>
+<li><h3>Spawner Almanac</h3><p>/almanac shows every spawner type, what it drops, how rare it is and about how much it earns an hour. Works on Bedrock.</p><div class="cmd-row"><code>/almanac</code></div></li>
+<li><h3>Piglin Spawners Drop Real Loot</h3><p>Piglin spawners drop quartz, leather, string, arrows and the odd ender pearl.</p></li>
+<li><h3>Legendary Catch Shout-outs</h3><p>Land a legendary fish and the whole server sees a RezzCraft trophy line in chat with your name and the catch.</p></li>
+<li><h3>Fishing Pays a Lot More</h3><p>Custom fish sell for a lot more at the Fish Shop, up to a daily limit. Only counts while you are actually playing (no AFK fishing).</p></li>
+<li><h3>Fish Market</h3><p>/fishmarket: 3 wanted fish every day. Catch one yourself and hand it in for $1,000 and Adventure Level progress. Works on Bedrock.</p><div class="cmd-row"><code>/fishmarket</code></div></li>
+<li><h3>Bigger Saturday Derby Prizes</h3><p>The Saturday Fishing Derby (7 PM CT) now pays $25,000 / $10,000 / $5,000 to the top 3, up from $3,500 / $2,000 / $1,000. Keys still pay too.</p></li>
+<li><h3>/sellorders</h3><p>Hold an item and type /sellorders to sell it straight into open buy orders, best price first.</p><div class="cmd-row"><code>/sellorders</code></div></li>
+<li><h3>VIP Sell Wand</h3><p>VIP Supporters get a Sell Wand that sells a chest&#x27;s or barrel&#x27;s contents at /sellall prices, in their own claims.</p><div class="cmd-row"><code>/sellwand</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Crates and rewards</h3><ul>
+<li><h3>Winter Relics Are Sold Out</h3><p>All 13 Winter Relics (Series II) have been claimed. That Snow Globe Crate prize now shows as 2 Jackpot Keys and $50,000 instead.</p><div class="cmd-row"><code>/relics</code></div></li>
+<li><h3>Crates &amp; Keys on One Page</h3><p>/crates shows how to get every key, buy one, trade up, gift one or go to the crates.</p><div class="cmd-row"><code>/crates</code></div></li>
+<li><h3>/warp crates Follows the Crates</h3><p>/warp crates now lands right next to the crates at the new spawn.</p><div class="cmd-row"><code>/warp crates</code></div></li>
+<li><h3>Skill Milestone Keys</h3><p>Crate keys at skill 100, 250, 500, 750 and 1,000, plus a Bonus Key every 1,000 power levels. They count from 12/20 on.</p></li>
+<li><h3>Relics Safe from Repair, Salvage and Grindstones</h3><p>Repair and salvage blocks, grindstones, crafting grids and anvil mixes can no longer weaken or eat a Relic. Mending, repairs, renames and new enchants still work.</p></li>
+<li><h3>Relic Powers</h3><p>Every Relic has its own special power: the Scythe reaps and replants 3x3, the Heartwood Axe fells whole trees, the Deepdelver Pick hums near diamonds, and more. /relicpowers lists all 11.</p><div class="cmd-row"><code>/relicpowers</code></div></li>
+<li><h3>Relic Key Back</h3><p>The 10,000 coin prize in the Relic Crate is now a Relic Key back: a free re-roll.</p></li>
+<li><h3>Key Trade-Ups</h3><p>/cratekeys trade turns 10 Vote Keys into a Bonus Key, or 3 into a Snow Globe Key this winter.</p><div class="cmd-row"><code>/cratekeys trade</code></div></li>
+<li><h3>Relic Crate Says &quot;All Claimed&quot;</h3><p>Every current Relic has been claimed, so a Relic roll in the Relic Crate pays 2 Jackpot Keys + $50,000 instead. Save Relic Keys for the next series.</p></li>
+<li><h3>Winter Relics (Series II) + Series I retires Jan 3</h3><p>Three new numbered Relics: Frostbite Spear (4 made), Glacier Boots (4) and Snowdrift Shovel (5). Series I stops dropping after Jan 3, so the ones out there become the last ever.</p><div class="cmd-row"><code>/relics</code></div></li>
+<li><h3>Snow Globe Crate (winter crate)</h3><p>A new winter crate in the Market (replaces the Harvest Crate) with Frostbound pieces, winter hats, Winter Relics, Gift Keys, flight time, End World tickets and cozy winter kits. A Frostbound piece is guaranteed within 30 opens.</p><div class="cmd-row"><code>/cratekeys snowglobe</code><code>/gift</code></div></li>
+<li><h3>Relic Museum + how to get Relic Keys</h3><p>/relics opens a museum of every Relic, how many are left and who owns each serial number. The Relic Crate and museum now say how to get a Relic Key.</p><div class="cmd-row"><code>/relics</code><code>/museum</code></div></li>
+<li><h3>Gift Keys (Secret Santa)</h3><p>Give a Gift Key to a friend with /gift: they get a Snow Globe Key and so do you. Give 5 for a Jackpot Key, 10 for a Relic Key.</p><div class="cmd-row"><code>/gift</code></div></li>
+<li><h3>Fresher Crate Rewards</h3><p>Crates swap some plain cash for things you can use: the Vote Crate has Double Skill XP boosts, the Bonus Crate adds claim flight time, Double Skill XP and End World Tickets, and the Jackpot Crate has Snow Globe Keys.</p></li>
+<li><h3>Crate Codex</h3><p>Every crate reward you pull is added to your Codex. Collect a whole crate for a prize: Vote = 2 Bonus Keys, Bonus = 2 Jackpot Keys, Jackpot or Snow Globe = a Relic Key.</p><div class="cmd-row"><code>/codex</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Events</h3><ul>
+<li><h3>Your Christmas Present</h3><p>Everyone has a present with their name on it. Type /present to open it. It waits as long as you need.</p><div class="cmd-row"><code>/present</code></div></li>
+<li><h3>Put up your ornament on the Christmas tree</h3><p>The tree on the Christmas ship at spawn now shows you how to add your ornament: walk up and click or tap it.</p><div class="cmd-row"><code>/spawn</code></div></li>
+<li><h3>Nobody Sits Alone at Christmas Dinner</h3><p>Your seat at the Christmas table is now next to people who are already there. Until you&#x27;ve finished eating, any open plate works too.</p><div class="cmd-row"><code>/christmas</code></div></li>
+<li><h3>Fireworks and falling presents after Christmas dinner</h3><p>At 8 PM on December 25 the bell strikes eight, and after dinner there are fireworks set to three Christmas songs and presents falling from the sky.</p><div class="cmd-row"><code>/christmas</code></div></li>
+<li><h3>Duels With Your Own Gear Work Again</h3><p>Pick &quot;Use Own Inventory&quot; when you send a /duel and you both fight with what you are carrying. You get everything back afterwards, just as it was.</p><div class="cmd-row"><code>/duel &lt;name&gt;</code></div></li>
+<li><h3>Christmas Crackers Without a Limit</h3><p>Every round against the Humbug you help with now gives a Christmas cracker, and on December 25 every cracker pays, no matter how many you pull.</p><div class="cmd-row"><code>/christmas</code></div></li>
+<li><h3>Carl&#x27;s Christmas List</h3><p>7 small quests for Christmas Day. Type /carl to see them. They count by themselves while you play.</p><div class="cmd-row"><code>/carl</code></div></li>
+<li><h3>The Mail Run</h3><p>RezzCraft&#x27;s first mini-game: deliver parcels to doors around spawn and get paid for every one. It&#x27;s relaxing, and you can play it alone or race other players.</p><div class="cmd-row"><code>/mailrun</code></div></li>
+<li><h3>Spawn Photo Event</h3><p>Take pictures of the new spawn for our website and earn rewards in game. Type /photos to start. Ends January 2.</p><div class="cmd-row"><code>/photos</code></div></li>
+<li><h3>The Christmas Ship and ten lost presents</h3><p>A Christmas ship is docked beside an iceberg at spawn until January 4. Talk to the Captain, find ten lost presents hidden around the spawn, and keep a bell with your name on it. You can also ring the ship&#x27;s bells to play songs, put your ornament on the tree, throw snowballs, have cocoa at the Hearth, and leave a letter to yourself for Christmas Eve 2027.</p><div class="cmd-row"><code>/spawn</code><code>/shipmusic</code></div></li>
+<li><h3>Presents That Drop While You Play</h3><p>While you&#x27;re out in the survival world, a Christmas present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have 5 minutes, and it opens when you walk up to it. Up to two a day until January 4.</p></li>
+<li><h3>More Skill XP from the Ender Dragon</h3><p>The Ender Dragon gives a lot more combat skill XP.</p></li>
+<li><h3>Give a Christmas present</h3><p>Use /present &lt;name&gt; to give another player a gift box with a friendly tag, up to five a day. If they are offline, it waits for them. Your own present opens on Christmas Eve.</p><div class="cmd-row"><code>/present</code></div></li>
+<li><h3>Arena Build Contest</h3><p>Build a duel arena in the Creative world and submit it with /arenabuild. Winners become real duel arenas, with a credit sign and $50,000 each.</p><div class="cmd-row"><code>/arenabuild</code></div></li>
+<li><h3>Snow Day launch gift</h3><p>Launch day snow and fireworks; your first login within 72 hours of the launch gives a free Snow Globe Key (once per account).</p></li>
+<li><h3>Old Spawn Voyager (first 25 arrivals)</h3><p>The first 25 players to reach the boat dock at the old 2023 city get the exclusive Old Spawn Voyager status (never sold) and the Pirate Ship mount. Open until Dec 8, 7:53 PM CT.</p></li>
+<li><h3>Build the New Spawn (player vote)</h3><p>Players pick where the new spawn&#x27;s things go: nominate a spot, then everyone votes. Winners get a plaque, the City Planner title, +1 home, cash and a Relic Key; most wins = Master Planner.</p><div class="cmd-row"><code>/spawnvote</code></div></li>
+<li><h3>Great Tree lights up with the season goal</h3><p>The Christmas tree in the Market (the old spawn) lights up in stages as the server finishes challenges (25/50/75/100%).</p></li>
+<li><h3>Christmas Night Show (Dec 19)</h3><p>Christmas music and a big fireworks show at the tree in the Market (the old spawn) on Sat Dec 19 at 9 PM CT.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Adventure Board</h3><ul>
+<li><h3>What You Can Still Get Today</h3><p>/today shows everything you can still get today and this week, on one page.</p><div class="cmd-row"><code>/today</code></div></li>
+<li><h3>Dragon Head Hunt Fixed</h3><p>The Adventure Board&#x27;s dragon Head Hunt now accepts the real Ender Dragon head. Before, it turned the drop away, so nobody could finish it.</p></li>
+<li><h3>Faster Adventure Levels + Legendary Contract</h3><p>Adventure Levels move faster (levels 4 and 5 need a lot less), every tile shows the progress it gives, and a weekly Legendary Contract worth $25,000 is on the This Week page (one per player and per connection a week).</p></li>
+<li><h3>Angler Step 3 = Fish Up 75 Catches</h3><p>The Angler questline step 3 is now &quot;Fish up 75 more catches&quot; (was 2 rare treasures, nearly impossible here). Week 4 season challenge is now &quot;Fish up 60 catches&quot;.</p></li>
+<li><h3>Rare Bounty Boss Bar</h3><p>When a rare bounty starts, everyone sees a purple boss bar with the target, the prize and the time left, until someone wins it or time runs out.</p></li>
+<li><h3>Phantom Bounty Removed</h3><p>The &quot;Kill 6 phantoms&quot; bounty is gone from the Adventure Board; phantoms never spawn here, so it couldn&#x27;t be finished. Any board slot that had it got a fresh bounty with the same time left.</p></li>
+<li><h3>Winter Season: cosmetics at every level</h3><p>Season Levels now also give winter cosmetics and a Snow Globe Key, so finishing the season earns the whole Frostbound set and three hats without a crate.</p><div class="cmd-row"><code>/season</code></div></li>
+<li><h3>Winter Season</h3><p>A 5-week Winter Season on the Adventure Board with 25 challenges, Season Levels and a server goal to light the Great Tree.</p><div class="cmd-row"><code>/season</code><code>/adv</code></div></li>
+<li><h3>End World Tickets</h3><p>A free End World pass from crates (instead of $5,000). Rank and main-End rules still apply.</p><div class="cmd-row"><code>/endworld</code></div></li>
+<li><h3>End World (resettable End)</h3><p>A separate End with its own Ender Dragon and fresh End cities that resets on the 1st of every month. Settler rank+, been to the main End once, and a $5,000 pass per reset.</p><div class="cmd-row"><code>/endworld</code><code>/endworld buy</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Ranks</h3><ul>
+<li><h3>Try /ec and /craft Free</h3><p>Played 10 hours? /tryperks gives you 3 free days of /ec and /craft, anywhere.</p><div class="cmd-row"><code>/tryperks</code></div></li>
+<li><h3>Thank-You Fireworks</h3><p>Store buyers get a thank-you in chat and fireworks above them, and can say no first.</p></li>
+<li><h3>Quick Stack</h3><p>/qs puts items from your inventory into nearby chests that already hold them. Diamond, Netherite and VIP.</p><div class="cmd-row"><code>/quickstack</code><code>/qs</code></div></li>
+<li><h3>Keep /craft After 6 Months</h3><p>Supporter or VIP for 6 months in a row? /craft is yours for good, even if you stop.</p><div class="cmd-row"><code>/drops</code></div></li>
+<li><h3>Six Ender Chest Rows for Everyone</h3><p>Every player has the full 6 ender chest rows from day one. Ranks no longer list a bigger ender chest.</p></li>
+<li><h3>Rank Upgrades Cost the Difference</h3><p>Already own a store rank? A higher one now costs only the difference. Coal to Diamond is $20, not $30.</p><div class="cmd-row"><code>/buy</code></div></li>
+<li><h3>/ec and /craft for Supporter</h3><p>Supporter and VIP can now open their ender chest with /ec and a crafting table with /craft, anywhere.</p><div class="cmd-row"><code>/ec</code><code>/craft</code></div></li>
+<li><h3>/ec Pauses After a PvP Hit</h3><p>After a hit from or on another player, /ec won&#x27;t open for 15 seconds. Placed ender chests always open.</p><div class="cmd-row"><code>/ec</code></div></li>
+<li><h3>Supporter Months + Live Thanks Wall</h3><p>/perks and /drops show how many months you&#x27;ve supported, and the /warp donate thanks wall updates itself with a Monthly Club line.</p><div class="cmd-row"><code>/perks</code><code>/warp donate</code></div></li>
+<li><h3>Monthly Ranks Stack on Top of Your Rank</h3><p>Monthly Supporter and VIP perks now add on top of your own rank instead of overlapping it.</p><div class="cmd-row"><code>/ranks</code><code>/perks</code><code>/homes</code><code>/homelimit</code></div></li>
+<li><h3>Warden Perk: Base Welcome &amp; Visitor Counter</h3><p>Wardens can greet visitors to their base warp with a custom message and a visitor count.</p><div class="cmd-row"><code>/basewarp welcome</code><code>/visit</code></div></li>
+<li><h3>Vanguard Perk: Host a Fishing Derby</h3><p>Vanguards can start a quick fishing derby for everyone online once a week.</p><div class="cmd-row"><code>/hostderby</code><code>/vderby</code></div></li>
+<li><h3>VIP: No Teleport Cooldown</h3><p>VIP Supporters skip the teleport cooldown, like Diamond and Netherite.</p></li>
+<li><h3>Sovereign Perks: Statue, Double XP Hour &amp; Custom Cosmetic</h3><p>Sovereigns get a statue at spawn, a weekly Double XP hour to share, and a one-of-a-kind cosmetic.</p><div class="cmd-row"><code>/sovereign</code><code>/sovereign xp</code><code>/sovereign design</code><code>/sov</code></div></li>
+<li><h3>Pioneer Perk: Name Your Claim</h3><p>Pioneers can give their claim a name that visitors see when they walk in.</p><div class="cmd-row"><code>/claimname</code><code>/namemyclaim</code></div></li>
+<li><h3>Lower Rank Hour Requirements</h3><p>Earned ranks need far fewer hours of play, and only active play counts.</p><div class="cmd-row"><code>/rankup</code><code>/prestige</code></div></li>
+<li><h3>Explorer Perk: Landmarks</h3><p>Explorers can mark one cool place they found as a Landmark for everyone to discover.</p><div class="cmd-row"><code>/landmark set</code><code>/landmark delete</code><code>/landmarks</code><code>/lm</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Looks</h3><ul>
+<li><h3>See Armor Sets On You Before You Buy</h3><p>/armor shows every armor set side by side. Pick one, and a double of you puts it on, piece by piece.</p><div class="cmd-row"><code>/armor</code><code>/store</code><code>/preview</code><code>/skins</code></div></li>
+<li><h3>A Clearer /skins Page</h3><p>/skins now shows one column per set, and a sign under each one says if it&#x27;s yours, free to earn, or in the store.</p><div class="cmd-row"><code>/skins</code></div></li>
+<li><h3>The Cozy Set</h3><p>A free Christmas look for your armor: a beanie, a reindeer sweater, plaid pajama pants and wool socks. Do any 3 Christmas activities around the ship and it is yours to keep.</p><div class="cmd-row"><code>/skins</code></div></li>
+<li><h3>Little Humbug</h3><p>A tiny Humbug in a top hat who follows you around for good. He came in the last present after Christmas dinner, with a Jackpot Key and $5,000.</p><div class="cmd-row"><code>/humbug</code><code>/humbug hush</code></div></li>
+<li><h3>Capes in /wings</h3><p>Three capes in /wings: Royal, Shadow and Knight&#x27;s Cape, 2,500 cosmetic coins each.</p><div class="cmd-row"><code>/wings</code></div></li>
+<li><h3>More Coins for Duplicate Cosmetics</h3><p>Duplicate cosmetics from treasure chests pay a lot more coins back (rare ones pay 5x what they did).</p></li>
+<li><h3>Monthly Subscriber Drop</h3><p>Every month you&#x27;re a Supporter or VIP, a new subscriber-only cosmetic arrives on your first join, kept forever.</p><div class="cmd-row"><code>/drops</code></div></li>
+<li><h3>Coin Shop</h3><p>Cosmetic Coins buy base holograms (1, 3 or 5 lines), a custom name tag and wing skins in /coinshop.</p><div class="cmd-row"><code>/coinshop</code></div></li>
+<li><h3>Winter Hats</h3><p>Five 3D hats you wear over your helmet: Reindeer Antlers, Frost Crown and Snow Fox Ears from the Winter Season, plus rare Holly Antlers and Frosted Antlers from the Snow Globe Crate. Never sold.</p><div class="cmd-row"><code>/hats</code><code>/skins</code></div></li>
+<li><h3>Frostbound Set (earned winter armor)</h3><p>An 8-piece icy armor, tools and wings look you earn in the Winter Season and the Snow Globe Crate. Never sold. Collect all 8 for a Relic Key.</p><div class="cmd-row"><code>/skins</code><code>/wings</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Chat and friends</h3><ul>
+<li><h3>Your Real Rank Shows When You Chat From Discord</h3><p>Messages sent from Discord now show the same rank and name you have in game.</p><div class="cmd-row"><code>/discord link</code></div></li>
+<li><h3>Staff and Helper Icons</h3><p>Staff and Helpers have icons in chat, tab and over their heads, on Bedrock too (Java: accept the server pack).</p></li>
+<li><h3>[AFK] and [Chat Off] in Tab</h3><p>[AFK] and [Chat Off] show in front of names in the tab list.</p></li>
+<li><h3>Rank icons in your tag</h3><p>Coal, Iron, Diamond and Netherite ranks now show their item icon inside the tag brackets, tinted in the rank&#x27;s color. Idea from FirebirdAD03.</p><div class="cmd-row"><code>/tags</code></div></li>
+<li><h3>Choose your tags (/tags)</h3><p>One menu to pick which of your tags show by your name: OG, store ranks, Supporter/VIP, earned rank, prestige stars, the supporter badge, helper tags and your title. Show all of them, some, or none.</p><div class="cmd-row"><code>/tags</code><code>/titles</code></div></li>
+<li><h3>Supporter ✦ Badge</h3><p>Monthly supporters get a small ✦ after their name in chat and the player list, aqua for VIP and green for Supporter.</p><div class="cmd-row"><code>/tags</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Help and new players</h3><ul>
+<li><h3>Your First Trip Starts Right Away</h3><p>New players can type /rtp and go. No standing still, no countdown, just a new place to build a few seconds later.</p><div class="cmd-row"><code>/rtp</code><code>/path</code></div></li>
+<li><h3>One Menu for Everything</h3><p>Type /menu for nine big buttons: Go Places, My Home, Friends, Buy &amp; Sell, Quests, Rewards, My Rank, My Look and Help.</p><div class="cmd-row"><code>/menu</code><code>/guide</code></div></li>
+<li><h3>Rezz Knows the New Commands</h3><p>Rezz can now point you to /relicpowers, /wrench, /fishmarket, /almanac, /sellorders, /undosell, /arenabuild, /event and /info. Before, it stayed quiet when the answer needed one of them.</p><div class="cmd-row"><code>/rezz</code></div></li>
+<li><h3>Rezz Answers Chat Questions</h3><p>When you ask a how-to question in chat and nobody answers within a few seconds, Rezz whispers you the answer. Only you see it. Type /rezzhints off to stop them.</p><div class="cmd-row"><code>/rezzhints</code></div></li>
+<li><h3>Locked Commands Name Their Rank</h3><p>Typing a rank perk command you don&#x27;t have yet now tells you which rank unlocks it.</p></li>
+<li><h3>Help Screens Rebuilt</h3><p>/guide now lists every feature on the server (178), sorted by what you want to do, with search and Bedrock buttons. /help, /commands, /event, /perks and the chat tips were rebuilt to match, and stale info was removed.</p><div class="cmd-row"><code>/guide</code><code>/help</code><code>/commands</code><code>/event</code><code>/perks</code></div></li>
+<li><h3>Commands Players Guess</h3><p>Common guesses now work: /market, /rank, /skin, /quest, /claimland, /buyland and /chest take you to the right place.</p><div class="cmd-row"><code>/market</code><code>/rank</code><code>/skin</code><code>/quest</code><code>/claimland</code><code>/buyland</code><code>/chest</code></div></li>
+<li><h3>/whatsnew</h3><p>/whatsnew shows the Suggestions Update, Winter and Coming soon, straight from the changelog. Returning players get a one-time notice when something new lands.</p><div class="cmd-row"><code>/whatsnew</code><code>/winter</code></div></li>
+<li><h3>Newcomer Pairing</h3><p>When a new player joins, regulars who are online get a private heads-up so someone can say hi and team up; new players get a private offer to be paired with a regular.</p></li>
+<li><h3>Winter scoreboard + tips</h3><p>The sidebar and player list show your season progress and the Great Tree; winter tips rotate in chat while the season runs.</p></li>
+<li><h3>What&#x27;s New menu (/whatsnew)</h3><p>One menu with every winter feature; click any item to open it. First /season shows a short 4-step intro.</p><div class="cmd-row"><code>/whatsnew</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Voting</h3><ul>
+<li><h3>Vote Party Pays Offline Voters</h3><p>Everyone who votes toward a Vote Party now gets the bonus; if you are offline when it hits, it waits for your next login.</p></li>
+<li><h3>Vote Links on Discord</h3><p>#vote has direct links to all 10 vote sites.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Website, Discord and map</h3><ul>
+<li><h3>New Website Look</h3><p>www.rezzcraft.us has a new look built around the harbor spawn, with a Christmas theme until January 4.</p></li>
+<li><h3>Live Map Opens at Spawn</h3><p>The live map on the website now starts over the spawn harbor instead of the old spawn.</p></li>
+<li><h3>Website Links Open Again</h3><p>The website, rules, support and vote links in the Escape menu open now. The address is www.rezzcraft.us.</p></li>
+<li><h3>Website Guide Rebuilt</h3><p>The guide on rezzcraft.us now matches /guide in game: 13 sections, including everything from the Suggestions Update.</p></li>
+<li><h3>Linked Players Can Post Pictures</h3><p>If your Minecraft account is linked to Discord, you can now post pictures, share link previews and add reactions in our Discord.</p></li>
+<li><h3>Odds Page</h3><p>Every luck-based chance on the server in one place: #📊-odds on Discord and www.rezzcraft.us/odds.html.</p></li>
+<li><h3>#music Channel on Discord</h3><p>There&#x27;s a #music channel on Discord again for sharing songs and playlists.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Fixes</h3><ul>
+<li><h3>Bedrock Support Updated</h3><p>Updated the software that lets Bedrock players join.</p></li>
 <li><h3>Striders no longer throw you off</h3><p>Riding a strider could snap you back or throw you off for no reason. That&#x27;s fixed, so you can ride one across lava again.</p></li>
 <li><h3>Storm Call and Frostbite Effects Show Again</h3><p>The cloud from Storm Call and the snow from Frostbite now show every time.</p></li>
-<li><h3>See Armor Sets On You Before You Buy</h3><p>/armor shows every armor set side by side. Pick one, and a double of you puts it on, piece by piece.</p><div class="cmd-row"><code>/armor</code><code>/store</code><code>/preview</code><code>/skins</code></div></li>
-<li><h3>Phantoms are back, in the resource world only</h3><p>Phantoms can spawn in the resource world at night if you haven&#x27;t slept for about 3 in-game days. Every other world stays phantom-free.</p></li>
 <li><h3>Fishing Derby Winners See What They Won</h3><p>1st, 2nd and 3rd place in a fishing derby now get a message listing their prizes.</p></li>
 <li><h3>FFA Arena and Auction House Fixes</h3><p>/ffa now starts from Survival only and gives your health and hunger back when you leave. The auction house stays closed in the arenas and in the old Hardcore world.</p><div class="cmd-row"><code>/ffa</code><code>/ah</code></div></li>
-<li><h3>Achievements can no longer be earned in the creative world</h3><p>Achievements only count when you earn them outside the creative world. Ones clearly earned in creative were removed, and you can earn them again the normal way.</p></li>
-<li><h3>A Clearer /skins Page</h3><p>/skins now shows one column per set, and a sign under each one says if it&#x27;s yours, free to earn, or in the store.</p><div class="cmd-row"><code>/skins</code></div></li>
 <li><h3>/back no longer lands you on the Nether roof</h3><p>If your /back spot in the Nether isn&#x27;t safe to land on, you now arrive on the nearest safe ground below the roof. If there&#x27;s none close by, you stay where you are and get the coordinates.</p><div class="cmd-row"><code>/back</code></div></li>
-<li><h3>Your Real Rank Shows When You Chat From Discord</h3><p>Messages sent from Discord now show the same rank and name you have in game.</p><div class="cmd-row"><code>/discord link</code></div></li>
 <li><h3>Placed heads keep their text</h3><p>Place a trophy head and pick it back up, and it keeps its name and its text.</p></li>
-<li><h3>Better Fish Prices</h3><p>Custom fish sell for much more at the Fish Shop: on average about $15 for a Common, $85 for a Rare, $275 for an Epic and $890 for a Legendary, and bigger fish pay more. The old catch bonus is part of that price now, the shop shows what you get before you sell, and the normal shop no longer takes custom fish by mistake. Fish you already had count too.</p></li>
-<li><h3>Live Map Opens at Spawn</h3><p>The live map on the website now starts over the spawn harbor instead of the old spawn.</p></li>
-<li><h3>Calmer Signs at Spawn</h3><p>The floating signs around spawn are shorter, better spaced and easier to read, so you can see where you&#x27;re going when you land.</p><div class="cmd-row"><code>/guide</code><code>/help</code><code>/spawnvote</code></div></li>
-<li><h3>/warp crates Follows the Crates</h3><p>/warp crates now lands right next to the crates at the new spawn.</p><div class="cmd-row"><code>/warp crates</code></div></li>
-<li><h3>Boss Sounds Stay Nearby</h3><p>Wither spawns, Ender Dragon deaths and End portal openings no longer play for the whole server. Only players nearby hear them.</p></li>
-<li><h3>Website Links Open Again</h3><p>The website, rules, support and vote links in the Escape menu open now. The address is www.rezzcraft.us.</p></li>
-<li><h3>Linked Players Can Post Pictures</h3><p>If your Minecraft account is linked to Discord, you can now post pictures, share link previews and add reactions in our Discord.</p></li>
-<li><h3>Tags No Longer Flicker</h3><p>Tags in chat, the player list and over your head no longer disappear for a few seconds every 5 minutes.</p></li>
-<li><h3>Phantom Bounty Removed</h3><p>The &quot;Kill 6 phantoms&quot; bounty is gone from the Adventure Board; phantoms never spawn here, so it couldn&#x27;t be finished. Any board slot that had it got a fresh bounty with the same time left.</p></li>
-<li><h3>Trophy pickup hint</h3><p>Hitting your placed trophy now tells you to right-click it to pick it up; hitting someone else&#x27;s shows whose it is.</p></li>
-</ul></section>
-<section aria-labelledby="r-updates-dec-2026"><h2 id="r-updates-dec-2026">Updates (Dec 2026)</h2><p class="when">Dec 29, 2026</p><ul>
-<li><h3>Winter Relics Are Sold Out</h3><p>All 13 Winter Relics (Series II) have been claimed. That Snow Globe Crate prize now shows as 2 Jackpot Keys and $50,000 instead.</p><div class="cmd-row"><code>/relics</code></div></li>
-</ul></section>
-<section aria-labelledby="r-fixes"><h2 id="r-fixes">Fixes</h2><p class="when">Aug 3, 2026 – Dec 26, 2026</p><ul>
 <li><h3>Newest Java Version Can Join</h3><p>Players on Java 26.4 and 26.4.1 can join.</p></li>
+<li><h3>The Santa Hat shows up right</h3><p>The Santa Hat from your Christmas present was purple and black on Java. It now looks the way it should.</p><div class="cmd-row"><code>/hats</code><code>/present</code></div></li>
+<li><h3>Snow all around the Christmas table</h3><p>It now snows everywhere around the Christmas table. In some spots it looked like rain.</p></li>
+<li><h3>Ornaments Go Up Where You Click</h3><p>Your ornament now goes on the Christmas tree right where you click, and the one from your present keeps its name when you move it.</p><div class="cmd-row"><code>/spawn</code><code>/present</code></div></li>
+<li><h3>No More Getting Stuck on the Christmas Table</h3><p>On Bedrock, the cakes with a candle on the Christmas table could hold you in place when you walked across it. They&#x27;re candles now, and you can walk anywhere.</p><div class="cmd-row"><code>/christmas</code></div></li>
+<li><h3>Keys Earned Outside Survival Wait for You</h3><p>Vote, Bonus, Jackpot and Relic Keys you earn while you&#x27;re in creative, hardcore or an arena now wait and arrive when you&#x27;re back in survival.</p><div class="cmd-row"><code>/crates</code></div></li>
+<li><h3>Harvest Moon Scythe Gives Full Herbalism XP</h3><p>Every extra crop the Harvest Moon Scythe reaps now gives Herbalism XP, the same as breaking it by hand. Your boosts count too.</p></li>
+<li><h3>Fishing Pages for Every Rank</h3><p>The fishing journal, the fishing shop, bait and the fishing on/off switch work for every rank now.</p><div class="cmd-row"><code>/emf journal</code><code>/emf shop</code><code>/emf toggle</code></div></li>
+<li><h3>Every Special Catch Gives Fishing XP</h3><p>Special catches that gave no Fishing XP before now give it: 100 for a Common, 1,000 for a Rare, 2,500 for an Epic and 10,000 for a Legendary.</p></li>
+<li><h3>Bedrock Players No Longer Get Stuck Sitting</h3><p>On Bedrock, tapping stairs or a slab with an empty hand could sit you down without showing it, so chests wouldn&#x27;t open and mobs ignored you. We&#x27;ve turned that off for Bedrock.</p></li>
+<li><h3>Crate Double Skill XP Fixed</h3><p>Double Skill XP from crates now gives the full 2x in every skill. Before, it did nothing in skills your rank already boosts by 15%.</p></li>
+<li><h3>Boss Sounds Stay Nearby</h3><p>Wither spawns, Ender Dragon deaths and End portal openings no longer play for the whole server. Only players nearby hear them.</p></li>
+<li><h3>/party Goes to Skill Parties</h3><p>/party and /p now belong to skill parties again, with full tab-complete. Duel parties moved to /duelparty (/dp).</p></li>
+<li><h3>Storm Call Works in Rain on Bedrock</h3><p>On Bedrock, the Stormrider Trident&#x27;s Storm Call launch now also works in rain and water.</p></li>
+<li><h3>Heartwood Axe Clears Big Trees</h3><p>The Heartwood Axe now brings down full-size giant spruce and jungle trees in one go. Before, it stopped partway and left the tops standing.</p></li>
+<li><h3>Coal Trident Farm Warp Fixed</h3><p>Coal rank can use /warp tridentfarm again.</p><div class="cmd-row"><code>/warp tridentfarm</code></div></li>
+<li><h3>/warp vote and /warp donate Updated</h3><p>/warp vote and /warp donate now take you to the new vote rewards and supporter wall at spawn.</p><div class="cmd-row"><code>/warp vote</code><code>/warp donate</code></div></li>
+<li><h3>/warp pvparena Fixed</h3><p>/warp pvparena puts you in the FFA arena again instead of saying you lack permission.</p><div class="cmd-row"><code>/warp pvparena</code></div></li>
+<li><h3>/trash, /pay, /worth in Every World</h3><p>/trash, /pay and /worth now work in every world, not just the main world, Nether and End. /sethome outside those worlds now explains why.</p><div class="cmd-row"><code>/trash</code><code>/pay</code><code>/worth</code></div></li>
+<li><h3>/party Is Back</h3><p>/party and /p go to skill parties again (they were taken over by duels and did nothing). Use /duel for duels.</p><div class="cmd-row"><code>/party</code><code>/p</code></div></li>
+<li><h3>/info Works for Everyone</h3><p>/info and /info &lt;chapter&gt; now open the server info chapters for every player (before, most players got &quot;Unknown command&quot;). The chapters were rewritten too.</p><div class="cmd-row"><code>/info</code><code>/inform</code></div></li>
+<li><h3>/head Gives Your Own Head</h3><p>The /head perk gives your own head, as intended. Staff keep the full command.</p><div class="cmd-row"><code>/head</code></div></li>
+<li><h3>Relics and Skinned Items Can&#x27;t Be Salvaged</h3><p>The salvage block no longer turns Relics or items with a skin into scrap. To salvage a skinned item, take the skin off first with /skins.</p><div class="cmd-row"><code>/skins</code></div></li>
+<li><h3>Cleaner Skill Level-Up Messages</h3><p>Skill level-up announcements now use the server&#x27;s own RC style.</p></li>
+<li><h3>Tags No Longer Flicker</h3><p>Tags in chat, the player list and over your head no longer disappear for a few seconds every 5 minutes.</p></li>
+<li><h3>Your title shows in chat</h3><p>The title you wear (like [Witherbane] or [Winterborn]) now shows after your name in chat too, not just in the player list and above your head.</p><div class="cmd-row"><code>/tags</code></div></li>
+<li><h3>Trophy pickup hint</h3><p>Hitting your placed trophy now tells you to right-click it to pick it up; hitting someone else&#x27;s shows whose it is.</p></li>
+</ul></div>
+</details></section>
+<section aria-labelledby="r-november-2026"><details><summary><h2 id="r-november-2026">November 2026</h2><span class="when">72 changes</span></summary>
+<div class="cat"><h3 class="cat-name">Worlds and travel</h3><ul>
+<li><h3>Giant Turkey at Spawn</h3><p>A giant block-built turkey and Thanksgiving decorations landed at spawn.</p></li>
+<li><h3>Night Skip at 15% Sleeping</h3><p>Only 15% of online players need to sleep to skip the night.</p></li>
+<li><h3>Snowy Market (the old spawn)</h3><p>The old spawn (now the Market) is a snowy taiga with snow falling for the season.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Claims and building</h3><ul>
+<li><h3>/claimhere: One-Command Claiming</h3><p>Type /claimhere to protect the biggest square of land you can afford around you - no golden shovel needed.</p><div class="cmd-row"><code>/claimhere</code><code>/claimthis</code></div></li>
+<li><h3>Inactive Claims Last 120 Days</h3><p>Claims of inactive players now stay protected for 120 days offline instead of 60 - and builds are never erased.</p></li>
+<li><h3>First Chest Protects a 9x9 Area</h3><p>A new player&#x27;s first chest now automatically protects a 9x9 area around it.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Money and shops</h3><ul>
+<li><h3>Rails No Longer Sell to the Server</h3><p>Plain rails can no longer be sold to the server shop.</p><div class="cmd-row"><code>/sell</code></div></li>
+<li><h3>Auction House &amp; Shops: Game Money Only</h3><p>The Auction House and chest shops now trade only in-game money - no more gold, emerald or XP listings.</p><div class="cmd-row"><code>/ah</code></div></li>
+<li><h3>Chunk Loaders Keep Spawners Running</h3><p>While a chunk loader is active, your spawners in its chunks keep making loot even when nobody&#x27;s nearby.</p><div class="cmd-row"><code>/shop</code></div></li>
+<li><h3>New Shop Items: Redstone Blocks, Flint &amp; Steel, Recovery Compass</h3><p>Redstone blocks now sell, and flint and steel and the recovery compass are in the Survival Essentials shop.</p><div class="cmd-row"><code>/shop</code><code>/sell</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Crates and rewards</h3><ul>
+<li><h3>Relic Crate &amp; Numbered Relics</h3><p>A new top-tier Relic Crate gives rare, numbered Relic tools and armor with over-max enchants.</p><div class="cmd-row"><code>/relics</code></div></li>
+<li><h3>Crate Overhaul: New Prizes &amp; Hall of Fame</h3><p>Vote, Bonus and Jackpot crates got new prize tables and big-win announcements.</p><div class="cmd-row"><code>/cratekeys</code></div></li>
+<li><h3>Earned Armor Sets: Devoted, Veteran &amp; Prospector</h3><p>Three armor-and-tool skin sets you can&#x27;t buy - you unlock them by playing.</p><div class="cmd-row"><code>/skins</code></div></li>
+<li><h3>Vote Crate: Dolphin&#x27;s Grace Instead of Haste</h3><p>The vote crate&#x27;s Haste prizes were swapped for Dolphin&#x27;s Grace.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Events</h3><ul>
+<li><h3>Turkey Hunt</h3><p>Nov 16-30, escaped turkeys pop up near players exploring away from spawn - hit one to catch it for cash.</p><div class="cmd-row"><code>/harvest</code></div></li>
+<li><h3>Thanksgiving Tab List, Sidebar &amp; Tips</h3><p>The tab list and sidebar get a Thanksgiving look with live Feast progress, plus an hourly event tip in chat.</p><div class="cmd-row"><code>/announcements</code></div></li>
+<li><h3>Harvest Week on the Adventure Board</h3><p>Five Thanksgiving challenges on the Adventure Board pay cash and keys through Nov 30.</p><div class="cmd-row"><code>/harvest</code><code>/thanksgiving</code><code>/adv</code></div></li>
+<li><h3>/event &amp; Thanksgiving Guide Page</h3><p>A new /event command and /guide page show the current event, and Rewards &gt; Events switches to Thanksgiving.</p><div class="cmd-row"><code>/event</code><code>/guide</code><code>/help</code><code>/rewards</code></div></li>
+<li><h3>Fishing Derby Board &amp; Reminders</h3><p>The Market (the old spawn) has a Fishing Derby board with a countdown and last week&#x27;s winner, plus Saturday reminders.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Adventure Board</h3><ul>
+<li><h3>Weekly Farm Orders</h3><p>Each week the Adventure Board posts a crop order that pays above shop prices, with a server goal and farming titles.</p><div class="cmd-row"><code>/farmorder</code></div></li>
+<li><h3>Build Showcase &amp; Weekly Contests</h3><p>Enter a build from your claim in the weekly contest - players visit and vote, and the winner gets $5,000.</p><div class="cmd-row"><code>/showcase</code></div></li>
+<li><h3>Build Requests &amp; Builders for Hire (/builds)</h3><p>Post a paid build job or pick one up as a builder through the /builds menu.</p><div class="cmd-row"><code>/builds</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Ranks</h3><ul>
+<li><h3>Ender Chests: Free Blocks, /ec as a Rank Perk</h3><p>Placed ender chests work for everyone, while opening your ender chest anywhere with /ec is a rank perk.</p><div class="cmd-row"><code>/ec</code><code>/echest</code><code>/enderchest</code></div></li>
+<li><h3>/perks Menu</h3><p>/perks shows everything your rank gives you, grouped by type, with locked perks showing which rank has them.</p><div class="cmd-row"><code>/perks</code><code>/myperks</code></div></li>
+<li><h3>/homes Menu</h3><p>/homes opens a menu of your homes with icons so you can teleport, rename or tidy them with a click.</p><div class="cmd-row"><code>/homes</code><code>/home</code><code>/homelimit</code></div></li>
+<li><h3>/back After Death for Diamond &amp; Netherite</h3><p>Diamond and Netherite rank holders can use /back to return to where they died again.</p><div class="cmd-row"><code>/back</code></div></li>
+<li><h3>/ranks Menu</h3><p>/ranks opens a colorful menu with your rank card, every rank you can earn or buy and a progress track.</p><div class="cmd-row"><code>/ranks</code><code>/rankinfo</code><code>/rankmenu</code></div></li>
+<li><h3>Only Active Play Time Counts for Ranks</h3><p>Rank-up hours now only count time you&#x27;re actually playing, so standing AFK no longer moves you up.</p><div class="cmd-row"><code>/rankup</code><code>/prestige</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Looks</h3><ul>
+<li><h3>Bedrock Players Can Buy From the Store</h3><p>Bedrock players can now buy ranks and cosmetics: type /buy in game, or use the website store with your name including the dot.</p><div class="cmd-row"><code>/buy</code></div></li>
+<li><h3>/trial Shows Price, Countdown &amp; Keep-It Link</h3><p>Trials now show the item&#x27;s price, a countdown and when it leaves the shelf, with a one-click link to keep it.</p><div class="cmd-row"><code>/trial</code></div></li>
+<li><h3>Harvest Set (Thanksgiving store set)</h3><p>A $4.99 Thanksgiving cosmetic set: autumn armor, matching tools and turkey-tail wings, on sale through Nov 30.</p><div class="cmd-row"><code>/skins</code><code>/wings</code><code>/buy</code></div></li>
+<li><h3>Bedrock /buy Notice</h3><p>Bedrock players who try /buy get a friendly note that store checkout doesn&#x27;t work for Bedrock yet, and can try /trial instead.</p><div class="cmd-row"><code>/buy</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Chat and friends</h3><ul>
+<li><h3>&quot;RC »&quot; Message Style</h3><p>Server messages switch to one short &#x27;RC »&#x27; prefix with far fewer bold, all-caps lines.</p></li>
+<li><h3>Rezz Answers Privately</h3><p>Rezz now replies to you in a private message instead of main chat, and no longer greets people publicly.</p><div class="cmd-row"><code>/rezz</code></div></li>
+<li><h3>Hide Player Chat (/chat off)</h3><p>Turn other players&#x27; chat off with /chat off - server messages still show - and back on with /chat on.</p><div class="cmd-row"><code>/chat</code><code>/togglechat</code></div></li>
+<li><h3>Cleaner Chat</h3><p>Chat is easier to read: one rank tag per name, a single welcome line, shorter store shout-outs and fewer tips.</p></li>
+<li><h3>Guestbook &amp; /residents</h3><p>Sign the server guestbook and browse everyone who has moved in, with their heads and move-in dates.</p><div class="cmd-row"><code>/guestbook</code><code>/residents</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Help and new players</h3><ul>
+<li><h3>Bring a Friend: Same House Counts</h3><p>Friends on the same home network can now use /refer too (the inviter&#x27;s reward unlocks after 5 hours). New Bring a Friend button in /menu and an hourly reminder.</p><div class="cmd-row"><code>/refer</code><code>/referral</code><code>/menu</code></div></li>
+<li><h3>Helper Program</h3><p>Friendly regulars can apply to become Helpers who welcome and guide new players.</p><div class="cmd-row"><code>/apply</code><code>/helpers</code><code>/helper</code><code>/helpertag</code></div></li>
+<li><h3>Bedrock Land Finder</h3><p>Bedrock newcomers get a pop-up and a Find Land compass to reach open land quickly.</p><div class="cmd-row"><code>/land</code><code>/findland</code></div></li>
+<li><h3>/path: Builder, Merchant or Farmer</h3><p>New players can pick a path - Builder, Merchant or Farmer - with three real goals that each pay $200.</p><div class="cmd-row"><code>/path</code><code>/mypath</code></div></li>
+<li><h3>RezzCraft Start Book</h3><p>New players get one short &#x27;RezzCraft Start&#x27; book instead of a pile of manuals.</p><div class="cmd-row"><code>/starterbook</code><code>/runbook</code></div></li>
+<li><h3>New Player Sidebar</h3><p>New players see a sidebar with their next starter step, then their rank progress once they&#x27;re settled.</p><div class="cmd-row"><code>/checklist</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Voting</h3><ul>
+<li><h3>Quieter Vote Messages</h3><p>Voting no longer floods chat with a line per site - you get one private thank-you instead.</p><div class="cmd-row"><code>/vote</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Website, Discord and map</h3><ul>
+<li><h3>Reddit Posts Channel on Discord</h3><p>A Discord channel automatically posts every new RezzCraft Reddit post.</p></li>
+<li><h3>RezzCraft Videos Channel on Discord</h3><p>A Discord channel automatically posts every new RezzCraft TikTok and YouTube video.</p></li>
+<li><h3>Reopen Tickets with /treply</h3><p>Reply to your own closed ticket within 3 days with /treply to reopen it.</p><div class="cmd-row"><code>/treply &lt;n&gt;</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Fixes</h3><ul>
 <li><h3>Shop Bank Holds XP Levels and Vote Points Again</h3><p>Your player shop bank offers XP levels and vote points again.</p></li>
 <li><h3>More Items Can Be Sold</h3><p>You can now sell amethyst, slime and resin blocks, resin clumps, cooked cod and salmon, and pale oak logs.</p></li>
 <li><h3>Crate Area Signs Readable</h3><p>The Hall of Fame and Top Voters signs at the crates no longer sit on top of each other.</p></li>
 <li><h3>Claim Give-Away Safety</h3><p>Typing /giveclaim with no name no longer gives your claim away by accident; you now get a warning and nothing changes.</p></li>
-<li><h3>Bring a Friend: Same House Counts</h3><p>Friends on the same home network can now use /refer too (the inviter&#x27;s reward unlocks after 5 hours). New Bring a Friend button in /menu and an hourly reminder.</p><div class="cmd-row"><code>/refer</code><code>/referral</code><code>/menu</code></div></li>
 <li><h3>Rewards Stall Sparkle Fixed</h3><p>The green sparkle at the Rewards stall that shows when you have something ready to claim works again (it never appeared).</p></li>
 <li><h3>Escape Menu: More Buttons + Server Links</h3><p>Escape menu: Guide, Spawn, Homes, Warps, Adventure Board, Ranks, Vote, Store, Live Map, Website, Discord, Rules, Links &amp; Report a Bug. Bedrock pause menu says RezzCraft.</p></li>
 <li><h3>Fix: Endless Rain Everywhere</h3><p>Weather is normal again across the overworld; only the Market (the old spawn) keeps its snow (shown just to players standing there). Netherite /pweather is respected.</p></li>
@@ -114,18 +453,103 @@
 <li><h3>Bed Respawn Fix</h3><p>You respawn at your newest bed again (back since Nov 18, with the inventory-wipe fix).</p></li>
 <li><h3>Bedrock 26.65 Can Join</h3><p>Players on Bedrock 26.65 can join.</p></li>
 <li><h3>Rewards Wait for a Survival World</h3><p>Daily login and vote rewards now wait until you&#x27;re back in a survival world, so nothing lands in creative or minigame inventories.</p><div class="cmd-row"><code>/daily</code><code>/vote</code></div></li>
-<li><h3>Rails No Longer Sell to the Server</h3><p>Plain rails can no longer be sold to the server shop.</p><div class="cmd-row"><code>/sell</code></div></li>
 <li><h3>Inventory Wipe Protection</h3><p>Fixed a bug that could wipe your survival inventory after logging out in another game mode or switching worlds.</p></li>
 <li><h3>Helper Applications Kept Private</h3><p>Helper applications and new-player staff alerts no longer show up in the public Discord game-chat channel.</p><div class="cmd-row"><code>/apply</code></div></li>
 <li><h3>No More False &quot;Close &amp; Rejoin&quot; After /rtp</h3><p>Using /rtp twice no longer shows a scary &#x27;Blocks not breaking? close &amp; rejoin&#x27; message.</p><div class="cmd-row"><code>/rtp</code><code>/stuck</code></div></li>
 <li><h3>Enderman Morph No Longer Flies</h3><p>The Enderman morph cosmetic no longer lets you fly in survival.</p></li>
-<li><h3>Bedrock /buy Notice</h3><p>Bedrock players who try /buy get a friendly note that store checkout doesn&#x27;t work for Bedrock yet, and can try /trial instead.</p><div class="cmd-row"><code>/buy</code></div></li>
 <li><h3>Explosions Don&#x27;t Break Boats</h3><p>TNT, creepers and other explosions can no longer break or damage boats, rafts or chest boats.</p></li>
 <li><h3>Creative World Entity Limits</h3><p>Limits on minecarts, mobs and other entities in the creative world stop lag machines from slowing the server.</p><div class="cmd-row"><code>/cglimits</code></div></li>
-<li><h3>/back After Death for Diamond &amp; Netherite</h3><p>Diamond and Netherite rank holders can use /back to return to where they died again.</p><div class="cmd-row"><code>/back</code></div></li>
 <li><h3>Contracts Can&#x27;t Include Coordinates</h3><p>For safety, contract titles and details can no longer contain coordinates - meet up in game to share locations.</p><div class="cmd-row"><code>/contract create</code></div></li>
 <li><h3>Cosmetic Status Height Fixed</h3><p>Cosmetic status tags now float above your head instead of sitting inside it.</p></li>
 <li><h3>Support Tickets No Longer Get Lost</h3><p>The ticket bot now restarts itself after a crash, so in-game and website tickets aren&#x27;t lost.</p><div class="cmd-row"><code>/ticket</code></div></li>
+</ul></div>
+</details></section>
+<section aria-labelledby="r-october-2026"><details><summary><h2 id="r-october-2026">October 2026</h2><span class="when">70 changes</span></summary>
+<div class="cat"><h3 class="cat-name">Worlds and travel</h3><ul>
+<li><h3>Cleaner Spawn Layout</h3><p>Spawn was tidied up so new players see a clear path instead of stacked signs and holograms.</p></li>
+<li><h3>Dragon Egg Shrine Removed</h3><p>The &#x27;First Dragon Egg&#x27; shrine at spawn was taken down and the dome restored.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Money and shops</h3><ul>
+<li><h3>Fewer Free Cosmetic Coins</h3><p>Free cosmetic coins from crates, cosmetic chests and prestige were cut way down.</p></li>
+<li><h3>Selling Spawner Loot</h3><p>Loot from your spawners sells straight from the spawner menu at 45% of the shop sell price.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Crates and rewards</h3><ul>
+<li><h3>Reward Tracker (/rewards)</h3><p>One menu (and an NPC in the Market) shows every reward you can earn and how close you are.</p><div class="cmd-row"><code>/rewards</code><code>/voteinfo</code></div></li>
+<li><h3>Mystery Rewards Are Earned, Never Sold</h3><p>Cosmetic chests and other mystery rewards can only be earned (votes, streaks, events) - never bought with money or coins.</p></li>
+<li><h3>Cosmetic Chest Opening Platform</h3><p>A platform in the middle of the crate hall lets you open earned cosmetic chests and Mystery Boxes again.</p></li>
+<li><h3>Discord Link Reward</h3><p>Link your Discord account once to get $1,000 and a Vote Key.</p><div class="cmd-row"><code>/discord link</code></div></li>
+<li><h3>Daily Login Rewards</h3><p>Log in each day to claim a reward that grows with your streak.</p><div class="cmd-row"><code>/daily</code><code>/streak</code></div></li>
+<li><h3>Crate Hall Redesign</h3><p>The crate hall in the Market (the old spawn) was rearranged so every crate is easy to find, and /allcrates explains where they are.</p><div class="cmd-row"><code>/allcrates</code><code>/crates</code><code>/cratekeys</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Events</h3><ul>
+<li><h3>Weekly Saturday Fishing Derby</h3><p>Every Saturday at 7 PM CT there&#x27;s a server-wide fishing contest with cash and key prizes.</p><div class="cmd-row"><code>/emf</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Adventure Board</h3><ul>
+<li><h3>Weekly Hunter &amp; Elite Contracts</h3><p>Players at board Level 4 and 5 get a tough multi-step contract every Monday.</p><div class="cmd-row"><code>/bounties</code></div></li>
+<li><h3>Trophies &amp; Trophy Room</h3><p>Earn 3D trophies from the Adventure Board and show them off in your base - plus a trophy room at the board.</p><div class="cmd-row"><code>/bounties</code><code>/cosmetics</code></div></li>
+<li><h3>Head Hunts</h3><p>Hand in rare mob heads you collected yourself to earn a hunt trophy and a matching title.</p><div class="cmd-row"><code>/bounties</code></div></li>
+<li><h3>Rare Bounties</h3><p>Every so often a server-wide Rare Bounty appears and the first player to finish it wins big.</p><div class="cmd-row"><code>/bounties</code></div></li>
+<li><h3>Bounties &amp; Bounty Scrolls</h3><p>Four shared bounties are always posted on the board, and each one you finish pays cash plus a Bounty Scroll.</p><div class="cmd-row"><code>/bounties</code></div></li>
+<li><h3>Adventure Levels, Questlines &amp; Titles</h3><p>Board points raise your Adventure Level from 1 to 5, unlocking long questlines and chat titles you can only earn.</p><div class="cmd-row"><code>/bounties</code></div></li>
+<li><h3>Adventure Board Pay Limits</h3><p>Board cash is capped per player per day, with anything over the cap paid as XP levels instead.</p></li>
+<li><h3>Adventure Board</h3><p>Visit the Adventure Board in the Market (/warp market) (or type /adv anywhere) for daily quests and a hub of goals that pay cash, keys and earned-only rewards.</p><div class="cmd-row"><code>/adv</code><code>/bounties</code><code>/quests</code><code>/bountyboard</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Ranks</h3><ul>
+<li><h3>Warden Base Warps (/visit)</h3><p>Wardens can set a warp to their base that any player can travel to.</p><div class="cmd-row"><code>/basewarp set</code><code>/visit</code></div></li>
+<li><h3>Vanguard, Warden &amp; Sovereign Ranks</h3><p>Three new top earned ranks above Pioneer bring more homes, extra perks and cosmetics you can only earn.</p><div class="cmd-row"><code>/rankup</code><code>/legends</code><code>/visit</code></div></li>
+<li><h3>Rank Credit for Earlier Climbers</h3><p>Players who paid the old, higher rank prices got the difference back as credit that pays for their next rank-ups.</p><div class="cmd-row"><code>/rankcredit</code></div></li>
+<li><h3>Prestige &amp; Legends</h3><p>After Sovereign you can prestige again and again for a permanent star, and /legends shows the server&#x27;s top climbers.</p><div class="cmd-row"><code>/prestige</code><code>/legends</code></div></li>
+<li><h3>Perks on Every Earned Rank</h3><p>Every earned rank now unlocks something useful, from extra homes to handy commands.</p><div class="cmd-row"><code>/hat</code><code>/sellall</code><code>/head</code><code>/craft</code><code>/enderchest</code></div></li>
+<li><h3>Earned Rank Ladder</h3><p>Climb nine earned ranks from Wanderer to Sovereign by saving up in-game money and putting in play time.</p><div class="cmd-row"><code>/rankup</code><code>/rankup confirm</code></div></li>
+<li><h3>Earned Rank Cosmetics &amp; Early Climber</h3><p>The new rank balloons and statuses can only be earned, never bought, and everyone who climbed the old ladder got the Early Climber status.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
+<li><h3>Store Ranks: Looks &amp; Convenience Only</h3><p>Store ranks no longer sell gameplay power - rank items are cosmetic, and /ranks only lists perks that really work.</p><div class="cmd-row"><code>/ranks</code><code>/claimrankitems</code><code>/monthlyitems</code><code>/homelimit</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Looks</h3><ul>
+<li><h3>New Look for the Online Store</h3><p>The online store got a fresh look with the RezzCraft logo, new art, banners and item cards.</p></li>
+<li><h3>Thank-You Shout-Out on Purchases</h3><p>When someone buys from the store, the server shows a short thank-you line.</p></li>
+<li><h3>In-Game Store Menu &amp; Store NPCs</h3><p>/store (or the store NPCs in the Market and the crate hall) opens a menu with this week&#x27;s shelf, ranks, coins and the free trial.</p><div class="cmd-row"><code>/store</code><code>/donate</code><code>/buy</code><code>/support</code></div></li>
+<li><h3>Free Cosmetic Trial (/trial)</h3><p>Once a day, try a shelf cosmetic free for 10 minutes.</p><div class="cmd-row"><code>/trial</code><code>/trycosmetic</code></div></li>
+<li><h3>FIRST20: 20% Off Your First Purchase</h3><p>Use code FIRST20 for 20% off your first store purchase.</p></li>
+<li><h3>Custom Head Balloons</h3><p>Custom pixel-art balloons like a donut, cookie, watermelon and snow globe - visible on Java and Bedrock.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
+<li><h3>Cosmetic Shelf</h3><p>A rotating shelf of new cosmetics - balloons, particles and wings - changes every two weeks on the store and in /store.</p><div class="cmd-row"><code>/store</code><code>/buy</code></div></li>
+<li><h3>Armor &amp; Tool Skins (/skins)</h3><p>Apply cosmetic looks you own to your own armor and tools - enchantments, durability and trims are kept.</p><div class="cmd-row"><code>/skins</code></div></li>
+<li><h3>Coin-Only Cosmetics</h3><p>New cosmetics you can only get with cosmetic coins: balloons, pets, hats and live name tags.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
+<li><h3>Supporter Room &amp; Thank-You Wall</h3><p>The supporter room at /warp donate was rebuilt with clickable rank displays, plus a wall thanking supporters.</p><div class="cmd-row"><code>/warp donate</code><code>/rankinfo</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Chat and friends</h3><ul>
+<li><h3>Store &amp; Earned Rank Tags</h3><p>Your store rank and earned rank show side by side in the tab list and above your head.</p></li>
+<li><h3>AFK Tag &amp; TPS in Tab List</h3><p>The tab list shows [AFK] after idle players&#x27; names and the server TPS in the footer.</p></li>
+<li><h3>/welcome New Players</h3><p>When someone joins for the first time, type /welcome to say hi - you both get a little cash.</p><div class="cmd-row"><code>/welcome</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Help and new players</h3><ul>
+<li><h3>Native Bedrock Menus</h3><p>Bedrock players get proper tap-button menus for the Adventure Board, the store and the Rezz NPC.</p></li>
+<li><h3>Stronger Starter Kit</h3><p>New players start with full iron armor, a shield and a bed instead of leather armor.</p><div class="cmd-row"><code>/kit starter</code></div></li>
+<li><h3>Starter Checklist</h3><p>New players get a 6-step checklist that pays as they go: find land, claim it, bed, home, sell, say hi.</p><div class="cmd-row"><code>/checklist</code><code>/firsthour</code><code>/starter</code></div></li>
+<li><h3>Rezz, the AI Helper</h3><p>Ask Rezz, our AI helper, anything about the server and get an answer in seconds.</p><div class="cmd-row"><code>/rezz</code><code>/askrezz</code><code>/msg Rezz</code><code>/ticketyes</code></div></li>
+<li><h3>New Player Death Protection</h3><p>Until you&#x27;ve played 2 hours, you keep your items and XP when you die.</p></li>
+<li><h3>Calmer First Join</h3><p>New players now see one welcome title and a short message instead of a wall of chat.</p></li>
+<li><h3>/menu Help Menu &amp; Rezz Guide NPC</h3><p>The [Guide] Rezz NPC at spawn (or /menu) opens a help menu with the most useful first steps.</p><div class="cmd-row"><code>/menu</code><code>/help</code></div></li>
+<li><h3>Creator Codes (/code)</h3><p>New players can enter a streamer&#x27;s code to get a starter bundle, and approved creators get a [Media] tag.</p><div class="cmd-row"><code>/code</code><code>/creatorcode</code></div></li>
+<li><h3>Contact Support (/contact)</h3><p>/contact shows every way to reach the team, including the support@rezzcraft.us email.</p><div class="cmd-row"><code>/contact</code><code>/supportemail</code><code>/ticket</code></div></li>
+<li><h3>Bring-a-Friend Referrals</h3><p>Invite a friend: once they&#x27;ve played 30 minutes, you both get rewards - and 3 or 10 friends earn Jackpot Keys.</p><div class="cmd-row"><code>/refer</code><code>/referral</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Voting</h3><ul>
+<li><h3>Voter Mystery Box</h3><p>Voting streaks and vote milestones now earn free Mystery Boxes with a chance at rare store cosmetics.</p><div class="cmd-row"><code>/mysterybox</code><code>/voterbox</code></div></li>
+<li><h3>Vote Rewards</h3><p>Every vote pays cash, claim blocks and a Vote Key, with big bonuses for voting on every site.</p><div class="cmd-row"><code>/vote</code></div></li>
+<li><h3>Devotion Vote Streaks</h3><p>Vote every day to build a streak that unlocks wing skins you can never buy.</p><div class="cmd-row"><code>/devotion</code><code>/wings</code></div></li>
+<li><h3>10 Vote Sites</h3><p>You can vote for RezzCraft on 10 server lists, each paying the full vote reward.</p><div class="cmd-row"><code>/vote</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Website, Discord and map</h3><ul>
+<li><h3>Live Map at map.rezzcraft.us</h3><p>The 3D live map now opens securely at map.rezzcraft.us and on the website&#x27;s Map page.</p><div class="cmd-row"><code>/map</code><code>/livemap</code></div></li>
+<li><h3>Cleaner Discord Ticket Panel</h3><p>The Discord ticket panel lets you pick a topic and fill a short form.</p></li>
+<li><h3>Support Tickets from the Website</h3><p>Open a support ticket from the website&#x27;s Support page; staff replies show up in game.</p><div class="cmd-row"><code>/ticket</code><code>/treply &lt;n&gt;</code></div></li>
+<li><h3>RezzCraft Website</h3><p>RezzCraft has a website at www.rezzcraft.us with how to join, a server guide, ranks, vote links, rules and support.</p></li>
+<li><h3>Live Player Count on Discord</h3><p>Discord status channels show the live player count and server status again.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Everything else</h3><ul>
+<li><h3>October Server Update (Map, Voice, Bedrock, Claims)</h3><p>Server software was updated, including the live map, voice chat, Bedrock support and land claims.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Fixes</h3><ul>
 <li><h3>Mini Wither Pet Is Harmless</h3><p>The Mini Wither pet can no longer hurt players or break blocks.</p></li>
 <li><h3>Newest Bedrock Version Can Join</h3><p>Players on the newest Bedrock version (26.60) can join again.</p></li>
 <li><h3>Duplicate Crate Messages Fixed</h3><p>Opening crates no longer prints the same chat lines twice.</p></li>
@@ -135,371 +559,103 @@
 <li><h3>Bedrock World-Change Kick Fixed</h3><p>Bedrock players no longer get kicked with &#x27;Invalid packet&#x27; when changing worlds.</p></li>
 <li><h3>Store Purchases Deliver Properly</h3><p>Store ranks no longer wipe your earned rank, and purchased coins and earned coin rewards actually arrive.</p></li>
 <li><h3>Recovery from the Oct 17 Outage</h3><p>The server was repaired after an exploit filled the disk with Nether terrain, and fast chunk generation is now capped.</p></li>
-<li><h3>October Server Update (Map, Voice, Bedrock, Claims)</h3><p>Server software was updated, including the live map, voice chat, Bedrock support and land claims.</p></li>
 <li><h3>Fix: Can&#x27;t Break Blocks After /rtp</h3><p>Fixed a bug where some players couldn&#x27;t break blocks (red screen edge, or nether fog on Bedrock) after random-teleporting far out.</p><div class="cmd-row"><code>/rtp</code></div></li>
-<li><h3>Summer Fixes: Homes, Pocket Bench, Rank Items, Wither Skulls</h3><p>Ranked players get their full home count, the Pocket Bench opens a crafting grid, rank items no longer say &#x27;no permission&#x27;, and a wither skull pickup exploit was closed.</p><div class="cmd-row"><code>/sethome</code><code>/home</code></div></li>
-</ul></section>
-<section aria-labelledby="r-one-menu-dec-2026"><h2 id="r-one-menu-dec-2026">One Menu (Dec 2026)</h2><p class="when">Dec 25, 2026</p><ul>
-<li><h3>What You Can Still Get Today</h3><p>/today shows everything you can still get today and this week, on one page.</p><div class="cmd-row"><code>/today</code></div></li>
-<li><h3>Player Shops Hold More</h3><p>With a rank, one player shop now really holds 4 to 26 different items. Before, the page only had room for 3.</p><div class="cmd-row"><code>/chestshop browse</code><code>/perks</code></div></li>
-<li><h3>One Menu for Everything</h3><p>Type /menu for nine big buttons: Go Places, My Home, Friends, Buy &amp; Sell, Quests, Rewards, My Rank, My Look and Help.</p><div class="cmd-row"><code>/menu</code><code>/guide</code></div></li>
-<li><h3>Every Place on One List</h3><p>/warp opens one list with all 13 places: Spawn, the Market, Crates, the Adventure Board, the Fight Arena, the other worlds and more.</p><div class="cmd-row"><code>/warp</code></div></li>
-<li><h3>Crates &amp; Keys on One Page</h3><p>/crates shows how to get every key, buy one, trade up, gift one or go to the crates.</p><div class="cmd-row"><code>/crates</code></div></li>
-</ul></section>
-<section aria-labelledby="r-ticket-fixes-dec-2026"><h2 id="r-ticket-fixes-dec-2026">Ticket Fixes (Dec 2026)</h2><p class="when">Dec 25, 2026</p><ul>
-<li><h3>Shulker Shells Sell in the Shop</h3><p>The shop buys shulker shells for $4 each now, the same price as the spawner menu.</p><div class="cmd-row"><code>/shop</code><code>/sellall</code></div></li>
-<li><h3>Keys Earned Outside Survival Wait for You</h3><p>Vote, Bonus, Jackpot and Relic Keys you earn while you&#x27;re in creative, hardcore or an arena now wait and arrive when you&#x27;re back in survival.</p><div class="cmd-row"><code>/crates</code></div></li>
-<li><h3>Harvest Moon Scythe Gives Full Herbalism XP</h3><p>Every extra crop the Harvest Moon Scythe reaps now gives Herbalism XP, the same as breaking it by hand. Your boosts count too.</p></li>
-<li><h3>Fishing Pages for Every Rank</h3><p>The fishing journal, the fishing shop, bait and the fishing on/off switch work for every rank now.</p><div class="cmd-row"><code>/emf journal</code><code>/emf shop</code><code>/emf toggle</code></div></li>
-<li><h3>Every Special Catch Gives Fishing XP</h3><p>Special catches that gave no Fishing XP before now give it: 100 for a Common, 1,000 for a Rare, 2,500 for an Epic and 10,000 for a Legendary.</p></li>
-</ul></section>
-<section aria-labelledby="r-suggestions-update-dec-2026"><h2 id="r-suggestions-update-dec-2026">Suggestions Update (Dec 2026)</h2><p class="when">Dec 8, 2026 – Dec 25, 2026</p><ul>
-<li><h3>Capes in /wings</h3><p>Three capes in /wings: Royal, Shadow and Knight&#x27;s Cape, 2,500 cosmetic coins each.</p><div class="cmd-row"><code>/wings</code></div></li>
-<li><h3>Staff and Helper Icons</h3><p>Staff and Helpers have icons in chat, tab and over their heads, on Bedrock too (Java: accept the server pack).</p></li>
-<li><h3>More Skill XP from the Ender Dragon</h3><p>The Ender Dragon gives a lot more combat skill XP.</p></li>
-<li><h3>Builder&#x27;s Wrench</h3><p>Buy it once for $250,000 with /wrench and turn stairs, logs, fences, walls and more in place, in your own claims or ones you are trusted in.</p><div class="cmd-row"><code>/wrench</code></div></li>
-<li><h3>Auction House Tabs</h3><p>The auction house has new tabs: Shulkers &amp; Bulk, Spawners, and Books &amp; Enchants.</p></li>
-<li><h3>Attribute and Spear Swapping</h3><p>Attribute swapping and spear swapping work in PvP, the same as vanilla.</p></li>
-<li><h3>Armor Stands Come With Arms</h3><p>New armor stands are placed with arms, so they can hold weapons and tools.</p></li>
-<li><h3>Arena Build Contest</h3><p>Build a duel arena in the Creative world and submit it with /arenabuild. Winners become real duel arenas, with a credit sign and $50,000 each.</p><div class="cmd-row"><code>/arenabuild</code></div></li>
-<li><h3>[AFK] and [Chat Off] in Tab</h3><p>[AFK] and [Chat Off] show in front of names in the tab list.</p></li>
-<li><h3>Undo a Sale</h3><p>/undosell (or click [Undo a sale]) undoes one of your last 10 sell-all or sell-hand sales within 30 minutes.</p><div class="cmd-row"><code>/undosell</code></div></li>
-<li><h3>Spawner Menu Price Update</h3><p>Ghast tears and shulker shells sell for a lot more in the spawner menu, elder guardian wet sponges sell now, and beef sells too.</p></li>
-<li><h3>Spawner Almanac</h3><p>/almanac shows every spawner type, what it drops, how rare it is and about how much it earns an hour. Works on Bedrock.</p><div class="cmd-row"><code>/almanac</code></div></li>
-<li><h3>Skill Milestone Keys</h3><p>Crate keys at skill 100, 250, 500, 750 and 1,000, plus a Bonus Key every 1,000 power levels. They count from 12/20 on.</p></li>
-<li><h3>Relics Safe from Repair, Salvage and Grindstones</h3><p>Repair and salvage blocks, grindstones, crafting grids and anvil mixes can no longer weaken or eat a Relic. Mending, repairs, renames and new enchants still work.</p></li>
-<li><h3>Relic Powers</h3><p>Every Relic has its own special power: the Scythe reaps and replants 3x3, the Heartwood Axe fells whole trees, the Deepdelver Pick hums near diamonds, and more. /relicpowers lists all 11.</p><div class="cmd-row"><code>/relicpowers</code></div></li>
-<li><h3>Relic Key Back</h3><p>The 10,000 coin prize in the Relic Crate is now a Relic Key back: a free re-roll.</p></li>
-<li><h3>PvP in the End World</h3><p>PvP is on in the End World, except on the main dragon island. You get a warning on the way in.</p></li>
-<li><h3>Piglin Spawners Drop Real Loot</h3><p>Piglin spawners drop quartz, leather, string, arrows and the odd ender pearl.</p></li>
-<li><h3>Odds Page</h3><p>Every luck-based chance on the server in one place: #📊-odds on Discord and www.rezzcraft.us/odds.html.</p></li>
-<li><h3>New Warps Menu</h3><p>/warps lists Spawn, Market, Crates, Vote, End World, Resource, Creative, Hardcore and Donate. Bedrock players get big buttons with icons.</p><div class="cmd-row"><code>/warps</code></div></li>
-<li><h3>More Coins for Duplicate Cosmetics</h3><p>Duplicate cosmetics from treasure chests pay a lot more coins back (rare ones pay 5x what they did).</p></li>
-<li><h3>Legendary Catch Shout-outs</h3><p>Land a legendary fish and the whole server sees a RezzCraft trophy line in chat with your name and the catch.</p></li>
-<li><h3>Key Trade-Ups</h3><p>/cratekeys trade turns 10 Vote Keys into a Bonus Key, or 3 into a Snow Globe Key this winter.</p><div class="cmd-row"><code>/cratekeys trade</code></div></li>
-<li><h3>Fishing Pays a Lot More</h3><p>Custom fish sell for a lot more at the Fish Shop, up to a daily limit. Only counts while you are actually playing (no AFK fishing).</p></li>
-<li><h3>Fish Market</h3><p>/fishmarket: 3 wanted fish every day. Catch one yourself and hand it in for $1,000 and Adventure Level progress. Works on Bedrock.</p><div class="cmd-row"><code>/fishmarket</code></div></li>
-<li><h3>Faster Adventure Levels + Legendary Contract</h3><p>Adventure Levels move faster (levels 4 and 5 need a lot less), every tile shows the progress it gives, and a weekly Legendary Contract worth $25,000 is on the This Week page (one per player and per connection a week).</p></li>
-<li><h3>Cleaner Skill Level-Up Messages</h3><p>Skill level-up announcements now use the server&#x27;s own RC style.</p></li>
-<li><h3>Bigger Saturday Derby Prizes</h3><p>The Saturday Fishing Derby (7 PM CT) now pays $25,000 / $10,000 / $5,000 to the top 3, up from $3,500 / $2,000 / $1,000. Keys still pay too.</p></li>
-<li><h3>Beacons Buff Your Dogs</h3><p>Beacons buff your own tamed dogs too while you are both in range.</p></li>
-<li><h3>Armor Stand Arms Toggle</h3><p>Sneak and right-click any armor stand with a stick to add or remove its arms (where you can build).</p></li>
-<li><h3>/warp crates</h3><p>/warp crates takes you straight to the crate room.</p><div class="cmd-row"><code>/warp crates</code></div></li>
-<li><h3>/sellorders</h3><p>Hold an item and type /sellorders to sell it straight into open buy orders, best price first.</p><div class="cmd-row"><code>/sellorders</code></div></li>
-<li><h3>Stasis Chambers and Other Tricks Work</h3><p>Stasis chambers, TNT/carpet/rail duping, bedrock breaking and headless pistons all work here. Tripwire hook and sand duping stay off.</p></li>
-<li><h3>Relic Crate Says &quot;All Claimed&quot;</h3><p>Every current Relic has been claimed, so a Relic roll in the Relic Crate pays 2 Jackpot Keys + $50,000 instead. Save Relic Keys for the next series.</p></li>
-<li><h3>Vote Links on Discord</h3><p>#vote has direct links to all 10 vote sites.</p></li>
-</ul></section>
-<section aria-labelledby="r-christmas-2026"><h2 id="r-christmas-2026">Christmas 2026</h2><p class="when">Dec 1, 2026 – Dec 25, 2026</p><ul>
-<li><h3>Your First Trip Starts Right Away</h3><p>New players can type /rtp and go. No standing still, no countdown, just a new place to build a few seconds later.</p><div class="cmd-row"><code>/rtp</code><code>/path</code></div></li>
-<li><h3>Your Christmas Present</h3><p>Everyone has a present with their name on it. Type /present to open it. It waits as long as you need.</p><div class="cmd-row"><code>/present</code></div></li>
-<li><h3>The Santa Hat shows up right</h3><p>The Santa Hat from your Christmas present was purple and black on Java. It now looks the way it should.</p><div class="cmd-row"><code>/hats</code><code>/present</code></div></li>
-<li><h3>The Cozy Set</h3><p>A free Christmas look for your armor: a beanie, a reindeer sweater, plaid pajama pants and wool socks. Do any 3 Christmas activities around the ship and it is yours to keep.</p><div class="cmd-row"><code>/skins</code></div></li>
-<li><h3>Snow all around the Christmas table</h3><p>It now snows everywhere around the Christmas table. In some spots it looked like rain.</p></li>
-<li><h3>Put up your ornament on the Christmas tree</h3><p>The tree on the Christmas ship at spawn now shows you how to add your ornament: walk up and click or tap it.</p><div class="cmd-row"><code>/spawn</code></div></li>
-<li><h3>Ornaments Go Up Where You Click</h3><p>Your ornament now goes on the Christmas tree right where you click, and the one from your present keeps its name when you move it.</p><div class="cmd-row"><code>/spawn</code><code>/present</code></div></li>
-<li><h3>Nobody Sits Alone at Christmas Dinner</h3><p>Your seat at the Christmas table is now next to people who are already there. Until you&#x27;ve finished eating, any open plate works too.</p><div class="cmd-row"><code>/christmas</code></div></li>
-<li><h3>No More Getting Stuck on the Christmas Table</h3><p>On Bedrock, the cakes with a candle on the Christmas table could hold you in place when you walked across it. They&#x27;re candles now, and you can walk anywhere.</p><div class="cmd-row"><code>/christmas</code></div></li>
-<li><h3>Little Humbug</h3><p>A tiny Humbug in a top hat who follows you around for good. He came in the last present after Christmas dinner, with a Jackpot Key and $5,000.</p><div class="cmd-row"><code>/humbug</code><code>/humbug hush</code></div></li>
-<li><h3>Fireworks and falling presents after Christmas dinner</h3><p>At 8 PM on December 25 the bell strikes eight, and after dinner there are fireworks set to three Christmas songs and presents falling from the sky.</p><div class="cmd-row"><code>/christmas</code></div></li>
-<li><h3>Duels With Your Own Gear Work Again</h3><p>Pick &quot;Use Own Inventory&quot; when you send a /duel and you both fight with what you are carrying. You get everything back afterwards, just as it was.</p><div class="cmd-row"><code>/duel &lt;name&gt;</code></div></li>
-<li><h3>Christmas Crackers Without a Limit</h3><p>Every round against the Humbug you help with now gives a Christmas cracker, and on December 25 every cracker pays, no matter how many you pull.</p><div class="cmd-row"><code>/christmas</code></div></li>
-<li><h3>Carl&#x27;s Christmas List</h3><p>7 small quests for Christmas Day. Type /carl to see them. They count by themselves while you play.</p><div class="cmd-row"><code>/carl</code></div></li>
-<li><h3>The Mail Run</h3><p>RezzCraft&#x27;s first mini-game: deliver parcels to doors around spawn and get paid for every one. It&#x27;s relaxing, and you can play it alone or race other players.</p><div class="cmd-row"><code>/mailrun</code></div></li>
-<li><h3>New Website Look</h3><p>www.rezzcraft.us has a new look built around the harbor spawn, with a Christmas theme until January 4.</p></li>
-<li><h3>Spawn Photo Event</h3><p>Take pictures of the new spawn for our website and earn rewards in game. Type /photos to start. Ends January 2.</p><div class="cmd-row"><code>/photos</code></div></li>
-<li><h3>The Christmas Ship and ten lost presents</h3><p>A Christmas ship is docked beside an iceberg at spawn until January 4. Talk to the Captain, find ten lost presents hidden around the spawn, and keep a bell with your name on it. You can also ring the ship&#x27;s bells to play songs, put your ornament on the tree, throw snowballs, have cocoa at the Hearth, and leave a letter to yourself for Christmas Eve 2027.</p><div class="cmd-row"><code>/spawn</code><code>/shipmusic</code></div></li>
-<li><h3>Presents That Drop While You Play</h3><p>While you&#x27;re out in the survival world, a Christmas present sometimes drops near you with a jingle. The bottom of your screen shows which way to turn and how far. You have 5 minutes, and it opens when you walk up to it. Up to two a day until January 4.</p></li>
-<li><h3>Give a Christmas present</h3><p>Use /present &lt;name&gt; to give another player a gift box with a friendly tag, up to five a day. If they are offline, it waits for them. Your own present opens on Christmas Eve.</p><div class="cmd-row"><code>/present</code></div></li>
-<li><h3>Christmas comes to the spawn city</h3><p>The whole spawn city is decorated for Christmas: lit trees, presents, garland, snowmen, light strings and falling snow, from the harbor up to the castle.</p></li>
-<li><h3>Christmas Night Show (Dec 19)</h3><p>Christmas music and a big fireworks show at the tree in the Market (the old spawn) on Sat Dec 19 at 9 PM CT.</p></li>
-</ul></section>
-<section aria-labelledby="r-ticket-fixes-dec-2026"><h2 id="r-ticket-fixes-dec-2026">Ticket fixes (Dec 2026)</h2><p class="when">Dec 20, 2026 – Dec 24, 2026</p><ul>
-<li><h3>Bedrock Players No Longer Get Stuck Sitting</h3><p>On Bedrock, tapping stairs or a slab with an empty hand could sit you down without showing it, so chests wouldn&#x27;t open and mobs ignored you. We&#x27;ve turned that off for Bedrock.</p></li>
-<li><h3>Portal Island at Spawn</h3><p>The Creative, Resource World, Hardcore and Nether portals at spawn now stand together on their own small island, just across a bridge from the harbor.</p><div class="cmd-row"><code>/spawn</code></div></li>
-<li><h3>Crate Double Skill XP Fixed</h3><p>Double Skill XP from crates now gives the full 2x in every skill. Before, it did nothing in skills your rank already boosts by 15%.</p></li>
-<li><h3>Storm Call Works in Rain on Bedrock</h3><p>On Bedrock, the Stormrider Trident&#x27;s Storm Call launch now also works in rain and water.</p></li>
-<li><h3>Heartwood Axe Clears Big Trees</h3><p>The Heartwood Axe now brings down full-size giant spruce and jungle trees in one go. Before, it stopped partway and left the tops standing.</p></li>
-<li><h3>Resource World Doorway at Spawn</h3><p>There&#x27;s a Resource World doorway at the harbor by /spawn. Walk through it and you&#x27;re there.</p></li>
-<li><h3>Relics and Skinned Items Can&#x27;t Be Salvaged</h3><p>The salvage block no longer turns Relics or items with a skin into scrap. To salvage a skinned item, take the skin off first with /skins.</p><div class="cmd-row"><code>/skins</code></div></li>
-<li><h3>Nether Portals Near Spawn</h3><p>If your Nether portal would come out inside spawn, you now arrive at the spawn Nether portal, and no new portal gets built in the city.</p></li>
-</ul></section>
-<section aria-labelledby="r-help-rebuild-dec-2026"><h2 id="r-help-rebuild-dec-2026">Help Rebuild (Dec 2026)</h2><p class="when">Dec 21, 2026 – Dec 22, 2026</p><ul>
-<li><h3>/party Goes to Skill Parties</h3><p>/party and /p now belong to skill parties again, with full tab-complete. Duel parties moved to /duelparty (/dp).</p></li>
-<li><h3>Website Guide Rebuilt</h3><p>The guide on rezzcraft.us now matches /guide in game: 13 sections, including everything from the Suggestions Update.</p></li>
-<li><h3>Rezz Knows the New Commands</h3><p>Rezz can now point you to /relicpowers, /wrench, /fishmarket, /almanac, /sellorders, /undosell, /arenabuild, /event and /info. Before, it stayed quiet when the answer needed one of them.</p><div class="cmd-row"><code>/rezz</code></div></li>
-<li><h3>Rezz Answers Chat Questions</h3><p>When you ask a how-to question in chat and nobody answers within a few seconds, Rezz whispers you the answer. Only you see it. Type /rezzhints off to stop them.</p><div class="cmd-row"><code>/rezzhints</code></div></li>
-<li><h3>Locked Commands Name Their Rank</h3><p>Typing a rank perk command you don&#x27;t have yet now tells you which rank unlocks it.</p></li>
-<li><h3>Help Screens Rebuilt</h3><p>/guide now lists every feature on the server (178), sorted by what you want to do, with search and Bedrock buttons. /help, /commands, /event, /perks and the chat tips were rebuilt to match, and stale info was removed.</p><div class="cmd-row"><code>/guide</code><code>/help</code><code>/commands</code><code>/event</code><code>/perks</code></div></li>
-<li><h3>Dragon Head Hunt Fixed</h3><p>The Adventure Board&#x27;s dragon Head Hunt now accepts the real Ender Dragon head. Before, it turned the drop away, so nobody could finish it.</p></li>
-<li><h3>Commands Players Guess</h3><p>Common guesses now work: /market, /rank, /skin, /quest, /claimland, /buyland and /chest take you to the right place.</p><div class="cmd-row"><code>/market</code><code>/rank</code><code>/skin</code><code>/quest</code><code>/claimland</code><code>/buyland</code><code>/chest</code></div></li>
-<li><h3>Coal Trident Farm Warp Fixed</h3><p>Coal rank can use /warp tridentfarm again.</p><div class="cmd-row"><code>/warp tridentfarm</code></div></li>
-<li><h3>/whatsnew</h3><p>/whatsnew shows the Suggestions Update, Winter and Coming soon, straight from the changelog. Returning players get a one-time notice when something new lands.</p><div class="cmd-row"><code>/whatsnew</code><code>/winter</code></div></li>
-<li><h3>/warp vote and /warp donate Updated</h3><p>/warp vote and /warp donate now take you to the new vote rewards and supporter wall at spawn.</p><div class="cmd-row"><code>/warp vote</code><code>/warp donate</code></div></li>
-<li><h3>/warp pvparena Fixed</h3><p>/warp pvparena puts you in the FFA arena again instead of saying you lack permission.</p><div class="cmd-row"><code>/warp pvparena</code></div></li>
-<li><h3>/trash, /pay, /worth in Every World</h3><p>/trash, /pay and /worth now work in every world, not just the main world, Nether and End. /sethome outside those worlds now explains why.</p><div class="cmd-row"><code>/trash</code><code>/pay</code><code>/worth</code></div></li>
-<li><h3>/party Is Back</h3><p>/party and /p go to skill parties again (they were taken over by duels and did nothing). Use /duel for duels.</p><div class="cmd-row"><code>/party</code><code>/p</code></div></li>
-<li><h3>/info Works for Everyone</h3><p>/info and /info &lt;chapter&gt; now open the server info chapters for every player (before, most players got &quot;Unknown command&quot;). The chapters were rewritten too.</p><div class="cmd-row"><code>/info</code><code>/inform</code></div></li>
-<li><h3>/head Gives Your Own Head</h3><p>The /head perk gives your own head, as intended. Staff keep the full command.</p><div class="cmd-row"><code>/head</code></div></li>
-</ul></section>
-<section aria-labelledby="r-supporter-perks-dec-2026"><h2 id="r-supporter-perks-dec-2026">Supporter perks (Dec 2026)</h2><p class="when">Dec 21, 2026 – Dec 22, 2026</p><ul>
-<li><h3>Try /ec and /craft Free</h3><p>Played 10 hours? /tryperks gives you 3 free days of /ec and /craft, anywhere.</p><div class="cmd-row"><code>/tryperks</code></div></li>
-<li><h3>Thank-You Fireworks</h3><p>Store buyers get a thank-you in chat and fireworks above them, and can say no first.</p></li>
-<li><h3>Quick Stack</h3><p>/qs puts items from your inventory into nearby chests that already hold them. Diamond, Netherite and VIP.</p><div class="cmd-row"><code>/quickstack</code><code>/qs</code></div></li>
-<li><h3>Keep /craft After 6 Months</h3><p>Supporter or VIP for 6 months in a row? /craft is yours for good, even if you stop.</p><div class="cmd-row"><code>/drops</code></div></li>
-<li><h3>Six Ender Chest Rows for Everyone</h3><p>Every player has the full 6 ender chest rows from day one. Ranks no longer list a bigger ender chest.</p></li>
-<li><h3>Rank Upgrades Cost the Difference</h3><p>Already own a store rank? A higher one now costs only the difference. Coal to Diamond is $20, not $30.</p><div class="cmd-row"><code>/buy</code></div></li>
-<li><h3>/ec and /craft for Supporter</h3><p>Supporter and VIP can now open their ender chest with /ec and a crafting table with /craft, anywhere.</p><div class="cmd-row"><code>/ec</code><code>/craft</code></div></li>
-<li><h3>/ec Pauses After a PvP Hit</h3><p>After a hit from or on another player, /ec won&#x27;t open for 15 seconds. Placed ender chests always open.</p><div class="cmd-row"><code>/ec</code></div></li>
-</ul></section>
-<section aria-labelledby="r-full-bright"><h2 id="r-full-bright">Full Bright</h2><p class="when">Dec 14, 2026</p><ul>
-<li><h3>Full Bright</h3><p>Type /fullbright (or /nv) to see in the dark. Free for everyone, on Java and Bedrock, and it shows up on stream.</p><div class="cmd-row"><code>/fullbright</code><code>/nv</code><code>/nightvision</code></div></li>
-</ul></section>
-<section aria-labelledby="r-tickets-dec-2026"><h2 id="r-tickets-dec-2026">Tickets (Dec 2026)</h2><p class="when">Dec 8, 2026</p><ul>
-<li><h3>Vote Party Pays Offline Voters</h3><p>Everyone who votes toward a Vote Party now gets the bonus; if you are offline when it hits, it waits for your next login.</p></li>
-<li><h3>Angler Step 3 = Fish Up 75 Catches</h3><p>The Angler questline step 3 is now &quot;Fish up 75 more catches&quot; (was 2 rare treasures, nearly impossible here). Week 4 season challenge is now &quot;Fish up 60 catches&quot;.</p></li>
-</ul></section>
-<section aria-labelledby="r-suggestions-dec-2026"><h2 id="r-suggestions-dec-2026">Suggestions (Dec 2026)</h2><p class="when">Dec 6, 2026</p><ul>
-<li><h3>Spawn in /warp</h3><p>/warp now has a Spawn button at the top, and /warp spawn takes you to spawn (same 5 second countdown as /spawn).</p><div class="cmd-row"><code>/warp</code><code>/warp spawn</code></div></li>
-<li><h3>Rare Bounty Boss Bar</h3><p>When a rare bounty starts, everyone sees a purple boss bar with the target, the prize and the time left, until someone wins it or time runs out.</p></li>
-<li><h3>/home From Creative</h3><p>You can now use /home from the Creative world to go straight back to your home. (Setting homes in Creative is still off.)</p><div class="cmd-row"><code>/home</code></div></li>
-<li><h3>#music Channel on Discord</h3><p>There&#x27;s a #music channel on Discord again for sharing songs and playlists.</p></li>
-</ul></section>
-<section aria-labelledby="r-new-spawn-12-5"><h2 id="r-new-spawn-12-5">New Spawn (12/5)</h2><p class="when">Dec 5, 2026</p><ul>
-<li><h3>Old Spawn Voyager (first 25 arrivals)</h3><p>The first 25 players to reach the boat dock at the old 2023 city get the exclusive Old Spawn Voyager status (never sold) and the Pirate Ship mount. Open until Dec 8, 7:53 PM CT.</p></li>
-<li><h3>New Spawn: the Old 2023 City + the Market</h3><p>Spawn moved to the old 2023 city by the harbor. The old spawn is now the Market (shops, farms, hotels, PvP), reached with /warp market.</p><div class="cmd-row"><code>/spawn</code><code>/warp market</code><code>/warp oldspawn</code></div></li>
-<li><h3>Build the New Spawn (player vote)</h3><p>Players pick where the new spawn&#x27;s things go: nominate a spot, then everyone votes. Winners get a plaque, the City Planner title, +1 home, cash and a Relic Key; most wins = Master Planner.</p><div class="cmd-row"><code>/spawnvote</code></div></li>
-</ul></section>
-<section aria-labelledby="r-winter-crates-cosmetics-dec-2026"><h2 id="r-winter-crates-cosmetics-dec-2026">Winter Crates &amp; Cosmetics (Dec 2026)</h2><p class="when">Dec 1, 2026 – Dec 5, 2026</p><ul>
-<li><h3>Snow Day launch gift</h3><p>Launch day snow and fireworks; your first login within 72 hours of the launch gives a free Snow Globe Key (once per account).</p></li>
-<li><h3>Winter scoreboard + tips</h3><p>The sidebar and player list show your season progress and the Great Tree; winter tips rotate in chat while the season runs.</p></li>
-<li><h3>Winter Season: cosmetics at every level</h3><p>Season Levels now also give winter cosmetics and a Snow Globe Key, so finishing the season earns the whole Frostbound set and three hats without a crate.</p><div class="cmd-row"><code>/season</code></div></li>
-<li><h3>Winter Relics (Series II) + Series I retires Jan 3</h3><p>Three new numbered Relics: Frostbite Spear (4 made), Glacier Boots (4) and Snowdrift Shovel (5). Series I stops dropping after Jan 3, so the ones out there become the last ever.</p><div class="cmd-row"><code>/relics</code></div></li>
-<li><h3>Winter Hats</h3><p>Five 3D hats you wear over your helmet: Reindeer Antlers, Frost Crown and Snow Fox Ears from the Winter Season, plus rare Holly Antlers and Frosted Antlers from the Snow Globe Crate. Never sold.</p><div class="cmd-row"><code>/hats</code><code>/skins</code></div></li>
-<li><h3>What&#x27;s New menu (/whatsnew)</h3><p>One menu with every winter feature; click any item to open it. First /season shows a short 4-step intro.</p><div class="cmd-row"><code>/whatsnew</code></div></li>
-<li><h3>Snow Globe Crate (winter crate)</h3><p>A new winter crate in the Market (replaces the Harvest Crate) with Frostbound pieces, winter hats, Winter Relics, Gift Keys, flight time, End World tickets and cozy winter kits. A Frostbound piece is guaranteed within 30 opens.</p><div class="cmd-row"><code>/cratekeys snowglobe</code><code>/gift</code></div></li>
-<li><h3>Relic Museum + how to get Relic Keys</h3><p>/relics opens a museum of every Relic, how many are left and who owns each serial number. The Relic Crate and museum now say how to get a Relic Key.</p><div class="cmd-row"><code>/relics</code><code>/museum</code></div></li>
-<li><h3>Great Tree lights up with the season goal</h3><p>The Christmas tree in the Market (the old spawn) lights up in stages as the server finishes challenges (25/50/75/100%).</p></li>
-<li><h3>Gift Keys (Secret Santa)</h3><p>Give a Gift Key to a friend with /gift: they get a Snow Globe Key and so do you. Give 5 for a Jackpot Key, 10 for a Relic Key.</p><div class="cmd-row"><code>/gift</code></div></li>
-<li><h3>Frostbound Set (earned winter armor)</h3><p>An 8-piece icy armor, tools and wings look you earn in the Winter Season and the Snow Globe Crate. Never sold. Collect all 8 for a Relic Key.</p><div class="cmd-row"><code>/skins</code><code>/wings</code></div></li>
-<li><h3>Fresher Crate Rewards</h3><p>Crates swap some plain cash for things you can use: the Vote Crate has Double Skill XP boosts, the Bonus Crate adds claim flight time, Double Skill XP and End World Tickets, and the Jackpot Crate has Snow Globe Keys.</p></li>
-<li><h3>End World Tickets</h3><p>A free End World pass from crates (instead of $5,000). Rank and main-End rules still apply.</p><div class="cmd-row"><code>/endworld</code></div></li>
-<li><h3>Crate Codex</h3><p>Every crate reward you pull is added to your Codex. Collect a whole crate for a prize: Vote = 2 Bonus Keys, Bonus = 2 Jackpot Keys, Jackpot or Snow Globe = a Relic Key.</p><div class="cmd-row"><code>/codex</code></div></li>
-</ul></section>
-<section aria-labelledby="r-winter-update-12-1"><h2 id="r-winter-update-12-1">Winter Update (12/1)</h2><p class="when">Dec 1, 2026 – Dec 4, 2026</p><ul>
-<li><h3>Rank icons in your tag</h3><p>Coal, Iron, Diamond and Netherite ranks now show their item icon inside the tag brackets, tinted in the rank&#x27;s color. Idea from FirebirdAD03.</p><div class="cmd-row"><code>/tags</code></div></li>
-<li><h3>Your title shows in chat</h3><p>The title you wear (like [Witherbane] or [Winterborn]) now shows after your name in chat too, not just in the player list and above your head.</p><div class="cmd-row"><code>/tags</code></div></li>
-<li><h3>VIP Sell Wand</h3><p>VIP Supporters get a Sell Wand that sells a chest&#x27;s or barrel&#x27;s contents at /sellall prices, in their own claims.</p><div class="cmd-row"><code>/sellwand</code></div></li>
-<li><h3>Supporter Months + Live Thanks Wall</h3><p>/perks and /drops show how many months you&#x27;ve supported, and the /warp donate thanks wall updates itself with a Monthly Club line.</p><div class="cmd-row"><code>/perks</code><code>/warp donate</code></div></li>
-<li><h3>Monthly Subscriber Drop</h3><p>Every month you&#x27;re a Supporter or VIP, a new subscriber-only cosmetic arrives on your first join, kept forever.</p><div class="cmd-row"><code>/drops</code></div></li>
-<li><h3>Coin Shop</h3><p>Cosmetic Coins buy base holograms (1, 3 or 5 lines), a custom name tag and wing skins in /coinshop.</p><div class="cmd-row"><code>/coinshop</code></div></li>
-<li><h3>Choose your tags (/tags)</h3><p>One menu to pick which of your tags show by your name: OG, store ranks, Supporter/VIP, earned rank, prestige stars, the supporter badge, helper tags and your title. Show all of them, some, or none.</p><div class="cmd-row"><code>/tags</code><code>/titles</code></div></li>
-<li><h3>Supporter ✦ Badge</h3><p>Monthly supporters get a small ✦ after their name in chat and the player list, aqua for VIP and green for Supporter.</p><div class="cmd-row"><code>/tags</code></div></li>
-<li><h3>Monthly Ranks Stack on Top of Your Rank</h3><p>Monthly Supporter and VIP perks now add on top of your own rank instead of overlapping it.</p><div class="cmd-row"><code>/ranks</code><code>/perks</code><code>/homes</code><code>/homelimit</code></div></li>
-<li><h3>Winter Season</h3><p>A 5-week Winter Season on the Adventure Board with 25 challenges, Season Levels and a server goal to light the Great Tree.</p><div class="cmd-row"><code>/season</code><code>/adv</code></div></li>
-<li><h3>Warden Perk: Base Welcome &amp; Visitor Counter</h3><p>Wardens can greet visitors to their base warp with a custom message and a visitor count.</p><div class="cmd-row"><code>/basewarp welcome</code><code>/visit</code></div></li>
-<li><h3>Vanguard Perk: Host a Fishing Derby</h3><p>Vanguards can start a quick fishing derby for everyone online once a week.</p><div class="cmd-row"><code>/hostderby</code><code>/vderby</code></div></li>
-<li><h3>VIP: No Teleport Cooldown</h3><p>VIP Supporters skip the teleport cooldown, like Diamond and Netherite.</p></li>
-<li><h3>Sovereign Perks: Statue, Double XP Hour &amp; Custom Cosmetic</h3><p>Sovereigns get a statue at spawn, a weekly Double XP hour to share, and a one-of-a-kind cosmetic.</p><div class="cmd-row"><code>/sovereign</code><code>/sovereign xp</code><code>/sovereign design</code><code>/sov</code></div></li>
-<li><h3>Pioneer Perk: Name Your Claim</h3><p>Pioneers can give their claim a name that visitors see when they walk in.</p><div class="cmd-row"><code>/claimname</code><code>/namemyclaim</code></div></li>
-<li><h3>Lower Rank Hour Requirements</h3><p>Earned ranks need far fewer hours of play, and only active play counts.</p><div class="cmd-row"><code>/rankup</code><code>/prestige</code></div></li>
-<li><h3>Explorer Perk: Landmarks</h3><p>Explorers can mark one cool place they found as a Landmark for everyone to discover.</p><div class="cmd-row"><code>/landmark set</code><code>/landmark delete</code><code>/landmarks</code><code>/lm</code></div></li>
-<li><h3>End World (resettable End)</h3><p>A separate End with its own Ender Dragon and fresh End cities that resets on the 1st of every month. Settler rank+, been to the main End once, and a $5,000 pass per reset.</p><div class="cmd-row"><code>/endworld</code><code>/endworld buy</code></div></li>
-<li><h3>Claim Flight (/fly in Your Own Claim)</h3><p>Fly inside your own land - earned through play (never sold), paid for with in-game money on a timer.</p><div class="cmd-row"><code>/fly</code><code>/fly buy</code><code>/fly info</code><code>/claimfly</code></div></li>
-<li><h3>Christmas Tree in the Market</h3><p>A Christmas tree and decorations are up in the Market (the old spawn) until Jan 4. It is also the Great Tree the Winter Season lights up.</p></li>
-</ul></section>
-<section aria-labelledby="r-new-players-12-3"><h2 id="r-new-players-12-3">New Players (12/3)</h2><p class="when">Dec 3, 2026</p><ul>
-<li><h3>Newcomer Pairing</h3><p>When a new player joins, regulars who are online get a private heads-up so someone can say hi and team up; new players get a private offer to be paired with a regular.</p></li>
-</ul></section>
-<section aria-labelledby="r-unscheduled"><h2 id="r-unscheduled">Other updates</h2><p class="when">Nov 26, 2026</p><ul>
-<li><h3>Bedrock Players Can Buy From the Store</h3><p>Bedrock players can now buy ranks and cosmetics: type /buy in game, or use the website store with your name including the dot.</p><div class="cmd-row"><code>/buy</code></div></li>
-</ul></section>
-<section aria-labelledby="r-crate-overhaul-11-16"><h2 id="r-crate-overhaul-11-16">Crate Overhaul (11/16)</h2><p class="when">Nov 16, 2026</p><ul>
-<li><h3>Relic Crate &amp; Numbered Relics</h3><p>A new top-tier Relic Crate gives rare, numbered Relic tools and armor with over-max enchants.</p><div class="cmd-row"><code>/relics</code></div></li>
-<li><h3>Crate Overhaul: New Prizes &amp; Hall of Fame</h3><p>Vote, Bonus and Jackpot crates got new prize tables and big-win announcements.</p><div class="cmd-row"><code>/cratekeys</code></div></li>
-</ul></section>
-<section aria-labelledby="r-thanksgiving-2026"><h2 id="r-thanksgiving-2026">Thanksgiving 2026</h2><p class="when">Nov 15, 2026 – Nov 16, 2026</p><ul>
-<li><h3>Turkey Hunt</h3><p>Nov 16-30, escaped turkeys pop up near players exploring away from spawn - hit one to catch it for cash.</p><div class="cmd-row"><code>/harvest</code></div></li>
-<li><h3>Thanksgiving Tab List, Sidebar &amp; Tips</h3><p>The tab list and sidebar get a Thanksgiving look with live Feast progress, plus an hourly event tip in chat.</p><div class="cmd-row"><code>/announcements</code></div></li>
-<li><h3>Harvest Week on the Adventure Board</h3><p>Five Thanksgiving challenges on the Adventure Board pay cash and keys through Nov 30.</p><div class="cmd-row"><code>/harvest</code><code>/thanksgiving</code><code>/adv</code></div></li>
-<li><h3>/event &amp; Thanksgiving Guide Page</h3><p>A new /event command and /guide page show the current event, and Rewards &gt; Events switches to Thanksgiving.</p><div class="cmd-row"><code>/event</code><code>/guide</code><code>/help</code><code>/rewards</code></div></li>
-<li><h3>Harvest Set (Thanksgiving store set)</h3><p>A $4.99 Thanksgiving cosmetic set: autumn armor, matching tools and turkey-tail wings, on sale through Nov 30.</p><div class="cmd-row"><code>/skins</code><code>/wings</code><code>/buy</code></div></li>
-<li><h3>Giant Turkey at Spawn</h3><p>A giant block-built turkey and Thanksgiving decorations landed at spawn.</p></li>
-</ul></section>
-<section aria-labelledby="r-catch-up-since-v5-2"><h2 id="r-catch-up-since-v5-2">Updates since the Fall Update</h2><p class="when">Oct 27, 2026 – Nov 16, 2026</p><ul>
-<li><h3>Reddit Posts Channel on Discord</h3><p>A Discord channel automatically posts every new RezzCraft Reddit post.</p></li>
-<li><h3>/trial Shows Price, Countdown &amp; Keep-It Link</h3><p>Trials now show the item&#x27;s price, a countdown and when it leaves the shelf, with a one-click link to keep it.</p><div class="cmd-row"><code>/trial</code></div></li>
-<li><h3>&quot;RC »&quot; Message Style</h3><p>Server messages switch to one short &#x27;RC »&#x27; prefix with far fewer bold, all-caps lines.</p></li>
-<li><h3>Rezz Answers Privately</h3><p>Rezz now replies to you in a private message instead of main chat, and no longer greets people publicly.</p><div class="cmd-row"><code>/rezz</code></div></li>
-<li><h3>Hide Player Chat (/chat off)</h3><p>Turn other players&#x27; chat off with /chat off - server messages still show - and back on with /chat on.</p><div class="cmd-row"><code>/chat</code><code>/togglechat</code></div></li>
-<li><h3>Earned Armor Sets: Devoted, Veteran &amp; Prospector</h3><p>Three armor-and-tool skin sets you can&#x27;t buy - you unlock them by playing.</p><div class="cmd-row"><code>/skins</code></div></li>
-<li><h3>Cleaner Chat</h3><p>Chat is easier to read: one rank tag per name, a single welcome line, shorter store shout-outs and fewer tips.</p></li>
-<li><h3>RezzCraft Videos Channel on Discord</h3><p>A Discord channel automatically posts every new RezzCraft TikTok and YouTube video.</p></li>
-<li><h3>Auction House &amp; Shops: Game Money Only</h3><p>The Auction House and chest shops now trade only in-game money - no more gold, emerald or XP listings.</p><div class="cmd-row"><code>/ah</code></div></li>
-<li><h3>Helper Program</h3><p>Friendly regulars can apply to become Helpers who welcome and guide new players.</p><div class="cmd-row"><code>/apply</code><code>/helpers</code><code>/helper</code><code>/helpertag</code></div></li>
-<li><h3>Ender Chests: Free Blocks, /ec as a Rank Perk</h3><p>Placed ender chests work for everyone, while opening your ender chest anywhere with /ec is a rank perk.</p><div class="cmd-row"><code>/ec</code><code>/echest</code><code>/enderchest</code></div></li>
-<li><h3>Chunk Loaders Keep Spawners Running</h3><p>While a chunk loader is active, your spawners in its chunks keep making loot even when nobody&#x27;s nearby.</p><div class="cmd-row"><code>/shop</code></div></li>
-<li><h3>/claimhere: One-Command Claiming</h3><p>Type /claimhere to protect the biggest square of land you can afford around you - no golden shovel needed.</p><div class="cmd-row"><code>/claimhere</code><code>/claimthis</code></div></li>
-<li><h3>Vote Crate: Dolphin&#x27;s Grace Instead of Haste</h3><p>The vote crate&#x27;s Haste prizes were swapped for Dolphin&#x27;s Grace.</p></li>
-<li><h3>Night Skip at 15% Sleeping</h3><p>Only 15% of online players need to sleep to skip the night.</p></li>
-<li><h3>New Shop Items: Redstone Blocks, Flint &amp; Steel, Recovery Compass</h3><p>Redstone blocks now sell, and flint and steel and the recovery compass are in the Survival Essentials shop.</p><div class="cmd-row"><code>/shop</code><code>/sell</code></div></li>
-<li><h3>/perks Menu</h3><p>/perks shows everything your rank gives you, grouped by type, with locked perks showing which rank has them.</p><div class="cmd-row"><code>/perks</code><code>/myperks</code></div></li>
-<li><h3>/homes Menu</h3><p>/homes opens a menu of your homes with icons so you can teleport, rename or tidy them with a click.</p><div class="cmd-row"><code>/homes</code><code>/home</code><code>/homelimit</code></div></li>
-<li><h3>Quieter Vote Messages</h3><p>Voting no longer floods chat with a line per site - you get one private thank-you instead.</p><div class="cmd-row"><code>/vote</code></div></li>
-<li><h3>Inactive Claims Last 120 Days</h3><p>Claims of inactive players now stay protected for 120 days offline instead of 60 - and builds are never erased.</p></li>
-<li><h3>Guestbook &amp; /residents</h3><p>Sign the server guestbook and browse everyone who has moved in, with their heads and move-in dates.</p><div class="cmd-row"><code>/guestbook</code><code>/residents</code></div></li>
-<li><h3>Fishing Derby Board &amp; Reminders</h3><p>The Market (the old spawn) has a Fishing Derby board with a countdown and last week&#x27;s winner, plus Saturday reminders.</p></li>
-<li><h3>Bedrock Land Finder</h3><p>Bedrock newcomers get a pop-up and a Find Land compass to reach open land quickly.</p><div class="cmd-row"><code>/land</code><code>/findland</code></div></li>
-<li><h3>/ranks Menu</h3><p>/ranks opens a colorful menu with your rank card, every rank you can earn or buy and a progress track.</p><div class="cmd-row"><code>/ranks</code><code>/rankinfo</code><code>/rankmenu</code></div></li>
-<li><h3>/path: Builder, Merchant or Farmer</h3><p>New players can pick a path - Builder, Merchant or Farmer - with three real goals that each pay $200.</p><div class="cmd-row"><code>/path</code><code>/mypath</code></div></li>
-<li><h3>Weekly Farm Orders</h3><p>Each week the Adventure Board posts a crop order that pays above shop prices, with a server goal and farming titles.</p><div class="cmd-row"><code>/farmorder</code></div></li>
-<li><h3>Reopen Tickets with /treply</h3><p>Reply to your own closed ticket within 3 days with /treply to reopen it.</p><div class="cmd-row"><code>/treply &lt;n&gt;</code></div></li>
-<li><h3>Only Active Play Time Counts for Ranks</h3><p>Rank-up hours now only count time you&#x27;re actually playing, so standing AFK no longer moves you up.</p><div class="cmd-row"><code>/rankup</code><code>/prestige</code></div></li>
-<li><h3>First Chest Protects a 9x9 Area</h3><p>A new player&#x27;s first chest now automatically protects a 9x9 area around it.</p></li>
-<li><h3>Build Showcase &amp; Weekly Contests</h3><p>Enter a build from your claim in the weekly contest - players visit and vote, and the winner gets $5,000.</p><div class="cmd-row"><code>/showcase</code></div></li>
-<li><h3>Build Requests &amp; Builders for Hire (/builds)</h3><p>Post a paid build job or pick one up as a builder through the /builds menu.</p><div class="cmd-row"><code>/builds</code></div></li>
-<li><h3>Snowy Market (the old spawn)</h3><p>The old spawn (now the Market) is a snowy taiga with snow falling for the season.</p></li>
-<li><h3>RezzCraft Start Book</h3><p>New players get one short &#x27;RezzCraft Start&#x27; book instead of a pile of manuals.</p><div class="cmd-row"><code>/starterbook</code><code>/runbook</code></div></li>
-<li><h3>New Player Sidebar</h3><p>New players see a sidebar with their next starter step, then their rank progress once they&#x27;re settled.</p><div class="cmd-row"><code>/checklist</code></div></li>
-<li><h3>Weekly Hunter &amp; Elite Contracts</h3><p>Players at board Level 4 and 5 get a tough multi-step contract every Monday.</p><div class="cmd-row"><code>/bounties</code></div></li>
-<li><h3>Trophies &amp; Trophy Room</h3><p>Earn 3D trophies from the Adventure Board and show them off in your base - plus a trophy room at the board.</p><div class="cmd-row"><code>/bounties</code><code>/cosmetics</code></div></li>
-<li><h3>Reward Tracker (/rewards)</h3><p>One menu (and an NPC in the Market) shows every reward you can earn and how close you are.</p><div class="cmd-row"><code>/rewards</code><code>/voteinfo</code></div></li>
-<li><h3>Native Bedrock Menus</h3><p>Bedrock players get proper tap-button menus for the Adventure Board, the store and the Rezz NPC.</p></li>
-<li><h3>Head Hunts</h3><p>Hand in rare mob heads you collected yourself to earn a hunt trophy and a matching title.</p><div class="cmd-row"><code>/bounties</code></div></li>
-<li><h3>Voter Mystery Box</h3><p>Voting streaks and vote milestones now earn free Mystery Boxes with a chance at rare store cosmetics.</p><div class="cmd-row"><code>/mysterybox</code><code>/voterbox</code></div></li>
-<li><h3>Rare Bounties</h3><p>Every so often a server-wide Rare Bounty appears and the first player to finish it wins big.</p><div class="cmd-row"><code>/bounties</code></div></li>
-<li><h3>New Look for the Online Store</h3><p>The online store got a fresh look with the RezzCraft logo, new art, banners and item cards.</p></li>
-<li><h3>Mystery Rewards Are Earned, Never Sold</h3><p>Cosmetic chests and other mystery rewards can only be earned (votes, streaks, events) - never bought with money or coins.</p></li>
-<li><h3>Cosmetic Chest Opening Platform</h3><p>A platform in the middle of the crate hall lets you open earned cosmetic chests and Mystery Boxes again.</p></li>
-<li><h3>Bounties &amp; Bounty Scrolls</h3><p>Four shared bounties are always posted on the board, and each one you finish pays cash plus a Bounty Scroll.</p><div class="cmd-row"><code>/bounties</code></div></li>
-<li><h3>Adventure Levels, Questlines &amp; Titles</h3><p>Board points raise your Adventure Level from 1 to 5, unlocking long questlines and chat titles you can only earn.</p><div class="cmd-row"><code>/bounties</code></div></li>
-<li><h3>Adventure Board Pay Limits</h3><p>Board cash is capped per player per day, with anything over the cap paid as XP levels instead.</p></li>
-<li><h3>Adventure Board</h3><p>Visit the Adventure Board in the Market (/warp market) (or type /adv anywhere) for daily quests and a hub of goals that pay cash, keys and earned-only rewards.</p><div class="cmd-row"><code>/adv</code><code>/bounties</code><code>/quests</code><code>/bountyboard</code></div></li>
-<li><h3>Thank-You Shout-Out on Purchases</h3><p>When someone buys from the store, the server shows a short thank-you line.</p></li>
-<li><h3>Live Map at map.rezzcraft.us</h3><p>The 3D live map now opens securely at map.rezzcraft.us and on the website&#x27;s Map page.</p><div class="cmd-row"><code>/map</code><code>/livemap</code></div></li>
-<li><h3>In-Game Store Menu &amp; Store NPCs</h3><p>/store (or the store NPCs in the Market and the crate hall) opens a menu with this week&#x27;s shelf, ranks, coins and the free trial.</p><div class="cmd-row"><code>/store</code><code>/donate</code><code>/buy</code><code>/support</code></div></li>
-<li><h3>Free Cosmetic Trial (/trial)</h3><p>Once a day, try a shelf cosmetic free for 10 minutes.</p><div class="cmd-row"><code>/trial</code><code>/trycosmetic</code></div></li>
-<li><h3>Fewer Free Cosmetic Coins</h3><p>Free cosmetic coins from crates, cosmetic chests and prestige were cut way down.</p></li>
-<li><h3>FIRST20: 20% Off Your First Purchase</h3><p>Use code FIRST20 for 20% off your first store purchase.</p></li>
-<li><h3>Custom Head Balloons</h3><p>Custom pixel-art balloons like a donut, cookie, watermelon and snow globe - visible on Java and Bedrock.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
-<li><h3>Cosmetic Shelf</h3><p>A rotating shelf of new cosmetics - balloons, particles and wings - changes every two weeks on the store and in /store.</p><div class="cmd-row"><code>/store</code><code>/buy</code></div></li>
-<li><h3>Cleaner Spawn Layout</h3><p>Spawn was tidied up so new players see a clear path instead of stacked signs and holograms.</p></li>
-<li><h3>Cleaner Discord Ticket Panel</h3><p>The Discord ticket panel lets you pick a topic and fill a short form.</p></li>
-<li><h3>Support Tickets from the Website</h3><p>Open a support ticket from the website&#x27;s Support page; staff replies show up in game.</p><div class="cmd-row"><code>/ticket</code><code>/treply &lt;n&gt;</code></div></li>
-<li><h3>RezzCraft Website</h3><p>RezzCraft has a website at www.rezzcraft.us with how to join, a server guide, ranks, vote links, rules and support.</p></li>
-</ul></section>
-<section aria-labelledby="r-v5-2-fall-update-oct-25-26"><h2 id="r-v5-2-fall-update-oct-25-26">v5.2 Fall Update (Oct 25-26)</h2><p class="when">Oct 18, 2026 – Oct 26, 2026</p><ul>
-<li><h3>Vote Rewards</h3><p>Every vote pays cash, claim blocks and a Vote Key, with big bonuses for voting on every site.</p><div class="cmd-row"><code>/vote</code></div></li>
-<li><h3>Stronger Starter Kit</h3><p>New players start with full iron armor, a shield and a bed instead of leather armor.</p><div class="cmd-row"><code>/kit starter</code></div></li>
-<li><h3>Store &amp; Earned Rank Tags</h3><p>Your store rank and earned rank show side by side in the tab list and above your head.</p></li>
-<li><h3>Starter Checklist</h3><p>New players get a 6-step checklist that pays as they go: find land, claim it, bed, home, sell, say hi.</p><div class="cmd-row"><code>/checklist</code><code>/firsthour</code><code>/starter</code></div></li>
-<li><h3>Selling Spawner Loot</h3><p>Loot from your spawners sells straight from the spawner menu at 45% of the shop sell price.</p></li>
-<li><h3>Rezz, the AI Helper</h3><p>Ask Rezz, our AI helper, anything about the server and get an answer in seconds.</p><div class="cmd-row"><code>/rezz</code><code>/askrezz</code><code>/msg Rezz</code><code>/ticketyes</code></div></li>
-<li><h3>New Player Death Protection</h3><p>Until you&#x27;ve played 2 hours, you keep your items and XP when you die.</p></li>
-<li><h3>Discord Link Reward</h3><p>Link your Discord account once to get $1,000 and a Vote Key.</p><div class="cmd-row"><code>/discord link</code></div></li>
-<li><h3>Devotion Vote Streaks</h3><p>Vote every day to build a streak that unlocks wing skins you can never buy.</p><div class="cmd-row"><code>/devotion</code><code>/wings</code></div></li>
-<li><h3>Daily Login Rewards</h3><p>Log in each day to claim a reward that grows with your streak.</p><div class="cmd-row"><code>/daily</code><code>/streak</code></div></li>
-<li><h3>Calmer First Join</h3><p>New players now see one welcome title and a short message instead of a wall of chat.</p></li>
-<li><h3>Armor &amp; Tool Skins (/skins)</h3><p>Apply cosmetic looks you own to your own armor and tools - enchantments, durability and trims are kept.</p><div class="cmd-row"><code>/skins</code></div></li>
-<li><h3>AFK Tag &amp; TPS in Tab List</h3><p>The tab list shows [AFK] after idle players&#x27; names and the server TPS in the footer.</p></li>
-<li><h3>10 Vote Sites</h3><p>You can vote for RezzCraft on 10 server lists, each paying the full vote reward.</p><div class="cmd-row"><code>/vote</code></div></li>
-<li><h3>/welcome New Players</h3><p>When someone joins for the first time, type /welcome to say hi - you both get a little cash.</p><div class="cmd-row"><code>/welcome</code></div></li>
-<li><h3>/menu Help Menu &amp; Rezz Guide NPC</h3><p>The [Guide] Rezz NPC at spawn (or /menu) opens a help menu with the most useful first steps.</p><div class="cmd-row"><code>/menu</code><code>/help</code></div></li>
-<li><h3>Warden Base Warps (/visit)</h3><p>Wardens can set a warp to their base that any player can travel to.</p><div class="cmd-row"><code>/basewarp set</code><code>/visit</code></div></li>
-<li><h3>Vanguard, Warden &amp; Sovereign Ranks</h3><p>Three new top earned ranks above Pioneer bring more homes, extra perks and cosmetics you can only earn.</p><div class="cmd-row"><code>/rankup</code><code>/legends</code><code>/visit</code></div></li>
-<li><h3>Rank Credit for Earlier Climbers</h3><p>Players who paid the old, higher rank prices got the difference back as credit that pays for their next rank-ups.</p><div class="cmd-row"><code>/rankcredit</code></div></li>
-<li><h3>Prestige &amp; Legends</h3><p>After Sovereign you can prestige again and again for a permanent star, and /legends shows the server&#x27;s top climbers.</p><div class="cmd-row"><code>/prestige</code><code>/legends</code></div></li>
-<li><h3>Perks on Every Earned Rank</h3><p>Every earned rank now unlocks something useful, from extra homes to handy commands.</p><div class="cmd-row"><code>/hat</code><code>/sellall</code><code>/head</code><code>/craft</code><code>/enderchest</code></div></li>
-<li><h3>Earned Rank Ladder</h3><p>Climb nine earned ranks from Wanderer to Sovereign by saving up in-game money and putting in play time.</p><div class="cmd-row"><code>/rankup</code><code>/rankup confirm</code></div></li>
-<li><h3>Earned Rank Cosmetics &amp; Early Climber</h3><p>The new rank balloons and statuses can only be earned, never bought, and everyone who climbed the old ladder got the Early Climber status.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
-<li><h3>Dragon Egg Shrine Removed</h3><p>The &#x27;First Dragon Egg&#x27; shrine at spawn was taken down and the dome restored.</p></li>
-<li><h3>Creator Codes (/code)</h3><p>New players can enter a streamer&#x27;s code to get a starter bundle, and approved creators get a [Media] tag.</p><div class="cmd-row"><code>/code</code><code>/creatorcode</code></div></li>
-<li><h3>Contact Support (/contact)</h3><p>/contact shows every way to reach the team, including the support@rezzcraft.us email.</p><div class="cmd-row"><code>/contact</code><code>/supportemail</code><code>/ticket</code></div></li>
-<li><h3>Bring-a-Friend Referrals</h3><p>Invite a friend: once they&#x27;ve played 30 minutes, you both get rewards - and 3 or 10 friends earn Jackpot Keys.</p><div class="cmd-row"><code>/refer</code><code>/referral</code></div></li>
-<li><h3>Supporter Room &amp; Thank-You Wall</h3><p>The supporter room at /warp donate was rebuilt with clickable rank displays, plus a wall thanking supporters.</p><div class="cmd-row"><code>/warp donate</code><code>/rankinfo</code></div></li>
-<li><h3>Store Ranks: Looks &amp; Convenience Only</h3><p>Store ranks no longer sell gameplay power - rank items are cosmetic, and /ranks only lists perks that really work.</p><div class="cmd-row"><code>/ranks</code><code>/claimrankitems</code><code>/monthlyitems</code><code>/homelimit</code></div></li>
-<li><h3>Live Player Count on Discord</h3><p>Discord status channels show the live player count and server status again.</p></li>
-</ul></section>
-<section aria-labelledby="r-halloween-2026"><h2 id="r-halloween-2026">Halloween 2026</h2><p class="when">Oct 24, 2026 – Oct 25, 2026</p><ul>
-<li><h3>Crate Hall Redesign</h3><p>The crate hall in the Market (the old spawn) was rearranged so every crate is easy to find, and /allcrates explains where they are.</p><div class="cmd-row"><code>/allcrates</code><code>/crates</code><code>/cratekeys</code></div></li>
-<li><h3>Coin-Only Cosmetics</h3><p>New cosmetics you can only get with cosmetic coins: balloons, pets, hats and live name tags.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
-</ul></section>
-<section aria-labelledby="r-established-pre-oct"><h2 id="r-established-pre-oct">Before October 2026</h2><p class="when">Jun 14, 2026 – Oct 3, 2026</p><ul>
-<li><h3>Weekly Saturday Fishing Derby</h3><p>Every Saturday at 7 PM CT there&#x27;s a server-wide fishing contest with cash and key prizes.</p><div class="cmd-row"><code>/emf</code></div></li>
-<li><h3>Teleport Menus with Confirm</h3><p>/tpa, /spawn and /warp open simple menus with a confirm step, and /warp lists destinations.</p><div class="cmd-row"><code>/tpa</code><code>/spawn</code><code>/warp</code></div></li>
-<li><h3>Accurate Ping in Tab</h3><p>The tab list shows a correct ping for every player, including Bedrock.</p></li>
-<li><h3>Spawner Gamble (Resource World)</h3><p>Breaking a natural spawner in the Resource World rolls the dice - you might get a different, even legendary, spawner.</p></li>
+</ul></div>
+</details></section>
+<section aria-labelledby="r-before-october-2026"><details><summary><h2 id="r-before-october-2026">Before October 2026</h2><span class="when">66 changes</span></summary>
+<div class="cat"><h3 class="cat-name">Worlds and travel</h3><ul>
 <li><h3>Resource World</h3><p>A separate world for mining and chopping that gets regenerated, so the main world stays pretty.</p><div class="cmd-row"><code>/warp resource</code></div></li>
-<li><h3>Rank Item Bundles (/claimrankitems)</h3><p>Each rank comes with its own bundle of custom items you can claim in game.</p><div class="cmd-row"><code>/claimrankitems</code><code>/monthlyitems</code><code>/rankbook</code><code>/donorperks</code></div></li>
-<li><h3>XP Forge</h3><p>Spend spare XP levels on handy limited-use items like Heart Rockets and Pocket Benches.</p><div class="cmd-row"><code>/xpforge</code><code>/xpshop</code></div></li>
-<li><h3>Player Contracts</h3><p>Post paid jobs for other players, or take on theirs, with /contract.</p><div class="cmd-row"><code>/contract create</code><code>/contracts</code></div></li>
-<li><h3>Crate Keys &amp; Key Shop</h3><p>Vote, Bonus and Jackpot keys are real items you use on the crates in the Market, and you can buy some keys with in-game money.</p><div class="cmd-row"><code>/cratekeys</code><code>/keyshop</code><code>/buykeys</code></div></li>
+<li><h3>Mob Stacking</h3><p>Some hostile mobs stack into one mob with a count to cut lag, with the same drops and XP.</p></li>
+<li><h3>Smoother Elytra Flight</h3><p>Terrain loads fast enough to keep up while you glide.</p></li>
+<li><h3>Anti-Lag Mob AI</h3><p>Mobs were tuned to cut lag: spawner mobs stand still, wild monsters despawn a bit closer and villagers take a moment to claim jobs.</p></li>
+<li><h3>Cave Mobs Spread Out</h3><p>Cave mobs spawn over a wider area so they don&#x27;t pile right on top of you.</p></li>
+<li><h3>Spawn Leaderboards &amp; Top Player NPCs</h3><p>The Market (the old spawn) shows leaderboards for top balance, voters, skills, playtime and duel wins, with NPCs of the top players.</p></li>
+<li><h3>Sit on Stairs &amp; Slabs</h3><p>Right-click a stair or slab to sit on it.</p><div class="cmd-row"><code>/sit</code></div></li>
 <li><h3>No Phantoms outside the resource world</h3><p>Phantoms never spawn in the main worlds, so you can stay up as long as you like. The only place you&#x27;ll meet them is the resource world.</p></li>
-<li><h3>/ignore &amp; Personal Mute</h3><p>Hide a specific player&#x27;s chat with /ignore or /playermute.</p><div class="cmd-row"><code>/ignore</code><code>/unignore</code><code>/playermute</code><code>/pmute</code></div></li>
-<li><h3>Free Random Teleport</h3><p>Finding new land with /rtp costs nothing.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
-<li><h3>Minecarts &amp; Boats Can&#x27;t Use Portals</h3><p>Minecarts and boats can&#x27;t travel through portals.</p></li>
-<li><h3>Trading Book (/marketbook)</h3><p>Get a short book explaining orders, the auction house and trading.</p><div class="cmd-row"><code>/marketbook</code><code>/tradebook</code><code>/ahbook</code></div></li>
-<li><h3>Skills Guide Book</h3><p>Get a book explaining the skills and how to level them.</p><div class="cmd-row"><code>/mcmmobook</code><code>/skillbook</code></div></li>
-<li><h3>Replanting Hoe</h3><p>The Replanting Hoe replants crops automatically as you harvest.</p></li>
 <li><h3>Public Market Farms</h3><p>The public wheat farm in the Market replants itself, and the other public farm is protected.</p></li>
 <li><h3>Popular Stargates Book</h3><p>Get a book listing the server&#x27;s popular stargates.</p><div class="cmd-row"><code>/stargatebook</code><code>/gatebook</code></div></li>
-<li><h3>Mail Notifications</h3><p>Send players mail and get told about unread mail when you join.</p><div class="cmd-row"><code>/mail</code></div></li>
-<li><h3>Invisible Item Frames</h3><p>Throw a splash potion of invisibility at an item frame to make it invisible.</p></li>
 <li><h3>Hardcore World</h3><p>A separate hardcore world where dying locks you out until you re-enter.</p><div class="cmd-row"><code>/reentry</code><code>/hcreset</code></div></li>
 <li><h3>Creative World &amp; Walk-in Portal</h3><p>Build freely in the creative world, reached by a walk-in doorway in the Market.</p><div class="cmd-row"><code>/worlds</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Claims and building</h3><ul>
 <li><h3>Claim Kit, Claim Info &amp; Claim Border</h3><p>Get a free golden shovel kit, read how claiming works, and see your claim&#x27;s border.</p><div class="cmd-row"><code>/claimkit</code><code>/claiminfo</code><code>/claimborder</code><code>/cb</code></div></li>
-<li><h3>/stuck</h3><p>Stuck somewhere? /stuck reports it and helps you get out.</p><div class="cmd-row"><code>/stuck</code></div></li>
-</ul></section>
-<section aria-labelledby="r-4-0-pvp-aug-2026"><h2 id="r-4-0-pvp-aug-2026">4.0 PvP (Aug 2026)</h2><p class="when">Aug 6, 2026 – Aug 8, 2026</p><ul>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Money and shops</h3><ul>
+<li><h3>Spawner Gamble (Resource World)</h3><p>Breaking a natural spawner in the Resource World rolls the dice - you might get a different, even legendary, spawner.</p></li>
 <li><h3>/infectvillager</h3><p>Turn one of your villagers into a zombie villager so you can cure it for cheaper trades.</p><div class="cmd-row"><code>/infectvillager</code><code>/curevillager</code></div></li>
-<li><h3>Mob Stacking</h3><p>Some hostile mobs stack into one mob with a count to cut lag, with the same drops and XP.</p></li>
-<li><h3>FFA Arena</h3><p>Jump into a free-for-all arena with a kit and instant respawns while your real gear stays safe.</p><div class="cmd-row"><code>/ffa</code><code>/ffa leave</code></div></li>
-<li><h3>Duels &amp; Ranked PvP</h3><p>Fight other players 1v1 in separate arenas with loaned kits - your real gear is always safe.</p><div class="cmd-row"><code>/duel &lt;name&gt;</code><code>/queue</code><code>/spectate &lt;name&gt;</code><code>/duelreset</code></div></li>
-</ul></section>
-<section aria-labelledby="r-3-4-0-aug-2026"><h2 id="r-3-4-0-aug-2026">3.4.0 (Aug 2026)</h2><p class="when">Aug 3, 2026</p><ul>
-<li><h3>Smoother Elytra Flight</h3><p>Terrain loads fast enough to keep up while you glide.</p></li>
-<li><h3>Random Teleport Cooldown by Rank</h3><p>Your /rtp cooldown gets shorter as you rank up, and Explorer and above skip it entirely.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
-<li><h3>Faster Teleports by Rank</h3><p>Higher ranks teleport faster with /tpa, /home, /spawn and /warp.</p><div class="cmd-row"><code>/tpa</code><code>/home</code><code>/spawn</code><code>/warp</code></div></li>
 <li><h3>Extra Shop &amp; Auction Slots (/slots)</h3><p>Spend in-game money to permanently add more chest shop or auction slots on top of your rank.</p><div class="cmd-row"><code>/slots</code><code>/buyslot shop</code><code>/buyslot ah</code></div></li>
-</ul></section>
-<section aria-labelledby="r-3-2-3-3-jul-aug-2026"><h2 id="r-3-2-3-3-jul-aug-2026">3.2/3.3 (Jul-Aug 2026)</h2><p class="when">Jul 25, 2026 – Aug 1, 2026</p><ul>
 <li><h3>Supply-and-Demand Sell Prices</h3><p>Sell prices dip when the server floods an item and recover over time.</p><div class="cmd-row"><code>/sell</code></div></li>
-<li><h3>Anti-Lag Mob AI</h3><p>Mobs were tuned to cut lag: spawner mobs stand still, wild monsters despawn a bit closer and villagers take a moment to claim jobs.</p></li>
-<li><h3>Try Cosmetics Before Buying (/preview)</h3><p>Test any cosmetic for 20 seconds before spending coins.</p><div class="cmd-row"><code>/preview</code></div></li>
-<li><h3>Skill Parties</h3><p>Form a party for private chat, shared XP, teammate teleports and loot sharing.</p><div class="cmd-row"><code>/party create &lt;name&gt;</code><code>/party invite &lt;player&gt;</code><code>/ptp</code></div></li>
-<li><h3>Room for 30 Players</h3><p>Up to 30 players can be online at once (was 20).</p></li>
 <li><h3>Rank Sell Bonuses</h3><p>Higher ranks earn more when selling to the server.</p><div class="cmd-row"><code>/sell</code></div></li>
 <li><h3>Quick Sell (/sellall, /sellhand)</h3><p>Sell your whole inventory or what&#x27;s in your hand instantly with one command.</p><div class="cmd-row"><code>/sellall</code><code>/sellhand</code><code>/sellhandall</code></div></li>
 <li><h3>Fully Stocked Wood Shop</h3><p>Every log, plank and sapling type can be bought in /shop, including cherry, bamboo, crimson, warped and pale oak.</p><div class="cmd-row"><code>/shop</code></div></li>
-<li><h3>Faster Server Hardware</h3><p>The server moved to a more powerful machine for smoother play.</p></li>
-<li><h3>Cosmetic Coins</h3><p>Cosmetic Coins are a separate, looks-only wallet for buying cosmetics in /cosmetics.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
 <li><h3>Coin Exchange</h3><p>Trade in-game money for Cosmetic Coins in the /shop Coin Exchange.</p><div class="cmd-row"><code>/shop</code></div></li>
 <li><h3>/sell Menu</h3><p>Open /sell and drop in stacks or your whole inventory to sell everything at once.</p><div class="cmd-row"><code>/sell</code><code>/sellgui</code><code>/sellmenu</code><code>/worth</code></div></li>
-<li><h3>&quot;Where Did You Find Us?&quot; Survey</h3><p>New players are asked how they found RezzCraft and get a starter reward for answering.</p><div class="cmd-row"><code>/wherefrom</code></div></li>
-<li><h3>Wing Skins (/wings)</h3><p>Give your elytra a custom look like Aurora, Ember, Frost or Galaxy - your enchants stay the same.</p><div class="cmd-row"><code>/wings</code></div></li>
-<li><h3>Verdant Wings for a 30-Day Vote Streak</h3><p>Vote 30 days in a row to earn the Verdant Wings for free.</p><div class="cmd-row"><code>/vote</code><code>/wings</code></div></li>
 <li><h3>Player Chest Shops</h3><p>Run your own chest shops and keep 100% of every sale.</p><div class="cmd-row"><code>/chestshop create</code><code>/chestshop browse</code></div></li>
-<li><h3>Permanent Store Ranks (Coal to Netherite)</h3><p>Supporters can buy a permanent rank - Coal, Iron, Diamond or Netherite - to help keep the server running.</p><div class="cmd-row"><code>/donate</code><code>/ranks</code></div></li>
-<li><h3>Monthly Supporter Club</h3><p>Monthly Supporter and VIP ranks give a fixed bundle of cosmetic coins every month plus supporter perks.</p><div class="cmd-row"><code>/donorperks</code></div></li>
-<li><h3>Free Cosmetics with Ranks</h3><p>Each store rank unlocks more cosmetics for free.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
-<li><h3>Cave Mobs Spread Out</h3><p>Cave mobs spawn over a wider area so they don&#x27;t pile right on top of you.</p></li>
-<li><h3>Base Hologram Signs</h3><p>Buy a floating 1-, 3- or 5-line hologram sign for your base on the store.</p><div class="cmd-row"><code>/donate</code></div></li>
 <li><h3>Auction House (/ah)</h3><p>Sell items to other players through the Auction House.</p><div class="cmd-row"><code>/ah</code></div></li>
-<li><h3>/guide Server Guide</h3><p>/guide opens a clickable guide to claiming, homes, money, shops, crates, voting, ranks, cosmetics and more.</p><div class="cmd-row"><code>/guide</code><code>/runbook</code></div></li>
-</ul></section>
-<section aria-labelledby="r-3-1-0-jul-2026"><h2 id="r-3-1-0-jul-2026">3.1.0 (Jul 2026)</h2><p class="when">Jul 20, 2026</p><ul>
-<li><h3>World Player Counts</h3><p>See how many players are in each world and dimension (counts only, no names or locations).</p><div class="cmd-row"><code>/dimcount</code><code>/worlds</code><code>/pop</code></div></li>
-<li><h3>Voting on Bedrock</h3><p>/vote tells Bedrock players to vote using their dotted name (for example .PlayerName).</p><div class="cmd-row"><code>/vote</code></div></li>
-<li><h3>Spawn Leaderboards &amp; Top Player NPCs</h3><p>The Market (the old spawn) shows leaderboards for top balance, voters, skills, playtime and duel wins, with NPCs of the top players.</p></li>
-<li><h3>Sit on Stairs &amp; Slabs</h3><p>Right-click a stair or slab to sit on it.</p><div class="cmd-row"><code>/sit</code></div></li>
 <li><h3>Sell a Whole Shulker Box</h3><p>Hold a shulker box and sell every sellable item inside it at once.</p><div class="cmd-row"><code>/sellshulker</code><code>/shulkersell</code></div></li>
-<li><h3>Potions Stack to 16</h3><p>Normal drinkable potions stack up to 16; splash and lingering potions don&#x27;t stack.</p></li>
-<li><h3>Minecraft 26.1.2</h3><p>The server runs Minecraft 26.1.2, and both Java and Bedrock players can join.</p></li>
-<li><h3>Market Feeds on Discord</h3><p>New orders, auction listings and contracts post to Discord with item pictures.</p><div class="cmd-row"><code>/orders</code><code>/ah</code><code>/contracts</code></div></li>
 <li><h3>Lots More Sellable Items</h3><p>Far more of what you farm, mine and fish can be sold to the server.</p><div class="cmd-row"><code>/sell</code></div></li>
 <li><h3>Better Fish Payouts</h3><p>Fish rarities pay a bit more when you catch and sell them.</p></li>
 <li><h3>/baltop &amp; Checking Balances</h3><p>See the richest players with /baltop and check anyone&#x27;s balance with /bal &lt;player&gt;.</p><div class="cmd-row"><code>/baltop</code><code>/balancetop</code><code>/bal &lt;player&gt;</code></div></li>
-</ul></section>
+<li><h3>XP Forge</h3><p>Spend spare XP levels on handy limited-use items like Heart Rockets and Pocket Benches.</p><div class="cmd-row"><code>/xpforge</code><code>/xpshop</code></div></li>
+<li><h3>Player Contracts</h3><p>Post paid jobs for other players, or take on theirs, with /contract.</p><div class="cmd-row"><code>/contract create</code><code>/contracts</code></div></li>
+<li><h3>Free Random Teleport</h3><p>Finding new land with /rtp costs nothing.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
+<li><h3>Trading Book (/marketbook)</h3><p>Get a short book explaining orders, the auction house and trading.</p><div class="cmd-row"><code>/marketbook</code><code>/tradebook</code><code>/ahbook</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Crates and rewards</h3><ul>
+<li><h3>Crate Keys &amp; Key Shop</h3><p>Vote, Bonus and Jackpot keys are real items you use on the crates in the Market, and you can buy some keys with in-game money.</p><div class="cmd-row"><code>/cratekeys</code><code>/keyshop</code><code>/buykeys</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Events</h3><ul>
+<li><h3>FFA Arena</h3><p>Jump into a free-for-all arena with a kit and instant respawns while your real gear stays safe.</p><div class="cmd-row"><code>/ffa</code><code>/ffa leave</code></div></li>
+<li><h3>Duels &amp; Ranked PvP</h3><p>Fight other players 1v1 in separate arenas with loaned kits - your real gear is always safe.</p><div class="cmd-row"><code>/duel &lt;name&gt;</code><code>/queue</code><code>/spectate &lt;name&gt;</code><code>/duelreset</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Ranks</h3><ul>
+<li><h3>Random Teleport Cooldown by Rank</h3><p>Your /rtp cooldown gets shorter as you rank up, and Explorer and above skip it entirely.</p><div class="cmd-row"><code>/rtp</code><code>/wild</code></div></li>
+<li><h3>Faster Teleports by Rank</h3><p>Higher ranks teleport faster with /tpa, /home, /spawn and /warp.</p><div class="cmd-row"><code>/tpa</code><code>/home</code><code>/spawn</code><code>/warp</code></div></li>
+<li><h3>Permanent Store Ranks (Coal to Netherite)</h3><p>Supporters can buy a permanent rank - Coal, Iron, Diamond or Netherite - to help keep the server running.</p><div class="cmd-row"><code>/donate</code><code>/ranks</code></div></li>
+<li><h3>Monthly Supporter Club</h3><p>Monthly Supporter and VIP ranks give a fixed bundle of cosmetic coins every month plus supporter perks.</p><div class="cmd-row"><code>/donorperks</code></div></li>
+<li><h3>Rank Item Bundles (/claimrankitems)</h3><p>Each rank comes with its own bundle of custom items you can claim in game.</p><div class="cmd-row"><code>/claimrankitems</code><code>/monthlyitems</code><code>/rankbook</code><code>/donorperks</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Looks</h3><ul>
+<li><h3>Try Cosmetics Before Buying (/preview)</h3><p>Test any cosmetic for 20 seconds before spending coins.</p><div class="cmd-row"><code>/preview</code></div></li>
+<li><h3>Cosmetic Coins</h3><p>Cosmetic Coins are a separate, looks-only wallet for buying cosmetics in /cosmetics.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
+<li><h3>Wing Skins (/wings)</h3><p>Give your elytra a custom look like Aurora, Ember, Frost or Galaxy - your enchants stay the same.</p><div class="cmd-row"><code>/wings</code></div></li>
+<li><h3>Free Cosmetics with Ranks</h3><p>Each store rank unlocks more cosmetics for free.</p><div class="cmd-row"><code>/cosmetics</code></div></li>
+<li><h3>Base Hologram Signs</h3><p>Buy a floating 1-, 3- or 5-line hologram sign for your base on the store.</p><div class="cmd-row"><code>/donate</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Chat and friends</h3><ul>
+<li><h3>Skill Parties</h3><p>Form a party for private chat, shared XP, teammate teleports and loot sharing.</p><div class="cmd-row"><code>/party create &lt;name&gt;</code><code>/party invite &lt;player&gt;</code><code>/ptp</code></div></li>
+<li><h3>World Player Counts</h3><p>See how many players are in each world and dimension (counts only, no names or locations).</p><div class="cmd-row"><code>/dimcount</code><code>/worlds</code><code>/pop</code></div></li>
+<li><h3>/ignore &amp; Personal Mute</h3><p>Hide a specific player&#x27;s chat with /ignore or /playermute.</p><div class="cmd-row"><code>/ignore</code><code>/unignore</code><code>/playermute</code><code>/pmute</code></div></li>
+<li><h3>Mail Notifications</h3><p>Send players mail and get told about unread mail when you join.</p><div class="cmd-row"><code>/mail</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Help and new players</h3><ul>
+<li><h3>&quot;Where Did You Find Us?&quot; Survey</h3><p>New players are asked how they found RezzCraft and get a starter reward for answering.</p><div class="cmd-row"><code>/wherefrom</code></div></li>
+<li><h3>/guide Server Guide</h3><p>/guide opens a clickable guide to claiming, homes, money, shops, crates, voting, ranks, cosmetics and more.</p><div class="cmd-row"><code>/guide</code><code>/runbook</code></div></li>
+<li><h3>Skills Guide Book</h3><p>Get a book explaining the skills and how to level them.</p><div class="cmd-row"><code>/mcmmobook</code><code>/skillbook</code></div></li>
+<li><h3>/stuck</h3><p>Stuck somewhere? /stuck reports it and helps you get out.</p><div class="cmd-row"><code>/stuck</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Voting</h3><ul>
+<li><h3>Verdant Wings for a 30-Day Vote Streak</h3><p>Vote 30 days in a row to earn the Verdant Wings for free.</p><div class="cmd-row"><code>/vote</code><code>/wings</code></div></li>
+<li><h3>Voting on Bedrock</h3><p>/vote tells Bedrock players to vote using their dotted name (for example .PlayerName).</p><div class="cmd-row"><code>/vote</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Website, Discord and map</h3><ul>
+<li><h3>Market Feeds on Discord</h3><p>New orders, auction listings and contracts post to Discord with item pictures.</p><div class="cmd-row"><code>/orders</code><code>/ah</code><code>/contracts</code></div></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Everything else</h3><ul>
+<li><h3>Teleport Menus with Confirm</h3><p>/tpa, /spawn and /warp open simple menus with a confirm step, and /warp lists destinations.</p><div class="cmd-row"><code>/tpa</code><code>/spawn</code><code>/warp</code></div></li>
+<li><h3>Room for 30 Players</h3><p>Up to 30 players can be online at once (was 20).</p></li>
+<li><h3>Faster Server Hardware</h3><p>The server moved to a more powerful machine for smoother play.</p></li>
+<li><h3>Potions Stack to 16</h3><p>Normal drinkable potions stack up to 16; splash and lingering potions don&#x27;t stack.</p></li>
+<li><h3>Minecraft 26.1.2</h3><p>The server runs Minecraft 26.1.2, and both Java and Bedrock players can join.</p></li>
+<li><h3>Minecarts &amp; Boats Can&#x27;t Use Portals</h3><p>Minecarts and boats can&#x27;t travel through portals.</p></li>
+<li><h3>Replanting Hoe</h3><p>The Replanting Hoe replants crops automatically as you harvest.</p></li>
+<li><h3>Invisible Item Frames</h3><p>Throw a splash potion of invisibility at an item frame to make it invisible.</p></li>
+</ul></div>
+<div class="cat"><h3 class="cat-name">Fixes</h3><ul>
+<li><h3>Accurate Ping in Tab</h3><p>The tab list shows a correct ping for every player, including Bedrock.</p></li>
+<li><h3>Summer Fixes: Homes, Pocket Bench, Rank Items, Wither Skulls</h3><p>Ranked players get their full home count, the Pocket Bench opens a crafting grid, rank items no longer say &#x27;no permission&#x27;, and a wither skull pickup exploit was closed.</p><div class="cmd-row"><code>/sethome</code><code>/home</code></div></li>
+</ul></div>
+</details></section>
 </div></div></section>
 </main>
 <div class="knit-slim" aria-hidden="true"></div>
@@ -507,7 +663,7 @@
   <div class="wrap">
     <div class="foot-cols">
       <div><h2>Start here</h2><ul><li><a href="play.html">How to join</a></li><li><a href="guide.html">Server guide</a></li><li><a href="rules.html">Rules</a></li><li><a href="map.html">Live map</a></li></ul></div>
-      <div><h2>Play</h2><ul><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
+      <div><h2>Play</h2><ul><li><a href="worlds.html">The six worlds</a></li><li><a href="ranks.html">Ranks</a></li><li><a href="bounty-board.html">Adventure Board</a></li><li><a href="winter.html">Winter Season</a></li><li><a href="odds.html">Odds</a></li></ul></div>
       <div><h2>Community</h2><ul><li><a href="https://discord.gg/ZhuBYvDWTC" rel="noopener">Discord</a></li><li><a href="vote.html">Vote</a></li><li><a href="creators.html">Creators</a></li><li><a href="whats-new.html">What's new</a></li></ul></div>
       <div><h2>Help</h2><ul><li><a href="support.html">Send a ticket</a></li><li><span>support@rezzcraft.us</span></li><li><a href="https://rezzcraft.buycraft.net/" rel="noopener">Store</a></li></ul></div>
     </div>
@@ -515,6 +671,6 @@
   </div>
 </footer>
 <div class="playbar" hidden><span>mc.rezzcraft.us</span><button class="btn btn-gold" type="button" data-copy="mc.rezzcraft.us">Copy address</button></div>
-<script src="assets/rezz.js?v=2" defer></script>
+<script src="assets/rezz.js?v=3" defer></script>
 </body>
 </html>

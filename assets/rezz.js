@@ -53,6 +53,10 @@
   $$('[data-until]').forEach(function (el) { if (now > new Date(el.getAttribute('data-until') + 'T23:59:59-06:00')) el.hidden = true; });
   $$('[data-from]').forEach(function (el) { el.hidden = now < new Date(el.getAttribute('data-from') + 'T00:00:00-06:00'); });
 
+  // Home, on a phone: the picture of the hub is wider than the screen, so it starts at the middle door (Survival)
+  var pano = $('#pano');
+  if (pano && pano.scrollWidth > pano.clientWidth) pano.scrollLeft = pano.scrollWidth * 0.315 - pano.clientWidth / 2;
+
   // Phone bar with the address: after the first screen, never while a server entry or the footer is in view
   var bar = $('.playbar');
   if (bar && 'IntersectionObserver' in window) {
@@ -94,6 +98,8 @@
       $$('section', box).forEach(function (s) {
         var any = 0;
         $$('li', s).forEach(function (li) { var t = li.textContent.toLowerCase(), on = words.every(function (w) { return t.indexOf(w) >= 0; }); li.hidden = !on; if (on) any++; });
+        $$('.cat', s).forEach(function (c) { c.hidden = !$('li:not([hidden])', c); });
+        $$('details', s).forEach(function (d) { if (d.dataset.was === undefined) d.dataset.was = d.open ? '1' : ''; d.open = words.length ? any > 0 : d.dataset.was === '1'; });
         s.hidden = !any; hits += any;
       });
       if (none) none.hidden = hits > 0;

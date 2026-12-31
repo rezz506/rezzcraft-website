@@ -104,7 +104,7 @@ li + li { margin-top: 0.5rem; }
 .nav .btn { min-height: 2.6rem; padding: 0.35rem 0.95rem 0.6rem; margin-left: 0.6rem; font-size: 1rem; white-space: nowrap; }
 .nav-more { display: none; }
 .menu-btn { display: none; margin-left: auto; font: 700 1rem/1 var(--body); color: var(--on-night); background: transparent; border: 2px solid var(--on-night-2); padding: 0.6rem 0.9rem; cursor: pointer; }
-@media (max-width: 64rem) {
+@media (max-width: 74rem) {
   .menu-btn { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 100%; padding: 0.25rem var(--gut) 1.25rem; background: var(--night); grid-template-columns: 1fr 1fr; gap: 0 1rem; max-height: calc(100dvh - 4rem); overflow-y: auto; box-shadow: 0 1.5rem 2rem rgba(0, 0, 0, 0.35); }
   .nav.open { display: grid; }
@@ -453,3 +453,138 @@ details[open]::details-content { block-size: auto; }
 :root[data-season="christmas"] [data-patch="scroll"] { background-image: url("img/knit/patch-scroll-christmas.webp"); }
 [data-patch="swords"] { background-image: url("img/knit/patch-swords-everyday.webp"); }
 :root[data-season="christmas"] [data-patch="swords"] { background-image: url("img/knit/patch-swords-christmas.webp"); }
+
+/* ==================== RezzCraft 6.0: the hub and the six worlds ==================== */
+/* Every world has the color of its path on the hub's floor: --w on dark, --w-ink for words on light. */
+[data-world="survival"] { --w: #9ad15a; }
+[data-world="islands"] { --w: #6fd0f5; }
+[data-world="hardcore"] { --w: #ff6a5e; }
+[data-world="creative"] { --w: #f7cf4d; }
+[data-world="pvp"] { --w: #c79bff; }
+[data-world="minigames"] { --w: #ff8fb8; }
+
+/* home, first screen: all six doors in one picture, taken in the game. Each door is a link. */
+.hub { padding: 0; position: relative; isolation: isolate; overflow: hidden; background: var(--night); color: var(--on-night); }
+.hub .flakes { z-index: 1; }
+.hub-text { position: relative; z-index: 2; padding-top: clamp(1.5rem, 3.5vw, 2.5rem); }
+.hub h1 { text-shadow: 0 3px 0 rgba(5, 10, 30, 0.45); }
+.hub-text p { margin-top: 0.75rem; font-size: 1.25rem; line-height: 1.45; max-width: 47rem; }
+.pano { position: relative; margin-top: -1.5rem; max-height: 50rem; overflow: hidden; display: flex; align-items: flex-end; }
+.pano-in { position: relative; flex: none; width: 100%; aspect-ratio: 2600 / 1047; }
+.pano img { width: 100%; height: 100%; object-fit: cover; }
+.pano-in::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--night), transparent 34%), linear-gradient(to top, var(--night), transparent 9%); pointer-events: none; }
+.door { position: absolute; z-index: 2; display: grid; place-items: end center; text-decoration: none; }
+.door b { font: 400 1.875rem/1 var(--display); padding: 0.3rem 0.65rem 0.4rem; background: var(--night); color: var(--w); opacity: 0; }
+.door:hover, .door:focus-visible { outline: 4px solid var(--w); outline-offset: 0; }
+.door:hover b, .door:focus-visible b { opacity: 1; }
+.pano-hint { display: none; }
+.hub-entry { position: relative; z-index: 3; margin-top: -3.25rem; padding-bottom: 1.5rem; }
+@media (max-width: 48rem) {
+  .hub-text p { font-size: 1.125rem; }
+  .pano { margin-top: 0; max-height: none; display: block; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+  .pano::-webkit-scrollbar { display: none; }
+  .pano-in { width: 54rem; }
+  .pano-in::after { background: linear-gradient(var(--night), transparent 16%); }
+  .pano-hint { display: block; padding: 0.55rem var(--gut) 0; font-size: 1rem; color: var(--on-night-2); text-align: center; }
+  .hub-entry { margin-top: 0.75rem; padding-bottom: 1rem; }
+}
+
+/* the six worlds: a picture under a lintel in the world's color. Survival is the big one. */
+.worlds { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(1.75rem, 3vw, 2.5rem) clamp(1rem, 2vw, 1.5rem); }
+.world { margin: 0; grid-column: span 3; }
+.world:nth-child(1) { grid-column: span 8; } .world:nth-child(2) { grid-column: span 4; }
+.world a { height: 100%; display: grid; grid-template-rows: auto auto 1fr auto; justify-items: start; color: var(--ink); text-decoration: none; }
+.world-pic { display: block; width: 100%; min-height: 0; border-top: 0.75rem solid var(--w); overflow: hidden; background: var(--ground-2); }
+.world-pic img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+.world:nth-child(-n+2) .world-pic { height: clamp(15rem, 29vw, 24rem); } .world:nth-child(-n+2) .world-pic img { aspect-ratio: auto; }
+.world h3 { margin-top: 0.85rem; }
+.world p { margin: 0.35rem 0 0.7rem; color: var(--ink-2); max-width: 38rem; }
+.world a:hover h3 { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 0.15em; text-decoration-color: var(--accent); }
+.world code { align-self: end; }
+.facts { margin-block: clamp(2.5rem, 5vw, 3.75rem) 2rem; padding-top: clamp(2rem, 4vw, 2.75rem); border-top: 2px solid var(--line); }
+@media (max-width: 62rem) {
+  .world { grid-column: span 4; } .world:nth-child(1) { grid-column: 1 / -1; } .world:nth-child(2), .world:nth-child(3) { grid-column: span 6; }
+  .world:nth-child(2) .world-pic, .world:nth-child(3) .world-pic { height: auto; } .world:nth-child(2) .world-pic img { aspect-ratio: 16 / 10; } .world:nth-child(3) .world-pic img { aspect-ratio: 16 / 10; }
+}
+@media (max-width: 40rem) {
+  .world, .world:nth-child(n+2) { grid-column: 1 / -1; }
+  .world:nth-child(1) .world-pic { height: auto; } .world:nth-child(1) .world-pic img { aspect-ratio: 16 / 10; }
+  .world:nth-child(n+2) a { grid-template: "pic name" auto "pic words" auto "pic cmd" 1fr / 8.5rem minmax(0, 1fr); column-gap: 1rem; }
+  .world:nth-child(n+2) .world-pic { grid-area: pic; height: 100%; min-height: 9rem; border-top-width: 0.5rem; } .world:nth-child(n+2) .world-pic img { aspect-ratio: auto; height: 100%; }
+  .world:nth-child(n+2) h3 { grid-area: name; margin-top: 0; } .world:nth-child(n+2) p { grid-area: words; margin: 0.25rem 0 0.5rem; line-height: 1.45; } .world:nth-child(n+2) code { grid-area: cmd; align-self: start; }
+}
+
+/* one big thing: a picture and what it is */
+.feature { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center; }
+.feature.flip .feature-pic { order: 2; }
+.feature-pic img { width: 100%; }
+.feature .prose p { color: var(--ink-2); } .night .feature .prose p { color: var(--on-night-2); }
+.feature .prose p:first-of-type { font-size: 1.25rem; line-height: 1.5; }
+.pics.trio { margin-bottom: 2rem; gap: 1.5rem clamp(1rem, 2.5vw, 2rem); }
+.pics.trio figure { grid-template-rows: auto 1fr; }
+.pics.trio img { height: auto; aspect-ratio: 16 / 9; }
+.games { margin-top: clamp(2rem, 4vw, 3rem); } .games .pics.trio { margin-bottom: 0; }
+.pics.trio figcaption { padding-top: 0.9rem; font-size: 1.125rem; line-height: 1.55; }
+.pics.trio figcaption strong { display: block; font: 400 1.875rem/1 var(--display); color: var(--ink); margin-bottom: 0.45rem; }
+.night .pics.trio figcaption { color: var(--on-night-2); } .night .pics.trio figcaption strong { color: var(--on-night); }
+.night .items p { color: var(--on-night-2); }
+@media (max-width: 48rem) { .feature { grid-template-columns: minmax(0, 1fr); } .feature.flip .feature-pic { order: 0; } .pics.trio figure { grid-column: 1 / -1; } }
+
+/* the worlds page and the story of a release: one place after the other, each under its color */
+[data-pic="hub"] { --pic: url("img/six/strip-hub.webp"); --at: 50% 60%; }
+.place { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.place-pic { border-top: 0.75rem solid var(--w, var(--accent)); position: sticky; top: 5.5rem; }
+.place-pic img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; }
+.place > div { display: grid; gap: 1rem; min-width: 0; }
+.place .lead { font-size: 1.25rem; line-height: 1.5; color: var(--ink-2); }
+.place .cmds { grid-template-columns: minmax(0, 1fr); border-top: 2px solid var(--line); margin-top: 0.35rem; }
+.place .cmds code { flex: 0 0 auto; }
+.place .cmds span { flex: 1 1 14rem; }
+.place ul.plain-list, .plain-list { list-style: none; padding: 0; }
+@media (max-width: 56rem) { .place { grid-template-columns: minmax(0, 1fr); } .place-pic { position: static; } }
+
+.tales { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(2.25rem, 4vw, 3.5rem) clamp(1.25rem, 3vw, 2.5rem); }
+.tale { grid-column: span 6; display: grid; align-content: start; gap: 0.7rem; }
+.tale img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-top: 0.75rem solid var(--w, var(--accent)); }
+.tale h3 { margin-top: 0.4rem; }
+.tale p { color: var(--ink-2); max-width: 40rem; }
+.tale.broad { grid-column: 1 / -1; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center; align-content: center; }
+@media (max-width: 48rem) { .tale, .tale.broad { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr); } }
+.page-head.cover { min-height: clamp(26rem, 44vw, 40rem); }
+.wide-pic { width: 100%; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.6rem 0.75rem; margin-top: 1.75rem; }
+.jump a { padding: 0.45rem 0.9rem 0.55rem; background: var(--paper); color: var(--ink); text-decoration: none; font-weight: 600; box-shadow: inset 0 0 0 2px var(--line); }
+.jump a:hover { box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent); }
+.lede { font-size: clamp(1.25rem, 2.2vw, 1.5rem); line-height: 1.5; max-width: 48rem; }
+
+/* many small changes, sorted into a few lists */
+.sorted { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr)); gap: clamp(2rem, 4vw, 3rem) clamp(1.5rem, 5vw, 4rem); align-items: start; }
+.sorted h3 { padding-bottom: 0.7rem; border-bottom: 0.3rem solid var(--accent); }
+.sorted ul { list-style: none; padding: 0; }
+.sorted li { margin: 0; padding: 0.7rem 0; border-bottom: 1px solid var(--line); }
+
+/* the full list, one fold per month */
+.changes { gap: 0; border-top: 2px solid var(--line); }
+.changes section { display: block; }
+.changes details summary { padding: 1.4rem 0; }
+.changes details h2 { font-size: 2.8125rem; }
+.changes summary .when { margin-left: auto; font-weight: 400; }
+.changes details ul { margin-top: 0; }
+.changes .cat { padding: 0.5rem 0 1.75rem; }
+.changes h3.cat-name { font: 400 1.875rem/1 var(--display); padding-bottom: 0.7rem; color: var(--accent); }
+@media (max-width: 40rem) { .changes details h2 { font-size: 1.875rem; } }
+.changes li:not(:has(.cmd-row)) h3 { grid-row: auto; }
+.changes details p { padding-bottom: 0; }
+@media (max-width: 48rem) {
+  .page-head.cover:not(.plain) { min-height: 0; padding-top: 15rem; } .page-head.cover::before { height: 15rem; }
+}
+@media (max-width: 40rem) {
+  .changes summary { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.35rem 1rem; } .changes summary .when { grid-row: 2; margin: 0; }
+}
+.pics.trio.trio3 { margin: 0 0 1.75rem; gap: 1rem; }
+.pics.trio3 figure { grid-template-rows: auto; }
+.pics.trio3 figure, .pics.trio3 img { margin: 0; }
+.after { margin: 1.5rem 0 0; }
+@media (max-width: 48rem) { .pics.trio.trio3 { gap: 0.6rem; } .pics.trio.trio3 figure { grid-column: span 3; } .pics.trio.trio3 figure:first-child { grid-column: 1 / -1; } }
+.house { margin-top: clamp(1.75rem, 3vw, 2.5rem); padding-top: clamp(1.5rem, 3vw, 2.25rem); border-top: 2px solid var(--line, currentColor); max-width: 44rem; } .house h3 { margin: 0 0 0.5rem; } .house p { margin: 0; }
+.feature.first { margin-bottom: clamp(2rem, 4vw, 3rem); }
