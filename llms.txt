@@ -16,7 +16,8 @@
 - Nine ranks plus prestige, all earned with in-game money and time played: https://www.rezzcraft.us/ranks.html
 - Crates and daily rewards for voting, daily logins and the starter checklist: https://www.rezzcraft.us/vote.html
 - Player-built portal gates, skills, custom fishing and fishing contests.
-- Worlds: the main world (with its nether and End), a resource world and an End World that reset every month, a creative world and a hardcore world.
+- A hub with six worlds: Survival, Creative, Islands (your own island in the sky), Hardcore (one life, new world every month), PvP and Mini Games. Every world has its own inventory.
+- In Survival: the main world (with its nether and End), a resource world and an End World that reset every month, and an older hardcore world.
 - Spawn is a harbor city with a castle (/spawn). Shops, hotels, farms and the Great Tree are in the Market (/warp market). Crates: /warp crates.
 - A Fishing Derby every Saturday at 7 PM Central.
 - PvP is off in the main world, the nether and the main End; it is on in the arena, duels, the resource world, the hardcore world and the End World (away from the dragon island).
