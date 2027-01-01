@@ -588,3 +588,17 @@ details[open]::details-content { block-size: auto; }
 @media (max-width: 48rem) { .pics.trio.trio3 { gap: 0.6rem; } .pics.trio.trio3 figure { grid-column: span 3; } .pics.trio.trio3 figure:first-child { grid-column: 1 / -1; } }
 .house { margin-top: clamp(1.75rem, 3vw, 2.5rem); padding-top: clamp(1.5rem, 3vw, 2.25rem); border-top: 2px solid var(--line, currentColor); max-width: 44rem; } .house h3 { margin: 0 0 0.5rem; } .house p { margin: 0; }
 .feature.first { margin-bottom: clamp(2rem, 4vw, 3rem); }
+
+/* What's new: entries that belong together fold up under one heading, and so do the small fixes of a month */
+.changes .bits { grid-column: 1 / -1; border-bottom: 0; }
+.changes .bits summary { display: block; padding: 0.35rem 0; font: 600 1.0625rem/1.4 var(--body); color: var(--accent); cursor: pointer; list-style: none; }
+.changes .bits summary::after { display: none; }
+.changes .bits summary::before { content: "+"; display: inline-block; width: 1.1rem; }
+.changes .bits[open] > summary::before { content: "\2212"; }
+.changes .bits ul { border-top: 0; margin: 0.25rem 0 0; padding-left: 1.1rem; border-left: 3px solid var(--line); }
+.changes .bits li:last-child { border-bottom: 0; }
+.changes .bits h3 { font-size: 1.0625rem; }
+.changes .bits.fixes > summary { font: 400 1.875rem/1.2 var(--display); }
+.changes .bits.fixes > summary::before { width: 1.6rem; }
+.changes .bits.fixes > summary::before { width: 1.6rem; }
+@media (min-width: 62rem) { .changes li > .bits { grid-column: 2; } .changes .bits:not(.fixes) li { grid-template-columns: minmax(0, 1fr); } }
