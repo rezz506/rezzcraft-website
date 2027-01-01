@@ -16,7 +16,7 @@ Everyone starts in the hub. Walk through a door, or type /play. /hub goes back. 
 - Survival (/survival): the main RezzCraft world, never wiped, since 2021. Claims, player economy, ranks, skills, quests, events.
 - Islands (/islands): your own island in the sky, alone or with a team.
 - Hardcore (/hardcore): one life, and a new world every month.
-- Creative (/creative): free blocks.
+- Creative (/creative): free blocks. From January 5, 2027: /claim protects a 64 x 64 area for free, and WorldEdit is a paid extra (Diamond, Netherite and VIP Supporter ranks, or a 3-hour pass for $3.99).
 - PvP (/pvp): 15 kits, casual and ranked duels, sumo, an open arena, parties and practice bots. Everyone fights with the same kit and loses nothing.
 - Mini Games (/minigames): TNT Run, Spleef and Block Party.
 - Store ranks give no advantage in Islands, Hardcore, PvP or Mini Games.
